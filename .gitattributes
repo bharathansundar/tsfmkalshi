@@ -1,0 +1,18 @@
+# Keep the locked source text portable across Windows and Unix checkouts.
+README.md text eol=lf
+prediction-markets-tsfm/README.md text eol=lf
+prediction-markets-tsfm/Makefile text eol=lf
+prediction-markets-tsfm/docs/*.md text eol=lf
+prediction-markets-tsfm/docs/**/*.md text eol=lf
+prediction-markets-tsfm/marketstudy/*.py text eol=lf
+prediction-markets-tsfm/scripts/*.py text eol=lf
+prediction-markets-tsfm/study.toml text eol=lf
+prediction-markets-tsfm/requirements*.txt text eol=lf
+# Preserve verification hashes of saved study artifacts exactly.
+prediction-markets-tsfm/data/** -text
+prediction-markets-tsfm/results/** -text
+prediction-markets-tsfm/figs/** -text
+prediction-markets-tsfm/slides/** -text
+prediction-markets-tsfm/studies/** -text
+prediction-markets-tsfm/docs/provenance/**/*.json -text
+prediction-markets-tsfm/docs/provenance/*.json -text

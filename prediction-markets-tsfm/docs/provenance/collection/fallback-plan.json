@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-12-01T03:21:20.0731337Z",
+  "objective": "At least three additional categories with statistically runnable original-protocol analyses",
+  "chosen_before_any_fallback_model_scores": true,
+  "initial_candidates": [
+    "Elections",
+    "Politics",
+    "World"
+  ],
+  "replacement_already_active": "Economics",
+  "ordered_fallbacks": [
+    {
+      "category": "Climate and Weather",
+      "slug": "climate-and-weather",
+      "series_count": 550,
+      "reason": "Frequent scheduled daily observations"
+    },
+    {
+      "category": "Commodities",
+      "slug": "commodities",
+      "series_count": 120,
+      "reason": "Scheduled commodity price observations; compact series catalogue"
+    },
+    {
+      "category": "Financials",
+      "slug": "financials",
+      "series_count": 1612,
+      "reason": "Scheduled financial closing-price observations"
+    }
+  ],
+  "activation_rule": "Activate the next unused fallback only when an attempted category has no eligible paths, a missing required split/outcome support, or mathematically undefined original calculations. Never activate for low power alone and never use forecast scores or effect signs for category activation. Record counts and the exact reason before examining scores.",
+  "small_sample_flag_below_test_events": 10,
+  "small_sample_flag_is_exclusion": false,
+  "require_both_test_outcomes": true,
+  "require_nonempty_validation": true,
+  "require_nonempty_train": false,
+  "original_typical_paths_figure_required_distinct_events": 6,
+  "threshold_status": "Confirmed by coordinating agent: no new minimum-event eligibility cutoff; run every mathematically defined original analysis, flag small samples only. Ordered fallback list frozen before any fallback scores.",
+  "source_inventory": "all-series.json",
+  "method_changes": "None: fixed window, volume top 10 percent, parser, quote filters, split rules and models remain original."
+}

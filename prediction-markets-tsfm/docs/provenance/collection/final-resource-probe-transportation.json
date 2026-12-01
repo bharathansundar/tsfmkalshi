@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-12-01T05:19:34Z",
+  "stage": "Before Transportation catalog collection, before any Climate or Transportation model comparison, and before challenger fitting",
+  "reason": "The cached exchange-wide series inventory identifies Transportation as a much smaller category (34 series) with daily and weekly scheduled contracts. The exact Climate collection still requires roughly two hours. Make one final, bounded acquisition-cost probe without changing any scientific filters.",
+  "basis": "category-selection.json and all-series.json, retrieved before these replications; series count and frequency/title metadata only",
+  "procedure": [
+    "Pause Climate collection and its cache-only observer, preserving all completed responses, provisional forecasts and the full catalog.",
+    "Collect only the Transportation catalog using the unchanged original protocol, with a ten-minute metadata acquisition budget. If not complete within that budget, resource-defer the probe and resume Climate.",
+    "If the complete catalog requires at most 5,000 original candle requests, run its exact collection, preparation and complete original analysis. Its data must support all original calculations; no model score is an inclusion criterion.",
+    "If the request count exceeds 5,000 or the complete cohort is scientifically ineligible, resume Climate from cache. Do not add further resource probes.",
+    "If Transportation completes, the three additional categories are Economics, Politics and Transportation, regardless of their results. Climate and Commodities remain resource-deferred; no model result is claimed for either.",
+    "Begin real Science and Technology challenger fitting only after all three category replications, figures and presentations are complete."
+  ],
+  "scientific_method_changes": "none",
+  "uses_category_model_scores": false,
+  "challenger_grid_changes": "none",
+  "qualification": "This is an operational amendment after observing prior acquisition costs, not a claim that Transportation was selected in the original category plan. The full sequence and deferred records are retained."
+}

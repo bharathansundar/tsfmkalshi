@@ -1,0 +1,181 @@
+{
+  "source": "https://api.elections.kalshi.com/trade-api/v2/series",
+  "retrieved_utc": "2026-12-01T02:22:25.5747625Z",
+  "selected_before_model_results": [
+    "Elections",
+    "Politics",
+    "World"
+  ],
+  "geopolitics_primary_label_found": false,
+  "category_counts": [
+    {
+      "category": "Sports",
+      "series_count": 4346
+    },
+    {
+      "category": "Elections",
+      "series_count": 2680
+    },
+    {
+      "category": "Entertainment",
+      "series_count": 2662
+    },
+    {
+      "category": "Politics",
+      "series_count": 2651
+    },
+    {
+      "category": "Financials",
+      "series_count": 1612
+    },
+    {
+      "category": "Economics",
+      "series_count": 933
+    },
+    {
+      "category": "Climate and Weather",
+      "series_count": 550
+    },
+    {
+      "category": "Mentions",
+      "series_count": 502
+    },
+    {
+      "category": "Science and Technology",
+      "series_count": 405
+    },
+    {
+      "category": "Crypto",
+      "series_count": 306
+    },
+    {
+      "category": "Companies",
+      "series_count": 161
+    },
+    {
+      "category": "World",
+      "series_count": 137
+    },
+    {
+      "category": "Commodities",
+      "series_count": 120
+    },
+    {
+      "category": "Health",
+      "series_count": 96
+    },
+    {
+      "category": "Social",
+      "series_count": 48
+    },
+    {
+      "category": "Transportation",
+      "series_count": 34
+    },
+    {
+      "category": "Exotics",
+      "series_count": 14
+    },
+    {
+      "category": "Culture",
+      "series_count": 2
+    },
+    {
+      "category": "Education",
+      "series_count": 1
+    },
+    {
+      "category": "Business",
+      "series_count": 1
+    }
+  ],
+  "world_examples": [
+    {
+      "ticker": "KXPRCBIRTHS",
+      "category": "World",
+      "title": "Births in China",
+      "tags": null
+    },
+    {
+      "ticker": "KXCPTPP",
+      "category": "World",
+      "title": "China CPTPP",
+      "tags": null
+    },
+    {
+      "ticker": "ARGCENTRALBANK",
+      "category": "World",
+      "title": "Argentina central bank shuts down",
+      "tags": [
+        "Foreign economies"
+      ]
+    },
+    {
+      "ticker": "GDPCN",
+      "category": "World",
+      "title": "China GDP growth",
+      "tags": [
+        "Foreign economies",
+        "Growth"
+      ]
+    },
+    {
+      "ticker": "CASE7DCN",
+      "category": "World",
+      "title": "Long-term China COVID case average",
+      "tags": [
+        "Covid"
+      ]
+    },
+    {
+      "ticker": "KXCASE7DCN",
+      "category": "World",
+      "title": "Long-term China COVID case average",
+      "tags": [
+        "Covid"
+      ]
+    },
+    {
+      "ticker": "KXARGDOLLAR",
+      "category": "World",
+      "title": "Argentina dollarizes its economy",
+      "tags": null
+    },
+    {
+      "ticker": "CPTPP",
+      "category": "World",
+      "title": "China CPTPP",
+      "tags": null
+    },
+    {
+      "ticker": "KXGDPCN",
+      "category": "World",
+      "title": "China GDP growth",
+      "tags": [
+        "Growth"
+      ]
+    },
+    {
+      "ticker": "KXARGCENTRALBANK",
+      "category": "World",
+      "title": "Argentina central bank shuts down",
+      "tags": null
+    },
+    {
+      "ticker": "ARGDOLLAR",
+      "category": "World",
+      "title": "Argentina dollarizes its economy",
+      "tags": [
+        "Foreign economies"
+      ]
+    }
+  ],
+  "replacements": [
+    {
+      "excluded": "World",
+      "replacement": "Economics",
+      "basis": "Exact fixed-date maturity parser rejects all four top-volume selected World contracts; zero eligible paths. Decision made before model scores.",
+      "evidence": "world-eligibility.json"
+    }
+  ]
+}

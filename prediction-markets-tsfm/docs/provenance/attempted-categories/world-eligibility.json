@@ -1,0 +1,50 @@
+{
+  "category": "World",
+  "catalog_contracts": 39,
+  "catalog_events": 15,
+  "selected_contracts": 4,
+  "selected_events": 4,
+  "metadata_stage_counts": {
+    "no_unambiguous_maturity": 4
+  },
+  "reason_examples": {
+    "no_unambiguous_maturity": [
+      {
+        "ticker": "KXBEZELD-26",
+        "title": "Will Rolex discontinue the production of the steel GMT-Master II \u201cPepsi\u201d in 2026?",
+        "rule": "If the production of the steel GMT-Master II \u201cPepsi\u201d is announced to be discontinued before Jan 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXDISCONTINUECYBERTRUCK-25",
+        "title": "Will Tesla discontinue the Cybertruck in 2025?",
+        "rule": "If the Cybertruck is announced to be discontinued before Jan 1, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXINDEXADD-DEC25-MSTR",
+        "title": "What companies will be added to the S&P 500 in 2025?",
+        "rule": "If Microstrategy (MSTR) is added to the S&P 500 before Jan 1, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "ARGDOLLAR-25DEC31",
+        "title": "Will Argentina dollarize its economy by Dec 31, 2025?",
+        "rule": "If Argentina has dollarized its economy by Dec 31, 2025, the market resolves to Yes."
+      }
+    ]
+  },
+  "original_collector_candle_contracts": 0,
+  "original_collector_candle_requests": 0,
+  "original_module_hashes_match": true,
+  "config_changed_fields": [
+    "category"
+  ],
+  "score_blind_calculation_support": {
+    "checked_utc": "2026-12-01T03:43:29.546578+00:00",
+    "undefined_reasons": [
+      "no_eligible_paths"
+    ],
+    "original_analysis_runnable_from_data": false,
+    "uses_forecast_scores": false
+  },
+  "hourly_rows": 0,
+  "hourly_contracts": 0
+}
