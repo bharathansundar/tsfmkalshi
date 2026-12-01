@@ -1,0 +1,14 @@
+category = "Economics"
+window_start = "2025-12-01T00:00:00Z"
+window_end = "2026-12-01T00:00:00Z"
+validation_start = "2026-05-01T00:00:00Z"
+test_start = "2026-08-01T00:00:00Z"
+latest_model_release = "2025-10-30T14:58:57Z"
+volume_fraction = 0.10
+steps = 100
+origins = [50, 75, 90]
+price_horizons = [1, 5, 20]
+max_origin_spread = 0.25
+seed = 41916
+bootstrap_draws = 2000
+simulations = 1000000

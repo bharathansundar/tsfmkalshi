@@ -1,0 +1,10 @@
+split,events,contracts,median_life_days,median_spread_cents,category
+Train,31,75,28.0,4.0,Economics
+Validation,20,38,12.802083333333332,3.5,Economics
+Test,32,62,7.005208333333334,3.0,Economics
+Train,8,13,106.04166666666669,3.0,Politics
+Validation,9,10,7.0,1.0,Politics
+Test,31,59,1.1236111111111111,1.0,Politics
+Train,753,1332,1.5833333333333333,2.0,Climate and Weather
+Validation,504,820,1.5833333333333333,2.0,Climate and Weather
+Test,338,528,1.5833333333333333,2.0,Climate and Weather

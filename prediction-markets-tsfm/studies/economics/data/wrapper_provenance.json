@@ -1,0 +1,15 @@
+{
+  "pinned_commit": "7dbb6ee257873382f9ab14df8ac9abe29ddd471a",
+  "category": "Economics",
+  "method_changes": "Only category changed; unchanged original collector and sample.prepare. Catalog began at 1 request/sec, was ramped after sustained success; resumed candle collection began at 3 requests/sec after measured public-rate headers established a 200-token/sec refill. At assumed 50-token cost, 3/sec retains 25% headroom. HTTP 429 triggers cooldown and backoff.",
+  "data_sha256": {
+    "data\\collection_transport.json": "dd22d86a8eb28565474cf6b11ddd3f05cd23f0fba86dc43431b9970170c6285e",
+    "data\\contracts.csv.gz": "0e343d31f85bf32dfa7aafffc1773df30a121245f25be478b4a614c514b9e64f",
+    "data\\eligibility.json": "e41446526328dacdd1691771d4c5d234cd315ea79b74c91b8e31604e87d681c9",
+    "data\\hourly.csv.gz": "b3241441e7f98d23f4bb847f164bd367c92876959938c9893d01ec29e0601238",
+    "data\\paths.csv.gz": "f86af1ff6165047bbb1a03928d0eaae3a22ffbf1c8b86d08762a82e1608feb5b",
+    "data\\source.json": "b2e48b74fd4510db86399b204dc13285ff518bd3e7412d7e215bf8d893b1c601"
+  },
+  "resumed_transport_start_rps": 3,
+  "hashes_updated_utc": "2026-12-01T04:16:24.735778+00:00"
+}

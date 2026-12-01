@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-12-01T15:17:34.387651+00:00",
+  "command": "python scripts/rebuild_reports.py",
+  "scope": "Full offline reporting rebuild in an isolated scratch snapshot; no network or foundation forecasts",
+  "exit_code": 0,
+  "snapshot_started_utc": "2026-12-01T15:12:48.006233+00:00",
+  "snapshot_finished_utc": "2026-12-01T15:12:49.050319+00:00",
+  "script_sha256_tested": {
+    "category_presentation.py": "fdae22f341f095b92096cc9c0f22878a6d84da0a106a13b4e9cc6adc4234978a",
+    "category_summary.py": "a38f75ab662391fea28e155ea9d8290658b7f5a821b705c395c64d1216d037f1",
+    "download_weights.py": "5fa86c166de77243c7f58549b9c59ee6596f8304da84afd41f7073587b55e4dc",
+    "multicategory_presentation.py": "766eefeed3e9de76750ba90c2fd5d5cd4eae2e462419e19eec71cbfb4f118080",
+    "rebuild_reports.py": "0277ce8c0ee7ceff5a48447197a0f97f833786c57971d4421f5ac4ef5e2dd1a3",
+    "replicate.py": "1c776af16291670ef752f25430c9551839cf6a5d5d4622a2932313e834484525",
+    "transport.py": "cc4f178e9032675d2c29154065e1159fb5a59eac5a6e93d5a659b53712da9cb9",
+    "verify_replication.py": "45f9730fb946ed7feebf7a5f7ddaf8e3169052dd62c20cdad90e24bb6d3d10f1"
+  },
+  "branch_scripts_changed_after_snapshot": [
+    "category_presentation.py",
+    "multicategory_presentation.py"
+  ],
+  "upstream_tests": {
+    "original": 7,
+    "each_added_category": 6,
+    "all_passed": true
+  },
+  "numeric_report_tables_checked": 43,
+  "byte_identical_tables": 34,
+  "numerical_differences": [
+    {
+      "path": "results/comparisons.csv",
+      "differences_are_numeric_only": true,
+      "changed_numeric_cells": 4,
+      "max_absolute_difference": 8.881784197001252e-16
+    },
+    {
+      "path": "results/murphy.csv",
+      "differences_are_numeric_only": true,
+      "changed_numeric_cells": 5,
+      "max_absolute_difference": 2.7755575615628914e-17
+    },
+    {
+      "path": "results/mz-calibration.csv",
+      "differences_are_numeric_only": true,
+      "changed_numeric_cells": 24,
+      "max_absolute_difference": 1.5543122344752192e-15
+    },
+    {
+      "path": "results/price-test.csv",
+      "differences_are_numeric_only": true,
+      "changed_numeric_cells": 43,
+      "max_absolute_difference": 3.552713678800501e-15
+    },
+    {
+      "path": "results/primary-forest.csv",
+      "differences_are_numeric_only": true,
+      "changed_numeric_cells": 26,
+      "max_absolute_difference": 1.3322676295501878e-15
+    },
+    {
+      "path": "results/proper-scores.csv",
+      "differences_are_numeric_only": true,
+      "changed_numeric_cells": 1,
+      "max_absolute_difference": 1.3877787807814457e-17
+    },
+    {
+      "path": "results/recalibration.csv",
+      "differences_are_numeric_only": true,
+      "changed_numeric_cells": 13,
+      "max_absolute_difference": 5.329070518200751e-15
+    },
+    {
+      "path": "results/reliability.csv",
+      "differences_are_numeric_only": true,
+      "changed_numeric_cells": 35,
+      "max_absolute_difference": 3.3306690738754696e-16
+    },
+    {
+      "path": "results/selection.json",
+      "parsed_json_equal": false,
+      "differences_are_numeric_only": true,
+      "changed_numeric_fields": [
+        "horizon_p"
+      ],
+      "max_absolute_difference": 4.440892098500626e-16,
+      "best_foundation_unchanged": true,
+      "best_path_unchanged": true
+    }
+  ],
+  "combined_presentation_pages": 27,
+  "combined_numbered_slides": 22,
+  "scientific_tables_in_branch_unchanged": true,
+  "original_and_category_pdf_bytes_expected_to_differ": "PDF generation metadata and fresh font resources can change bytes; originals in the branch were not overwritten.",
+  "maximum_absolute_numeric_difference": 5.329070518200751e-15,
+  "unchanged_added_category_and_cross_category_tables": 33,
+  "interpretation": "All model selections and scientific conclusions reproduce. Original Science and Technology tables differ only by floating-point rounding no larger than 5.33e-15; all added-category and cross-category tables are byte-identical.",
+  "post_snapshot_change_notes": {
+    "category_presentation.py": "Portable docstring example and default shared-source root repaired. Full rebuild explicitly supplies --source and is unaffected; a separate --check-copy with omitted --source passed.",
+    "multicategory_presentation.py": "Final reporting-only builder was copied into scratch and rerun successfully; its script hash matches the current branch. Speaker notes and linked source paths pass checks."
+  },
+  "final_combined_builder_check": {
+    "status": "PASS",
+    "checked_at_utc": "2026-12-01T15:20:00.137995+00:00",
+    "builder_sha256": "083de09ef0b28555b73cc628869dc0699521bae26034ae3612514cc91436f679",
+    "exit_code": 0,
+    "pages": 27,
+    "numbered_slides": 22,
+    "no_unfilled_placeholders": true,
+    "speaker_notes_links_resolve": true,
+    "speaker_notes_identical_to_branch": true,
+    "branch_script_matches_tested_final_script": true
+  },
+  "post_check_git_byte_preservation": "After the scratch run, original artifact/config working-tree files were restored to their exact existing HEAD blobs to eliminate checkout-only CRLF translation. This changes no numeric values; byte-identical table counts above describe the explicitly dated scratch baseline. See git-byte-preservation.json."
+}

@@ -1,0 +1,252 @@
+{
+  "category": "Politics",
+  "catalog_contracts": 10028,
+  "catalog_events": 1964,
+  "selected_contracts": 1003,
+  "selected_events": 383,
+  "metadata_stage_counts": {
+    "no_unambiguous_maturity": 906,
+    "metadata_eligible_train": 18,
+    "metadata_eligible_test": 68,
+    "metadata_eligible_validation": 11
+  },
+  "reason_examples": {
+    "no_unambiguous_maturity": [
+      {
+        "ticker": "KXFEDCHAIRNOM-29-JS",
+        "title": "Will Trump next nominate Judy Shelton as Fed Chair?",
+        "rule": "If Judy Shelton is the first person formally nominated by the President to Fed Chair before Jan 20, 2029, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDCHAIRNOM-29-KW",
+        "title": "Will Trump next nominate Kevin Warsh as Fed Chair?",
+        "rule": "If Kevin Warsh is the first person formally nominated by the President to Fed Chair before Jan 20, 2029, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXGOVTSHUTDOWN-26FEB14",
+        "title": "Will the US government be shut down on Feb 14, 2026?",
+        "rule": "If the United States federal government is at least partially shut down due to a lapse of appropriations at 10:00 AM ET on Feb 14, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXGOVSHUTLENGTH-26FEB28-4D",
+        "title": "Will the federal government shut down for more than 4 days?",
+        "rule": "If the U.S. federal government is at least partially shut down for above 4 days between Jan 25, 2026 and Feb 28, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDCHAIRNOM-29-RREI",
+        "title": "Will Trump next nominate Rick Rieder as Fed Chair?",
+        "rule": "If Rick Rieder is the first person formally nominated by the President to Fed Chair before Jan 20, 2029, then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_train": [
+      {
+        "ticker": "KXGOVSHUT-26JAN31",
+        "title": "Will the government be shut down on January 31?",
+        "rule": "If the website of the U.S. Office of Personnel Management contains a notice that the government at least partially shut down on January 31, 2026 at 11:00 AM ET due to a lapse in appropriations, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAPRPOTUSEOY-26JAN01-40",
+        "title": "Will the President's approval rating be below 40 according to RealClearPolitics?",
+        "rule": "If the President's approval rating is below 40% at 11:00 AM ET on January 01, 2026 according to RealClearPolitics, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXMAMDANISWEARING-26JAN01-HPIK",
+        "title": "Will Hasan Piker attend Zohran Mamdani's swearing-in ceremony?",
+        "rule": "If Hasan Piker attends Zohran Mamdani's swearing-in ceremony on Jan 1, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXWHCOS-26",
+        "title": "Will Susie Wiles still be Trump's Chief of Staff on Jan 1, 2026?",
+        "rule": "If Susan Wiles is Chief of Staff to the President of the United States on Jan 1, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAPRPOTUS-26JAN09-42.0",
+        "title": "Will the President's approval rating be below 42.0 according to RealClearPolitics?",
+        "rule": "If the President's approval rating is below 42.0% at 11:00 AM ET on January 09, 2026 according to RealClearPolitics, then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_test": [
+      {
+        "ticker": "KXTRUMPAPPROVE-26OCT21-E38.6",
+        "title": "Will Trump's RCP approval average be exactly 38.6 on Oct 21, 2026?",
+        "rule": "If Trump's RCP approval average is exactly 38.6% at exactly 1:00 PM ET on Oct 21, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXTRUMPAPPROVE-26OCT09-U38.1",
+        "title": "Will Trump's RCP approval average be below 38.1 on Oct 9, 2026?",
+        "rule": "If Trump's RCP approval average is below 38.1% at exactly 1:00 PM ET on Oct 9, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXTRUMPAPPROVE-26OCT21-U38.6",
+        "title": "Will Trump's RCP approval average be below 38.6 on Oct 21, 2026?",
+        "rule": "If Trump's RCP approval average is below 38.6% at exactly 1:00 PM ET on Oct 21, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAPRPOTUS-26NOV06-37.2",
+        "title": "Will the President's approval rating be below 37.3 according to RealClearPolitics?",
+        "rule": "If the President's approval rating is below 37.3% at 11:00 AM ET on November 06, 2026 according to RealClearPolitics, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXTRUMPNOMNUM-26OCT25-T1",
+        "title": "Will there be at least 1 presidential nominations sent to the Senate in the week of Oct 25, 2026?",
+        "rule": "If Donald Trump has sent at least 1 nominations to the U.S. Senate from Oct 25, 2026 through Oct 31, 2026 (as checked on the \u201cPresidential Actions\u201d page at whitehouse.gov at 10:00 AM ET on Nov 1, 2026), then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_validation": [
+      {
+        "ticker": "KXVOTEHUBTRUMPUPDOWN-26JUN04",
+        "title": "Will Donald Trump's approval rating be above 39.3% for Jun 4, 2026?",
+        "rule": "If the VoteHub time-adjusted average for Donald Trump's approval rating is above 39.3% for Jun 4, 2026 (as checked at Jun 5, 2026 at 10:00 AM ET), then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXVOTEHUBTRUMPUPDOWN-26APR30",
+        "title": "Will Donald Trump's approval rating be above 38.7% for Apr 30, 2026?",
+        "rule": "If the VoteHub time-adjusted average for Donald Trump's approval rating is above 38.7% for Apr 30, 2026 (as checked at May 1, 2026 at 10:00 AM ET), then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAPRPOTUS-26JUL24-40.2",
+        "title": "Will the President's approval rating be below 40.2 according to RealClearPolitics?",
+        "rule": "If the President's approval rating is below 40.2% at 11:00 AM ET on July 24, 2026 according to RealClearPolitics, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAPRPOTUS-26JUL31-40.2",
+        "title": "Will the President's approval rating be below 40.2 according to RealClearPolitics?",
+        "rule": "If the President's approval rating is below 40.2% at 11:00 AM ET on July 31, 2026 according to RealClearPolitics, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAPRPOTUS-26JUL17-39.6",
+        "title": "Will the President's approval rating be below 39.6 according to RealClearPolitics?",
+        "rule": "If the President's approval rating is below 39.6% at 11:00 AM ET on July 17, 2026 according to RealClearPolitics, then the market resolves to Yes."
+      }
+    ]
+  },
+  "original_collector_candle_contracts": 97,
+  "original_collector_candle_requests": 99,
+  "original_module_hashes_match": true,
+  "config_changed_fields": [
+    "category"
+  ],
+  "metadata_eligible": {
+    "test": {
+      "event": 36,
+      "ticker": 68
+    },
+    "train": {
+      "event": 10,
+      "ticker": 18
+    },
+    "validation": {
+      "event": 10,
+      "ticker": 11
+    }
+  },
+  "final_cohort": {
+    "test": {
+      "event": 31,
+      "ticker": 59
+    },
+    "train": {
+      "event": 8,
+      "ticker": 13
+    },
+    "validation": {
+      "event": 9,
+      "ticker": 10
+    }
+  },
+  "path_rows": 8200,
+  "contracts_excluded_by_hourly_quotes_or_alignment": 15,
+  "score_blind_calculation_support": {
+    "checked_utc": "2026-12-01T04:23:45.824469+00:00",
+    "splits": {
+      "train": {
+        "contracts": 13,
+        "events": 8,
+        "outcomes": {
+          "0": 10,
+          "1": 3
+        }
+      },
+      "validation": {
+        "contracts": 10,
+        "events": 9,
+        "outcomes": {
+          "0": 5,
+          "1": 5
+        }
+      },
+      "test": {
+        "contracts": 59,
+        "events": 31,
+        "outcomes": {
+          "0": 40,
+          "1": 19
+        }
+      }
+    },
+    "price_targets": {
+      "1": {
+        "contracts": 4,
+        "events": 4,
+        "nonzero_changes": 4
+      },
+      "5": {
+        "contracts": 59,
+        "events": 31,
+        "nonzero_changes": 29
+      },
+      "20": {
+        "contracts": 56,
+        "events": 31,
+        "nonzero_changes": 55
+      }
+    },
+    "test_calibration": {
+      "50": {
+        "distinct_market_prices": 43,
+        "no_price_range": [
+          0.015,
+          0.585
+        ],
+        "yes_price_range": [
+          0.025,
+          0.945
+        ],
+        "complete_or_quasi_separation": false
+      },
+      "75": {
+        "distinct_market_prices": 38,
+        "no_price_range": [
+          0.015,
+          0.655
+        ],
+        "yes_price_range": [
+          0.015,
+          0.875
+        ],
+        "complete_or_quasi_separation": false
+      },
+      "90": {
+        "distinct_market_prices": 35,
+        "no_price_range": [
+          0.015,
+          0.83
+        ],
+        "yes_price_range": [
+          0.015,
+          0.985
+        ],
+        "complete_or_quasi_separation": false
+      }
+    },
+    "undefined_reasons": [],
+    "warnings": [],
+    "total_retained_events": 48,
+    "original_analysis_runnable_from_data": true,
+    "small_sample_below_10_test_events": false,
+    "small_sample_flag_is_exclusion": false,
+    "uses_forecast_scores": false
+  },
+  "hourly_rows": 37389,
+  "hourly_contracts": 97
+}

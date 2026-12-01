@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-12-01T15:15:19.732389+00:00",
+  "scope": "Candidate Git files only (tracked and nonignored additions); no .git or ignored caches scanned for publication",
+  "candidate_files": 276,
+  "high_confidence_secret_findings": [],
+  "credential_filenames": [],
+  "executable_local_account_path_findings": [],
+  "files_over_50MiB": [],
+  "largest_file": {
+    "path": "prediction-markets-tsfm/studies/climate-and-weather/provenance/final-snapshot/ready.json",
+    "bytes": 16099794
+  },
+  "status": "PASS",
+  "repair": "Removed an obsolete workspace-specific CLI example from category_presentation.py; no runtime behavior changed."
+}

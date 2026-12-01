@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "amazon/chronos-2",
+    "revision": "95a9710e2596287d08352589f42634fa5abdf0a7",
+    "filename": "config.json",
+    "path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\model-runtime\\weights\\chronos\\config.json",
+    "sha256": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+    "bytes": 1067,
+    "seconds": 0.19602200016379356,
+    "public_url": "https://huggingface.co/amazon/chronos-2/resolve/95a9710e2596287d08352589f42634fa5abdf0a7/config.json"
+  },
+  {
+    "repo": "amazon/chronos-2",
+    "revision": "95a9710e2596287d08352589f42634fa5abdf0a7",
+    "filename": "model.safetensors",
+    "path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\model-runtime\\weights\\chronos\\model.safetensors",
+    "sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+    "bytes": 477930472,
+    "seconds": 8.365690600126982,
+    "public_url": "https://huggingface.co/amazon/chronos-2/resolve/95a9710e2596287d08352589f42634fa5abdf0a7/model.safetensors"
+  },
+  {
+    "repo": "Prior-Labs/TabPFN-v2-reg",
+    "revision": "213f8e38ec399a2a385fa46cab6f22b95cd90de8",
+    "filename": "tabpfn-v2-regressor-2noar4o2.ckpt",
+    "path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\model-runtime\\weights\\tabpfn-v2-regressor-2noar4o2.ckpt",
+    "sha256": "e2d4a06eeb4521dee71fc68d819e277ffb97614cc3695dc9ac3030dd9da36c21",
+    "bytes": 44398487,
+    "seconds": 1.3638725001364946,
+    "public_url": "https://huggingface.co/Prior-Labs/TabPFN-v2-reg/resolve/213f8e38ec399a2a385fa46cab6f22b95cd90de8/tabpfn-v2-regressor-2noar4o2.ckpt"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "source_commit": "7dbb6ee257873382f9ab14df8ac9abe29ddd471a",
+  "source_sha256": {
+    "marketstudy/__init__.py": "de2594cca0c9d98c22b49c7fb561cb5a672368c5e4f531d1c294a120cb20af9b",
+    "marketstudy/brownian.py": "5566d8596861b4bdff85dfebc74cd054c6a2434e63b69480e1bd8a061eeeab37",
+    "marketstudy/clock.py": "fc76272e3a7b011cbaa9421045f772687f273121560814c7489b9f565435dfed",
+    "marketstudy/evaluate.py": "10d9c931c3310a3226728c705c6f30413fc08f38b34fbff453ca1b2b0f31e745",
+    "marketstudy/exchange.py": "f504606c7a7b1351d29156b2285203b83d74d698a335076660b5f9bd3a7b6f1f",
+    "marketstudy/figures.py": "fc7aa10293c84dbc1008b74ad549764fd6403c2d1a7859a771b372b618ce3f70",
+    "marketstudy/forecast.py": "772aba9f946239efc1c15ae0755cbafe82dd011a456287bcdca63adfe2c73541",
+    "marketstudy/foundations.py": "b7b0458557a845998db7c04f199747a8567ad68a9ea9ce070016dffb1e98e79d",
+    "marketstudy/gbc.py": "a2bd172a7d52075ba0efe70b407b9db1fe424184e979b85709e1d18cab98a00a",
+    "marketstudy/geometry.py": "4899e6af9a0d83ac5e835b5ba7985258f6d5b1696cc43c9e5e647c3a1f9da419",
+    "marketstudy/inference.py": "6f2dbc3bdbf3cf3102d5446bd509698ef83f3f981c5783f423184c5f8aa12aae",
+    "marketstudy/presentation.py": "c977530fe04685eb948f93468fae26ffd3dcebd4fd8fbe7cc7cce2f66984508b",
+    "marketstudy/sample.py": "4e363e8ff0e9eb6d05e1898efdef89189f22d859cb0b3ad82a129b23a0f8a852",
+    "study.toml": "7164f65148418b76e956fbc07df94b5bcfa51092d09da823dc4ef059a0b0142e",
+    "requirements.txt": "e61b68669ff44e5cc08ea30dc7f8fa8537bd49633e645429e79b5c9b1355f1c0",
+    "requirements-models.txt": "7319d5af754fbc6b3ae9e784e7e2d967b416125971e17a17d497c04245738ae2"
+  },
+  "gbc": {
+    "sha256": "18e8d11caa62ba8ad93cead1b6d50bc89ed07fced4db78130cd8263ea104f524",
+    "source_path": "results/gbc.pt"
+  }
+}

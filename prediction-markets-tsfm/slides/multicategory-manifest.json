@@ -1,0 +1,201 @@
+{
+  "template": "slides/main-template.pdf",
+  "pages": 27,
+  "numbered_slides": 22,
+  "source_template_pages_zero_based": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    null,
+    null,
+    null,
+    20,
+    21,
+    22,
+    23
+  ],
+  "added_pages_one_based": [
+    21,
+    22,
+    23
+  ],
+  "inference": "Original S&T Holm3; three added categories Holm9; original pointwise bootstrap intervals",
+  "scope": "Original slide models only; no backup analyses or supervised challenger extension",
+  "sources": [
+    {
+      "path": "results/comparisons.csv",
+      "sha256": "3bf9a3476cad55989037a9752eb0040bd97703fa6c31b234d19fdf93e2709c25"
+    },
+    {
+      "path": "results/proper-scores.csv",
+      "sha256": "5b6dad149445f641f72109105087620471a64f6f13aa0068d7251830b66e94df"
+    },
+    {
+      "path": "results/sample-counts.csv",
+      "sha256": "8209c7e168071cbe01026e8ed36499400c3c7afedde9c6efc89afd5c7366009a"
+    },
+    {
+      "path": "results/selection.json",
+      "sha256": "a218fe2bd3e720ddef2321aa47c4dbc6f3e5f380219b733d9ff8806c2c84fd43"
+    },
+    {
+      "path": "studies/economics/results/comparisons.csv",
+      "sha256": "42415f7f1af6d6f87963c5be81caf9efe6d7b8b9b8a93bc4656a63891fbfbc35"
+    },
+    {
+      "path": "studies/economics/results/proper-scores.csv",
+      "sha256": "f47ef2edb3a27a3ae80a6bd61f120e3ab37571608ade850283fe42af981e74eb"
+    },
+    {
+      "path": "studies/economics/results/sample-counts.csv",
+      "sha256": "8d28a67152edc8f1a314417cba7b0b338c50771a7595e0df9295b40dc5154669"
+    },
+    {
+      "path": "studies/economics/results/selection.json",
+      "sha256": "5eb58cf99f589dbb933d509b5b93b66a99aa6cb21b32a6ad4edf56066f901752"
+    },
+    {
+      "path": "studies/politics/results/comparisons.csv",
+      "sha256": "11b43a5e06677fec2b4e70e354ecd01bf5d84a7d648b3654cbc925956b6f9388"
+    },
+    {
+      "path": "studies/politics/results/proper-scores.csv",
+      "sha256": "df0d6e2747a44d0b134f69dcf5045ef6c84d2c854f58750f6b962c1b51fff006"
+    },
+    {
+      "path": "studies/politics/results/sample-counts.csv",
+      "sha256": "44ff155a770bfd2cede2b5452309da9939a01352a051258cc67a9c7d561d55f8"
+    },
+    {
+      "path": "studies/politics/results/selection.json",
+      "sha256": "a4c4b84b8d49e1e13be831e5f6d77a8ce008d3b060d6ef2199cf955e369d93d1"
+    },
+    {
+      "path": "studies/climate-and-weather/results/comparisons.csv",
+      "sha256": "8998a23d2071b3870edb345e615970e0a7c6313457821ce8abad76c02d757ce4"
+    },
+    {
+      "path": "studies/climate-and-weather/results/proper-scores.csv",
+      "sha256": "3c1013c721d724e1d4c2f5ca20ae1642332f3d3579724a01efb14da0df5de78a"
+    },
+    {
+      "path": "studies/climate-and-weather/results/sample-counts.csv",
+      "sha256": "46c064b98eccbde176590987568e3a60faf419c0d55315ec0db8f23dd2076f4b"
+    },
+    {
+      "path": "studies/climate-and-weather/results/selection.json",
+      "sha256": "03b127336675a464ff865e2f5550d637c1b48327c23fed36e074e488c9f2dc03"
+    },
+    {
+      "path": "results/category-summary/category-comparisons.csv",
+      "sha256": "25646d1bbafb28555fad251f2eef496f1eecddab10ef14bb4d6820137698e29b"
+    },
+    {
+      "path": "slides/main-template.pdf",
+      "sha256": "bf656e4744027482d88737132baf9d0f4cb79dcae32d0672a75e2e2b9fa85b3d"
+    },
+    {
+      "path": "marketstudy/presentation.py",
+      "sha256": "c977530fe04685eb948f93468fae26ffd3dcebd4fd8fbe7cc7cce2f66984508b"
+    },
+    {
+      "path": "results/murphy.csv",
+      "sha256": "3ea8ea67a2e3d946e92a2c2b3038bfe24b1d8873af2db801ee06f11a5884d93f"
+    },
+    {
+      "path": "results/mz-calibration.csv",
+      "sha256": "8f4366aba2db7eda1f39e57537d972cd7350a2a5992bf4277789d00815ea9e97"
+    },
+    {
+      "path": "results/price-test.csv",
+      "sha256": "759a1f42f44afdd328232617c25260a86ff24a2d8210242065f02576a4f9373f"
+    },
+    {
+      "path": "results/primary-forest.csv",
+      "sha256": "9a91a0fb5f277f22e633907143aed5b6ab88e9d89af7446825f03cb37e377adb"
+    },
+    {
+      "path": "results/recalibration.csv",
+      "sha256": "d033fc4486ed2711199420511833074f4310e549d5a3a129d0de5a23edf07c96"
+    },
+    {
+      "path": "results/reliability.csv",
+      "sha256": "64748dbf74259de17102d6704f2807f2489a7aedf08027306f9cceac946c0530"
+    },
+    {
+      "path": "figs/category-accuracy.pdf",
+      "sha256": "81838b7195793c3bb000e35b83a8e0b1f09de4127582280dea64fca83f9bc73e"
+    },
+    {
+      "path": "figs/increment-scale.pdf",
+      "sha256": "bd36103b228effb5a430a4de91b784e77c9014b70d56f84ba3eab9edc0f1c445"
+    },
+    {
+      "path": "figs/murphy-decomposition.pdf",
+      "sha256": "c2c868b009fb0968e457901f7d9513c33b095d72c9304c8c9ddada34c1200265"
+    },
+    {
+      "path": "figs/price-test.pdf",
+      "sha256": "fd9fc5c5671f9caaf3d20d3ca734ba83595fd5b18627e5d8c1815f3e66961d56"
+    },
+    {
+      "path": "figs/primary-forest.pdf",
+      "sha256": "239babbe8a8537ab2bc1f4ba771df2c4dc912ceba4f2b5490976a3c9f502ab21"
+    },
+    {
+      "path": "figs/prior-vs-scale-forest.pdf",
+      "sha256": "83c6edc891e4d169245438469fbd26a222ffdf9c0aa1cdce61e116f03a67d2b8"
+    },
+    {
+      "path": "figs/recalibration.pdf",
+      "sha256": "c5659d3ae1d8894d2c7c786eaaad70205466600f5dc3f4a00e5b957a43484684"
+    },
+    {
+      "path": "figs/reliability-market.pdf",
+      "sha256": "b1840d7ee24abc7faca6c5617fdc520255262a9529ae31256730dfb0d6912399"
+    },
+    {
+      "path": "figs/typical-paths.pdf",
+      "sha256": "7c8397655a1482622e2b5c810778b42984e9dea9f8a7bfa9509556670db9c0d2"
+    },
+    {
+      "path": "data/contracts.csv.gz",
+      "sha256": "44bf56cda32b45283d83998c358beff875622ac7a1419c38fae9f65b28e57c65"
+    },
+    {
+      "path": "data/hourly.csv.gz",
+      "sha256": "f09979fb3fbaadb79aa7b544b39239f098b628915320f9bd1bf1d47433302cc8"
+    },
+    {
+      "path": "data/paths.csv.gz",
+      "sha256": "268c4a44d9b1917eae9ba959b0c24c821f96d2e7559b032d46d9358be51037f9"
+    },
+    {
+      "path": "study.toml",
+      "sha256": "7164f65148418b76e956fbc07df94b5bcfa51092d09da823dc4ef059a0b0142e"
+    },
+    {
+      "path": "studies/climate-and-weather/results/recalibration.csv",
+      "sha256": "10453a0743ce8fee32492763262be0637a4ae06f33ee9e2d217dbd5343274bfc"
+    }
+  ],
+  "builder_sha256": "083de09ef0b28555b73cc628869dc0699521bae26034ae3612514cc91436f679",
+  "presentation_sha256": "bab7951cc5bc30b9dff87b67f39f81a7ab1eda3f66da5348a837b893a292b86b"
+}

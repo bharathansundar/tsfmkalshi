@@ -1,0 +1,113 @@
+{
+  "category": "politics",
+  "final_paths_sha256": "43f071d3736f3345a6707d9b90428c759ce64b386bb67d386be2c9fd288eb3ff",
+  "final_snapshot": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\politics\\20261201T042348569087Z-final\\ready.json",
+  "finished_utc": "2026-12-01T04:28:15.345519+00:00",
+  "stages": [
+    {
+      "arguments": [
+        "finalize",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics",
+        "--snapshot-ready",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\politics\\20261201T042348569087Z-final\\ready.json",
+        "--model",
+        "Chronos-2",
+        "--workers",
+        "4"
+      ],
+      "finished_utc": "2026-12-01T04:27:20.179382+00:00",
+      "script": "incremental_forecast.py"
+    },
+    {
+      "arguments": [
+        "finalize",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics",
+        "--snapshot-ready",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\politics\\20261201T042348569087Z-final\\ready.json",
+        "--model",
+        "TabPFN-TS",
+        "--workers",
+        "4"
+      ],
+      "finished_utc": "2026-12-01T04:27:22.970133+00:00",
+      "script": "incremental_forecast.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics",
+        "--stage",
+        "forecast",
+        "--model",
+        "Brownian"
+      ],
+      "finished_utc": "2026-12-01T04:27:31.026285+00:00",
+      "script": "replication-cli\\replicate.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics",
+        "--stage",
+        "forecast",
+        "--model",
+        "GBC"
+      ],
+      "finished_utc": "2026-12-01T04:27:39.023131+00:00",
+      "script": "replication-cli\\replicate.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics",
+        "--stage",
+        "evaluate"
+      ],
+      "finished_utc": "2026-12-01T04:27:44.675226+00:00",
+      "script": "replication-cli\\replicate.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics",
+        "--stage",
+        "figures"
+      ],
+      "finished_utc": "2026-12-01T04:28:08.791805+00:00",
+      "script": "replication-cli\\replicate.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics"
+      ],
+      "finished_utc": "2026-12-01T04:28:11.557932+00:00",
+      "script": "category-reporting\\category_presentation.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics",
+        "--deck"
+      ],
+      "finished_utc": "2026-12-01T04:28:15.336602+00:00",
+      "script": "verify_replication.py"
+    }
+  ],
+  "started_utc": "2026-12-01T04:24:16.250757+00:00",
+  "status": "complete"
+}

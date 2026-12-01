@@ -1,0 +1,86 @@
+{
+  "chunks": [
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0000-of-0004\\chunks\\4c5b5ec45384e2f1fdc7b7c3",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0000-of-0004\\chunks\\4dac624e7d47192a799929a7",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0000-of-0004\\chunks\\de78ffb71b6f67509c440f76",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0001-of-0004\\chunks\\13bb4f39e2c0979c4f4bee81",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0001-of-0004\\chunks\\86257d6899b467c9d59d3d45",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0001-of-0004\\chunks\\f2fc698e8c3ffd9562819b0f",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0002-of-0004\\chunks\\0faad637c40ccd17fd4d6d32",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0002-of-0004\\chunks\\a51bc6c019fc71c5e8d6e5cf",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0002-of-0004\\chunks\\fd9198caf2830c869621f6da",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0003-of-0004\\chunks\\b279a001f9f8bd3a5baf8aa0",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0003-of-0004\\chunks\\b83b465ff02ec49d1bb64b0c",
+    "\\\\?\\C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics\\incremental-forecasts\\Chronos-2\\shard-0003-of-0004\\chunks\\fb6055f9da7ba51b33d8c18c"
+  ],
+  "context": {
+    "config": {
+      "bootstrap_draws": 2000,
+      "category": "Economics",
+      "latest_model_release": "2025-10-30T14:58:57Z",
+      "max_origin_spread": 0.25,
+      "origins": [
+        50,
+        75,
+        90
+      ],
+      "price_horizons": [
+        1,
+        5,
+        20
+      ],
+      "seed": 41916,
+      "simulations": 1000000,
+      "steps": 100,
+      "test_start": "2026-08-01T00:00:00Z",
+      "validation_start": "2026-05-01T00:00:00Z",
+      "volume_fraction": 0.1,
+      "window_end": "2026-12-01T00:00:00Z",
+      "window_start": "2025-12-01T00:00:00Z"
+    },
+    "model": "Chronos-2",
+    "package_versions": {
+      "chronos-forecasting": "2.3.2",
+      "numpy": "2.3.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "tabpfn": "2.2.1",
+      "tabpfn-time-series": "1.0.6",
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6"
+    },
+    "python_version": "3.12.14",
+    "reuse_engine": true,
+    "source_commit": "7dbb6ee257873382f9ab14df8ac9abe29ddd471a",
+    "source_sha256": {
+      "__init__.py": "de2594cca0c9d98c22b49c7fb561cb5a672368c5e4f531d1c294a120cb20af9b",
+      "brownian.py": "5566d8596861b4bdff85dfebc74cd054c6a2434e63b69480e1bd8a061eeeab37",
+      "clock.py": "fc76272e3a7b011cbaa9421045f772687f273121560814c7489b9f565435dfed",
+      "evaluate.py": "10d9c931c3310a3226728c705c6f30413fc08f38b34fbff453ca1b2b0f31e745",
+      "exchange.py": "f504606c7a7b1351d29156b2285203b83d74d698a335076660b5f9bd3a7b6f1f",
+      "figures.py": "fc7aa10293c84dbc1008b74ad549764fd6403c2d1a7859a771b372b618ce3f70",
+      "forecast.py": "772aba9f946239efc1c15ae0755cbafe82dd011a456287bcdca63adfe2c73541",
+      "foundations.py": "b7b0458557a845998db7c04f199747a8567ad68a9ea9ce070016dffb1e98e79d",
+      "gbc.py": "a2bd172a7d52075ba0efe70b407b9db1fe424184e979b85709e1d18cab98a00a",
+      "geometry.py": "4899e6af9a0d83ac5e835b5ba7985258f6d5b1696cc43c9e5e647c3a1f9da419",
+      "inference.py": "6f2dbc3bdbf3cf3102d5446bd509698ef83f3f981c5783f423184c5f8aa12aae",
+      "sample.py": "4e363e8ff0e9eb6d05e1898efdef89189f22d859cb0b3ad82a129b23a0f8a852"
+    },
+    "version": 1,
+    "weight_sha256": {
+      "config.json": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+      "model.safetensors": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+    },
+    "workers": 4
+  },
+  "final_paths_sha256": "7aa1145a65332f2c6ba555d5db2cf7340f74dc7f06e5c35b4c318eeb7983a64f",
+  "final_ready": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\economics\\20261201T032417450123Z-final\\ready.json",
+  "outcome_rows": 300,
+  "output_sha256": {
+    "outcomes-Chronos-2.csv.gz": "aea7874dab13f56a6a4c3eefe6fc23130e2c858cf981ecb2b56626b06fd093f3",
+    "prices-Chronos-2.csv.gz": "f6e4d08437845bf734670b571a95a81a61104b96e469f70fc120dd1249462ca6"
+  },
+  "price_rows": 222,
+  "status": "complete",
+  "tickers": 100
+}

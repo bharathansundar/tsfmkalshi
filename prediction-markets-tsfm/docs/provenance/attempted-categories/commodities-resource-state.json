@@ -1,0 +1,15 @@
+{
+  "category": "Commodities",
+  "slug": "commodities",
+  "recorded_utc": "2026-12-01T05:07:09.4653704Z",
+  "status": "resource_deferred",
+  "scientifically_ineligible": false,
+  "runnable": null,
+  "uses_forecast_scores": false,
+  "required_candle_requests": 67050,
+  "resource_threshold": 10000,
+  "candle_requests_made": 0,
+  "catalog_complete": true,
+  "amendment_file": "resource-priority-amendment.json",
+  "reason": "Exact acquisition burden exceeds the frozen resource criterion; resume Climate and Weather."
+}

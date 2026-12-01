@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-12-01T05:08:48.9970521Z",
+  "category": "Climate and Weather",
+  "adjustment": "Explicit max-rps3.5 and start-rps3.5; default max remains3 for all other callers",
+  "measured_headers": {
+    "limit": 600,
+    "cost": 50,
+    "remaining": 550,
+    "reset_seconds_until_full": 0.25
+  },
+  "inferred_refill_tokens_per_second": 200,
+  "assumed_tokens_per_request": 50,
+  "capped_requests_per_second": 3.5,
+  "budget_use_tokens_per_second": 175,
+  "budget_headroom_fraction": 0.125,
+  "official_source": "https://docs.kalshi.com/getting_started/rate_limits",
+  "observed_evidence": "observed-public-rate-budget.json; Economics/Elections/Politics/Climate/Commodities progress headers",
+  "retained": "All HTTP429 exponential backoff and Retry-After cooldown behavior; all caches",
+  "scientific_method_changes": "None",
+  "request_batching_changes": "None",
+  "resource_threshold_changes": "None",
+  "authorized_by": "Coordinating agent explicit message before restart"
+}

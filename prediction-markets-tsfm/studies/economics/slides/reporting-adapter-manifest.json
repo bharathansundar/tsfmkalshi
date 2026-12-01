@@ -1,0 +1,38 @@
+{
+  "category": "Economics",
+  "pages": 24,
+  "template_sha256": "bf656e4744027482d88737132baf9d0f4cb79dcae32d0672a75e2e2b9fa85b3d",
+  "original_presentation_source_sha256": "c977530fe04685eb948f93468fae26ffd3dcebd4fd8fbe7cc7cce2f66984508b",
+  "note_copy_by_zero_based_page": {
+    "4": "At 75%, Chronos-2 minus market: +1.57 (+0.04 to +3.01) Brier points. GBC minus Chronos-2: -1.18 (-2.74 to +0.58). Holm p: C1 0.162, C3 0.360.",
+    "16": "Chronos-2 at 75%: +1.57 (+0.04 to +3.01) vs market and +2.12 (-1.40 to +5.21) vs recalibrated price. Across-origin test p = 0.873.",
+    "17": "After recalibration, Brownian gained -0.03 Brier points (95% CI -0.17 to 0.12). The 95% interval includes zero.",
+    "18": "Chronos-2 one-step skill: 3.8% (95% CI -14.2% to 17.8%). 1/12 drift intervals exclude zero (unadjusted). Only fresh future books enter the score.",
+    "19": "GBC minus Chronos-2: -1.18 (-2.74 to +0.58) Brier points at 75%. C3 Holm p = 0.360. Negative differences favor GBC.",
+    "22": "At 75%, the primary test does not establish that Chronos-2 improves on the current midquote (Holm p = 0.162)."
+  },
+  "paragraph_copy": [
+    {
+      "page": 6,
+      "heading": "State-dependent noise",
+      "body": "The plot compares hourly price variation with the diffusion reference across starting prices."
+    },
+    {
+      "page": 21,
+      "heading": "Validation recalibration",
+      "body": "1 of 4 model gain estimates changed sign after recalibration. The correction uses the validation sample."
+    },
+    {
+      "page": 21,
+      "heading": "Available future prices",
+      "body": "Matched R4 event counts: 29 at 1 step, 32 at 5 steps, 7 at 20 steps. Models use identical observed targets."
+    },
+    {
+      "page": 21,
+      "heading": "What is left",
+      "body": "Further categories and future events remain untested. Proper scores do not measure net-of-spread trading returns."
+    }
+  ],
+  "analysis_changed": false,
+  "presentation_sha256": "4359400a785b2627357b5a0572ed1527adc75ce829e62c71df8fde764cdfc112"
+}
