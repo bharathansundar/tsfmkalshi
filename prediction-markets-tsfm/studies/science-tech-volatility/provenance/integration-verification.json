@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "parent_branch": "codex/multi-category-results",
+  "parent_commit": "f09ace9aaf46d714072c0ef941684b3689f23a14",
+  "original_source_and_results_unchanged": true,
+  "unchanged_paths": [
+    "marketstudy",
+    "data",
+    "results",
+    "studies/economics",
+    "studies/politics",
+    "studies/climate-and-weather",
+    "slides/presentation.pdf",
+    "slides/main-template.pdf",
+    "figs/multicategory"
+  ],
+  "source_hashes_checked": 12,
+  "result_hashes_checked": 33,
+  "slide_source_hashes_checked": 46,
+  "pdf_pages": 28,
+  "numbered_slides": 23,
+  "added_volatility_pdf_page": 21,
+  "existing_unit_tests_passed": 7,
+  "visual_review": "New slide, affected summary, all new figures and full-deck contact sheet inspected"
+}

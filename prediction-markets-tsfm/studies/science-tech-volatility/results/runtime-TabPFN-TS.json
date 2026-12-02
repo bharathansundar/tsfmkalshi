@@ -1,0 +1,19 @@
+{
+  "model": "TabPFN-TS",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "chronos-forecasting": "2.3.2",
+    "tabpfn": "2.2.1",
+    "tabpfn-time-series": "1.0.6",
+    "scikit-learn": "1.6.1"
+  },
+  "checkpoint_sha256": {
+    "tabpfn-v2-regressor-2noar4o2.ckpt": "e2d4a06eeb4521dee71fc68d819e277ffb97614cc3695dc9ac3030dd9da36c21"
+  },
+  "source": "New direct volatility inference",
+  "seconds": 142.55772159993649,
+  "contracts": 70
+}

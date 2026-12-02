@@ -1,0 +1,905 @@
+{
+  "s000": {
+    "event": "KXANTHSHARE-26NOV23",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795269600.0,
+    "ticker": "KXANTHSHARE-26NOV23-5.6"
+  },
+  "s001": {
+    "event": "KXANTHSHARE-26NOV23",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795269600.0,
+    "ticker": "KXANTHSHARE-26NOV23-5.8"
+  },
+  "s002": {
+    "event": "KXANTHSHARE-26NOV23",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795269600.0,
+    "ticker": "KXANTHSHARE-26NOV23-5.9"
+  },
+  "s003": {
+    "event": "KXANTHSHARE-26NOV23",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795269600.0,
+    "ticker": "KXANTHSHARE-26NOV23-6.0"
+  },
+  "s004": {
+    "event": "KXANTHSHARE-26NOV30",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795874400.0,
+    "ticker": "KXANTHSHARE-26NOV30-5.4"
+  },
+  "s005": {
+    "event": "KXANTHSHARE-26OCT19",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792249200.0,
+    "ticker": "KXANTHSHARE-26OCT19-4.5"
+  },
+  "s006": {
+    "event": "KXANTHSHARE-26OCT26",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792846800.0,
+    "ticker": "KXANTHSHARE-26OCT26-5.4"
+  },
+  "s007": {
+    "event": "KXANTHSHARE-26SEP21",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1789822800.0,
+    "ticker": "KXANTHSHARE-26SEP21-2.65"
+  },
+  "s008": {
+    "event": "KXANTHSHARE-26SEP21",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1789822800.0,
+    "ticker": "KXANTHSHARE-26SEP21-2.85"
+  },
+  "s009": {
+    "event": "KXANTHSHARE-26SEP28",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790427600.0,
+    "ticker": "KXANTHSHARE-26SEP28-2.6"
+  },
+  "s010": {
+    "event": "KXANTHSHARE-26SEP28",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790427600.0,
+    "ticker": "KXANTHSHARE-26SEP28-2.7"
+  },
+  "s011": {
+    "event": "KXANTHSHARE-26SEP28",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790427600.0,
+    "ticker": "KXANTHSHARE-26SEP28-2.8"
+  },
+  "s012": {
+    "event": "KXCHINAAI-26JUL27",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1785020400.0,
+    "ticker": "KXCHINAAI-26JUL27-MOON"
+  },
+  "s013": {
+    "event": "KXCODEAI-26JUL31",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1784847600.0,
+    "ticker": "KXCODEAI-26JUL31-CLAU"
+  },
+  "s014": {
+    "event": "KXCODEAI-26JUN30",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1782208800.0,
+    "ticker": "KXCODEAI-26JUN30-CHAT"
+  },
+  "s015": {
+    "event": "KXCODEAI-26JUN30",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1782208800.0,
+    "ticker": "KXCODEAI-26JUN30-CLAU"
+  },
+  "s016": {
+    "event": "KXCODEAI-26SEP30",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790128800.0,
+    "ticker": "KXCODEAI-26SEP30-GEMI"
+  },
+  "s017": {
+    "event": "KXCODINGMODEL-26JAN",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1762675200.0,
+    "ticker": "KXCODINGMODEL-26JAN-ANTH"
+  },
+  "s018": {
+    "event": "KXCODINGMODEL-26JAN",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1762675200.0,
+    "ticker": "KXCODINGMODEL-26JAN-GOOG"
+  },
+  "s019": {
+    "event": "KXCODINGMODEL-26JAN",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1762675200.0,
+    "ticker": "KXCODINGMODEL-26JAN-OPEN"
+  },
+  "s020": {
+    "event": "KXDEEPSHARE-26OCT05",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791036000.0,
+    "ticker": "KXDEEPSHARE-26OCT05-22.0"
+  },
+  "s021": {
+    "event": "KXDEEPSHARE-26OCT12",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791637200.0,
+    "ticker": "KXDEEPSHARE-26OCT12-23.4"
+  },
+  "s022": {
+    "event": "KXDEEPSHARE-26OCT12",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791637200.0,
+    "ticker": "KXDEEPSHARE-26OCT12-24.6"
+  },
+  "s023": {
+    "event": "KXDEEPSHARE-26OCT19",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792249200.0,
+    "ticker": "KXDEEPSHARE-26OCT19-24.1"
+  },
+  "s024": {
+    "event": "KXDEEPSHARE-26OCT19",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792249200.0,
+    "ticker": "KXDEEPSHARE-26OCT19-24.4"
+  },
+  "s025": {
+    "event": "KXDEEPSHARE-26OCT19",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792249200.0,
+    "ticker": "KXDEEPSHARE-26OCT19-24.7"
+  },
+  "s026": {
+    "event": "KXDEEPSHARE-26OCT26",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792846800.0,
+    "ticker": "KXDEEPSHARE-26OCT26-26.4"
+  },
+  "s027": {
+    "event": "KXDEEPSHARE-26SEP21",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1789822800.0,
+    "ticker": "KXDEEPSHARE-26SEP21-24.7"
+  },
+  "s028": {
+    "event": "KXDEEPSHARE-26SEP28",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790427600.0,
+    "ticker": "KXDEEPSHARE-26SEP28-24.1"
+  },
+  "s029": {
+    "event": "KXDEEPSHARE-26SEP28",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790427600.0,
+    "ticker": "KXDEEPSHARE-26SEP28-24.9"
+  },
+  "s030": {
+    "event": "KXGOOGSHARE-26NOV23",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795269600.0,
+    "ticker": "KXGOOGSHARE-26NOV23-16.0"
+  },
+  "s031": {
+    "event": "KXGOOGSHARE-26OCT05",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791036000.0,
+    "ticker": "KXGOOGSHARE-26OCT05-20.8"
+  },
+  "s032": {
+    "event": "KXGOOGSHARE-26OCT05",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791036000.0,
+    "ticker": "KXGOOGSHARE-26OCT05-21.4"
+  },
+  "s033": {
+    "event": "KXGOOGSHARE-26OCT05",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791036000.0,
+    "ticker": "KXGOOGSHARE-26OCT05-22.5"
+  },
+  "s034": {
+    "event": "KXGOOGSHARE-26OCT26",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792846800.0,
+    "ticker": "KXGOOGSHARE-26OCT26-19.0"
+  },
+  "s035": {
+    "event": "KXGOOGSHARE-26OCT26",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792846800.0,
+    "ticker": "KXGOOGSHARE-26OCT26-20.1"
+  },
+  "s036": {
+    "event": "KXGOOGSHARE-26SEP21",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1789822800.0,
+    "ticker": "KXGOOGSHARE-26SEP21-18.3"
+  },
+  "s037": {
+    "event": "KXGOOGSHARE-26SEP21",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1789822800.0,
+    "ticker": "KXGOOGSHARE-26SEP21-18.6"
+  },
+  "s038": {
+    "event": "KXGOOGSHARE-26SEP21",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1789822800.0,
+    "ticker": "KXGOOGSHARE-26SEP21-18.8"
+  },
+  "s039": {
+    "event": "KXLLM1-25DEC31",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1758099600.0,
+    "ticker": "KXLLM1-25DEC31-A"
+  },
+  "s040": {
+    "event": "KXLLM1-25DEC31",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1758099600.0,
+    "ticker": "KXLLM1-25DEC31-GOOG"
+  },
+  "s041": {
+    "event": "KXLLM1-25DEC31",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1758099600.0,
+    "ticker": "KXLLM1-25DEC31-OAI"
+  },
+  "s042": {
+    "event": "KXLLM1-25DEC31",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1758099600.0,
+    "ticker": "KXLLM1-25DEC31-XAI"
+  },
+  "s043": {
+    "event": "KXLLM1-25NOV30",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1762052400.0,
+    "ticker": "KXLLM1-25NOV30-A"
+  },
+  "s044": {
+    "event": "KXLLM1-25NOV30",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1762052400.0,
+    "ticker": "KXLLM1-25NOV30-GOOG"
+  },
+  "s045": {
+    "event": "KXLLM1-26APR25",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1776974400.0,
+    "ticker": "KXLLM1-26APR25-ANTH"
+  },
+  "s046": {
+    "event": "KXLLM1-26APR25",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1776974400.0,
+    "ticker": "KXLLM1-26APR25-OPEN"
+  },
+  "s047": {
+    "event": "KXLLM1-26APR30",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1776866400.0,
+    "ticker": "KXLLM1-26APR30-A"
+  },
+  "s048": {
+    "event": "KXLLM1-26APR30",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1776866400.0,
+    "ticker": "KXLLM1-26APR30-OAI"
+  },
+  "s049": {
+    "event": "KXLLM1-26FEB07",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1770325200.0,
+    "ticker": "KXLLM1-26FEB07-A"
+  },
+  "s050": {
+    "event": "KXLLM1-26FEB07",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1770325200.0,
+    "ticker": "KXLLM1-26FEB07-GOOG"
+  },
+  "s051": {
+    "event": "KXLLM1-26FEB14",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1770930000.0,
+    "ticker": "KXLLM1-26FEB14-A"
+  },
+  "s052": {
+    "event": "KXLLM1-26FEB14",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1770930000.0,
+    "ticker": "KXLLM1-26FEB14-GOOG"
+  },
+  "s053": {
+    "event": "KXLLM1-26FEB28",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1771642800.0,
+    "ticker": "KXLLM1-26FEB28-A"
+  },
+  "s054": {
+    "event": "KXLLM1-26FEB28",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1771642800.0,
+    "ticker": "KXLLM1-26FEB28-GOOG"
+  },
+  "s055": {
+    "event": "KXLLM1-26FEB28",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1771642800.0,
+    "ticker": "KXLLM1-26FEB28-OAI"
+  },
+  "s056": {
+    "event": "KXLLM1-26JAN17",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1768467600.0,
+    "ticker": "KXLLM1-26JAN17-GOOG"
+  },
+  "s057": {
+    "event": "KXLLM1-26JAN31",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1769158800.0,
+    "ticker": "KXLLM1-26JAN31-GOOG"
+  },
+  "s058": {
+    "event": "KXLLM1-26JAN31",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1769158800.0,
+    "ticker": "KXLLM1-26JAN31-XAI"
+  },
+  "s059": {
+    "event": "KXLLM1-26JUL31",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1784815200.0,
+    "ticker": "KXLLM1-26JUL31-A"
+  },
+  "s060": {
+    "event": "KXLLM1-26MAR28",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1774555200.0,
+    "ticker": "KXLLM1-26MAR28-ANTH"
+  },
+  "s061": {
+    "event": "KXLLM1-26MAR31",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1774252800.0,
+    "ticker": "KXLLM1-26MAR31-A"
+  },
+  "s062": {
+    "event": "KXLLM1-26MAY23",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1779393600.0,
+    "ticker": "KXLLM1-26MAY23-ANTH"
+  },
+  "s063": {
+    "event": "KXLLM1-26NOV16",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1794690000.0,
+    "ticker": "KXLLM1-26NOV16-ANTH"
+  },
+  "s064": {
+    "event": "KXLLM1-26NOV16",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1794690000.0,
+    "ticker": "KXLLM1-26NOV16-GOOG"
+  },
+  "s065": {
+    "event": "KXLLM1-26NOV30",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795413600.0,
+    "ticker": "KXLLM1-26NOV30-A"
+  },
+  "s066": {
+    "event": "KXLLM1-26NOV30",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795413600.0,
+    "ticker": "KXLLM1-26NOV30-GOOG"
+  },
+  "s067": {
+    "event": "KXLLM1-26OCT12",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791662400.0,
+    "ticker": "KXLLM1-26OCT12-GOOG"
+  },
+  "s068": {
+    "event": "KXLLM1-26OCT31",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792764000.0,
+    "ticker": "KXLLM1-26OCT31-A"
+  },
+  "s069": {
+    "event": "KXLLM1-26OCT31",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792764000.0,
+    "ticker": "KXLLM1-26OCT31-GOOG"
+  },
+  "s070": {
+    "event": "KXMATHAI-26JUL31",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1784847600.0,
+    "ticker": "KXMATHAI-26JUL31-CLAU"
+  },
+  "s071": {
+    "event": "KXOPENSHARE-26OCT05",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791036000.0,
+    "ticker": "KXOPENSHARE-26OCT05-18.1"
+  },
+  "s072": {
+    "event": "KXOPENSHARE-26OCT05",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791036000.0,
+    "ticker": "KXOPENSHARE-26OCT05-18.5"
+  },
+  "s073": {
+    "event": "KXOPENSHARE-26OCT12",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1791637200.0,
+    "ticker": "KXOPENSHARE-26OCT12-18.7"
+  },
+  "s074": {
+    "event": "KXOPENSHARE-26OCT19",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792249200.0,
+    "ticker": "KXOPENSHARE-26OCT19-18.1"
+  },
+  "s075": {
+    "event": "KXOPENSHARE-26OCT19",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792249200.0,
+    "ticker": "KXOPENSHARE-26OCT19-18.4"
+  },
+  "s076": {
+    "event": "KXOPENSHARE-26OCT19",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792249200.0,
+    "ticker": "KXOPENSHARE-26OCT19-18.8"
+  },
+  "s077": {
+    "event": "KXOPENSHARE-26OCT26",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1792846800.0,
+    "ticker": "KXOPENSHARE-26OCT26-18.4"
+  },
+  "s078": {
+    "event": "KXOPENSHARE-26SEP28",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790427600.0,
+    "ticker": "KXOPENSHARE-26SEP28-17.8"
+  },
+  "s079": {
+    "event": "KXOPENSOURCESHARE-26NOV28",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795744800.0,
+    "ticker": "KXOPENSOURCESHARE-26NOV28-T67.8"
+  },
+  "s080": {
+    "event": "KXOSSPEND-26NOV26",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1795658400.0,
+    "ticker": "KXOSSPEND-26NOV26-T23P4"
+  },
+  "s081": {
+    "event": "KXTECHRANKLISTAICODE-26APR30",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1776931200.0,
+    "ticker": "KXTECHRANKLISTAICODE-26APR30-CHAT"
+  },
+  "s082": {
+    "event": "KXTECHRANKLISTAICODE-26JUL13",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1783800000.0,
+    "ticker": "KXTECHRANKLISTAICODE-26JUL13-CLAU"
+  },
+  "s083": {
+    "event": "KXTECHRANKLISTAICODE-26JUL20",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1784404800.0,
+    "ticker": "KXTECHRANKLISTAICODE-26JUL20-KIMI"
+  },
+  "s084": {
+    "event": "KXTECHRANKLISTAICODE-26JUN13",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1781208000.0,
+    "ticker": "KXTECHRANKLISTAICODE-26JUN13-CHAT"
+  },
+  "s085": {
+    "event": "KXTECHRANKLISTAICODE-26SEP30",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790128800.0,
+    "ticker": "KXTECHRANKLISTAICODE-26SEP30-CLAU"
+  },
+  "s086": {
+    "event": "KXTENCENTSHARE-26SEP21",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1789822800.0,
+    "ticker": "KXTENCENTSHARE-26SEP21-6.1"
+  },
+  "s087": {
+    "event": "KXTENCENTSHARE-26SEP21",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1789822800.0,
+    "ticker": "KXTENCENTSHARE-26SEP21-6.4"
+  },
+  "s088": {
+    "event": "KXTOPMODEL-25DEC",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1766545200.0,
+    "ticker": "KXTOPMODEL-25DEC-GEMI"
+  },
+  "s089": {
+    "event": "KXTOPMODEL-25DEC",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1766764800.0,
+    "ticker": "KXTOPMODEL-25DEC-GPT-5.2"
+  },
+  "s090": {
+    "event": "KXTOPMODEL-26APR18",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1776369600.0,
+    "ticker": "KXTOPMODEL-26APR18-CLAUT"
+  },
+  "s091": {
+    "event": "KXTOPMODEL-26APR25",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1776974400.0,
+    "ticker": "KXTOPMODEL-26APR25-CLAUT"
+  },
+  "s092": {
+    "event": "KXTOPMODEL-26APR30",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1776913200.0,
+    "ticker": "KXTOPMODEL-26APR30-CLAUT"
+  },
+  "s093": {
+    "event": "KXTOPMODEL-26AUG10",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1786219200.0,
+    "ticker": "KXTOPMODEL-26AUG10-CLAU5"
+  },
+  "s094": {
+    "event": "KXTOPMODEL-26AUG17",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1786824000.0,
+    "ticker": "KXTOPMODEL-26AUG17-CLAU5"
+  },
+  "s095": {
+    "event": "KXTOPMODEL-26AUG31",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1787580000.0,
+    "ticker": "KXTOPMODEL-26AUG31-CLAU5"
+  },
+  "s096": {
+    "event": "KXTOPMODEL-26FEB07",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1770325200.0,
+    "ticker": "KXTOPMODEL-26FEB07-GEMI"
+  },
+  "s097": {
+    "event": "KXTOPMODEL-26FEB14",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1770930000.0,
+    "ticker": "KXTOPMODEL-26FEB14-CLAU"
+  },
+  "s098": {
+    "event": "KXTOPMODEL-26FEB14",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1770976800.0,
+    "ticker": "KXTOPMODEL-26FEB14-CLAUT"
+  },
+  "s099": {
+    "event": "KXTOPMODEL-26FEB21",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1771538400.0,
+    "ticker": "KXTOPMODEL-26FEB21-CLAU"
+  },
+  "s100": {
+    "event": "KXTOPMODEL-26FEB21",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1771538400.0,
+    "ticker": "KXTOPMODEL-26FEB21-CLAUT"
+  },
+  "s101": {
+    "event": "KXTOPMODEL-26FEB28",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1771909200.0,
+    "ticker": "KXTOPMODEL-26FEB28-CLAU6"
+  },
+  "s102": {
+    "event": "KXTOPMODEL-26FEB28",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1771884000.0,
+    "ticker": "KXTOPMODEL-26FEB28-CLAUT"
+  },
+  "s103": {
+    "event": "KXTOPMODEL-26JAN",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1769209200.0,
+    "ticker": "KXTOPMODEL-26JAN-GEMI"
+  },
+  "s104": {
+    "event": "KXTOPMODEL-26JUL06",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1783195200.0,
+    "ticker": "KXTOPMODEL-26JUL06-CLAUF"
+  },
+  "s105": {
+    "event": "KXTOPMODEL-26JUL13",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1783800000.0,
+    "ticker": "KXTOPMODEL-26JUL13-CLAUT"
+  },
+  "s106": {
+    "event": "KXTOPMODEL-26JUL27",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1785009600.0,
+    "ticker": "KXTOPMODEL-26JUL27-CLAUT"
+  },
+  "s107": {
+    "event": "KXTOPMODEL-26JUL31",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1785420000.0,
+    "ticker": "KXTOPMODEL-26JUL31-CLAU5"
+  },
+  "s108": {
+    "event": "KXTOPMODEL-26JUN06",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1780603200.0,
+    "ticker": "KXTOPMODEL-26JUN06-CLAUT"
+  },
+  "s109": {
+    "event": "KXTOPMODEL-26JUN13",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1781208000.0,
+    "ticker": "KXTOPMODEL-26JUN13-CLAUT"
+  },
+  "s110": {
+    "event": "KXTOPMODEL-26JUN20",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1781812800.0,
+    "ticker": "KXTOPMODEL-26JUN20-CLAUF"
+  },
+  "s111": {
+    "event": "KXTOPMODEL-26JUN20",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1781812800.0,
+    "ticker": "KXTOPMODEL-26JUN20-CLAUT"
+  },
+  "s112": {
+    "event": "KXTOPMODEL-26MAR07",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1772766000.0,
+    "ticker": "KXTOPMODEL-26MAR07-CLAU"
+  },
+  "s113": {
+    "event": "KXTOPMODEL-26MAR14",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1773345600.0,
+    "ticker": "KXTOPMODEL-26MAR14-CLAU"
+  },
+  "s114": {
+    "event": "KXTOPMODEL-26MAR14",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1773345600.0,
+    "ticker": "KXTOPMODEL-26MAR14-CLAUT"
+  },
+  "s115": {
+    "event": "KXTOPMODEL-26MAR21",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1773950400.0,
+    "ticker": "KXTOPMODEL-26MAR21-CLAU"
+  },
+  "s116": {
+    "event": "KXTOPMODEL-26MAR21",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1773950400.0,
+    "ticker": "KXTOPMODEL-26MAR21-CLAUT"
+  },
+  "s117": {
+    "event": "KXTOPMODEL-26MAR31",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1774317600.0,
+    "ticker": "KXTOPMODEL-26MAR31-CLAU"
+  },
+  "s118": {
+    "event": "KXTOPMODEL-26MAR31",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1774317600.0,
+    "ticker": "KXTOPMODEL-26MAR31-CLAUT"
+  },
+  "s119": {
+    "event": "KXTOPMODEL-26MAY30",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1779998400.0,
+    "ticker": "KXTOPMODEL-26MAY30-CLAU"
+  },
+  "s120": {
+    "event": "KXTOPMODEL-26MAY30",
+    "split": "validation",
+    "context_end": 96,
+    "origin": 1779998400.0,
+    "ticker": "KXTOPMODEL-26MAY30-CLAUT"
+  },
+  "s121": {
+    "event": "KXTOPMODEL-26SEP30",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790193600.0,
+    "ticker": "KXTOPMODEL-26SEP30-CLF51M"
+  },
+  "s122": {
+    "event": "KXWAYMOCITIES-25",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1759788000.0,
+    "ticker": "KXWAYMOCITIES-25-3"
+  },
+  "s123": {
+    "event": "KXWAYMOCITIES-25",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1759028400.0,
+    "ticker": "KXWAYMOCITIES-25-4"
+  },
+  "s124": {
+    "event": "KXWAYMOCITIES-25",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1759028400.0,
+    "ticker": "KXWAYMOCITIES-25-5"
+  },
+  "s125": {
+    "event": "KXWAYMOCITIES-25",
+    "split": "train",
+    "context_end": 96,
+    "origin": 1759028400.0,
+    "ticker": "KXWAYMOCITIES-25-6"
+  },
+  "s126": {
+    "event": "KXXIAOMISHARE-26AUG24",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1788008400.0,
+    "ticker": "KXXIAOMISHARE-26AUG24-2.0"
+  },
+  "s127": {
+    "event": "KXXIAOMISHARE-26SEP28",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790434800.0,
+    "ticker": "KXXIAOMISHARE-26SEP28-2.1"
+  },
+  "s128": {
+    "event": "KXXIAOMISHARE-26SEP28",
+    "split": "test",
+    "context_end": 96,
+    "origin": 1790434800.0,
+    "ticker": "KXXIAOMISHARE-26SEP28-2.5"
+  }
+}

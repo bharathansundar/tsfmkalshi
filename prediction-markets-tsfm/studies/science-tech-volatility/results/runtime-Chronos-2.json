@@ -1,0 +1,20 @@
+{
+  "model": "Chronos-2",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "chronos-forecasting": "2.3.2",
+    "tabpfn": "2.2.1",
+    "tabpfn-time-series": "1.0.6",
+    "scikit-learn": "1.6.1"
+  },
+  "checkpoint_sha256": {
+    "chronos/config.json": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+    "chronos/model.safetensors": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+  },
+  "source": "New direct volatility inference",
+  "seconds": 60.04287179931998,
+  "contracts": 70
+}

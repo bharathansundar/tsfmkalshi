@@ -1,0 +1,62 @@
+{
+  "question": "Q3: Can direct forecasts of future realized price variance improve on forecasts made from recent market volatility?",
+  "recorded_before_new_forecast_comparisons": false,
+  "status": "Exploratory new task on an already inspected historical cohort; not preregistered independent confirmation",
+  "category": "Science and Technology",
+  "source_commit": "f09ace9aaf46d714072c0ef941684b3689f23a14",
+  "origin": "Latest completed exchange hour at or before the original 75-percent scheduled-life origin",
+  "target": "Sum of squared hourly midpoint changes over the next 6, 12 or 24 hours, on probability scale",
+  "primary_horizon_hours": 6,
+  "secondary_horizons_hours": [
+    12,
+    24
+  ],
+  "primary_horizon_reason": "Before model comparisons, complete 24-hour windows left six validation events; six-hour windows leave thirteen validation and thirty-three test events",
+  "input_series": "Realized variance in disjoint three-hour blocks, up to 96 historical blocks; missing blocks remain missing rather than becoming zero. An entirely missing trailing-mean window falls back to the mean of the available prefix",
+  "eligibility": "Original cohort; valid origin midpoint; at least 12 complete historical blocks including 8 in the last 24; every hourly increment in the target must be observed; same rows for all methods",
+  "splits": "Original whole-event train, validation and test split; no random split",
+  "foundation_models": [
+    "Chronos-2",
+    "TabPFN-TS v2"
+  ],
+  "foundation_inputs": "New volatility histories, with the original pinned checkpoints; no reuse of saved price forecasts",
+  "foundation_transforms": [
+    "RV divided by its past mean",
+    "log1p(RV divided by its past mean)"
+  ],
+  "foundation_mean": "Integrate inverse-transformed nonnegative block quantiles with constant tails, then add expected variances across the horizon; no summing marginal quantiles to claim an aggregate distribution",
+  "simple_benchmarks": [
+    "Training mean",
+    "Last complete block",
+    "Trailing 12-hour mean",
+    "Trailing 48-hour mean",
+    "EWMA half-life 12 hours",
+    "EWMA half-life 48 hours",
+    "Training-fitted current-price uncertainty p*(1-p)"
+  ],
+  "calibration": "For each method, a single multiplicative factor fit on validation six-hour QLIKE, clipped to [0.1,10], then shared across horizons. Raw results are also reported",
+  "selection": "Initial foundation transformations and market benchmark frozen unchanged. Each new structural method has one fixed specification. Six-hour validation QLIKE sets each multiplier before its test score.",
+  "primary_score": "QLIKE: log(predicted RV) + realized RV / predicted RV; report paired loss improvement rather than percentage reduction in this possibly negative loss",
+  "secondary_score": "MSE of predicted versus realized variance; report relative loss reduction",
+  "inference": "Four requested model families times three horizons (Holm12 within each metric), plus joint Holm24 across both metrics. Pointwise event bootstrap; series and week sensitivity. This does not correct the whole earlier exploratory search or make this confirmatory.",
+  "numerical_floor": 1e-08,
+  "no_tuning_on_test": "No further parameter tuning based on test results in this extension; this is an already inspected cohort.",
+  "limitations": [
+    "Realized variance is measured from hourly quotes and misses within-hour moves",
+    "Complete future-window selection conditions on quote availability",
+    "The original lifetime-volume cohort is retrospective",
+    "Small validation and test event counts",
+    "This is a different forecasting question, not a rescue of the original outcome-prediction claim"
+  ],
+  "extension": "Requested full original model set after the initial Chronos/TabPFN exploratory results were inspected. New Brownian/GBC choices fixed before their scores. No claim of confirmatory inference.",
+  "models": [
+    "Brownian",
+    "Chronos-2",
+    "TabPFN-TS",
+    "GBC"
+  ],
+  "brownian": "Original probit Brownian filter with information rate 0.8 per scheduled life. Conditional joint hourly paths with current-spread observation noise; expected sum of squared future quote increments. 4096 fixed antithetic draws.",
+  "gbc": "Original eight-patch 16-dimensional transformer architecture retrained on 1000000 synthetic paths for log1p realized variance / 0.001. Same random information-clock, terminal-variance and quote-noise priors. Conditions are origin fraction, horizon/lifetime, log(lifetime hours)/10 and probit quantile. Lifetime log-uniform between max(48,4*horizon+4) and 17520 hours. Origins uniform 0.74 to 0.75. 21 quantiles integrated after inversion; no saved price-forecast uncertainty is used.",
+  "scope": "Science and Technology only. Original requested model families, seven market-volatility controls. Prior HAR exploration is outside this requested presentation model set.",
+  "extension_seed": 41916
+}

@@ -1,10 +1,12 @@
 # Keep the locked source text portable across Windows and Unix checkouts.
+.gitattributes text eol=lf
 README.md text eol=lf
 prediction-markets-tsfm/README.md text eol=lf
 prediction-markets-tsfm/Makefile text eol=lf
 prediction-markets-tsfm/docs/*.md text eol=lf
 prediction-markets-tsfm/docs/**/*.md text eol=lf
 prediction-markets-tsfm/marketstudy/*.py text eol=lf
+prediction-markets-tsfm/volatilitystudy/*.py text eol=lf
 prediction-markets-tsfm/scripts/*.py text eol=lf
 prediction-markets-tsfm/study.toml text eol=lf
 prediction-markets-tsfm/requirements*.txt text eol=lf
@@ -16,3 +18,7 @@ prediction-markets-tsfm/slides/** -text
 prediction-markets-tsfm/studies/** -text
 prediction-markets-tsfm/docs/provenance/**/*.json -text
 prediction-markets-tsfm/docs/provenance/*.json -text
+# Saved artifact hashes retain native newlines; CRLF is not trailing whitespace.
+prediction-markets-tsfm/slides/*.json whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+prediction-markets-tsfm/slides/*.md whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+prediction-markets-tsfm/studies/science-tech-volatility/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,0 +1,27 @@
+{
+  "chosen": {
+    "benchmark": "EWMA 48h / default",
+    "Brownian": "Brownian / default",
+    "Chronos-2": "Chronos-2 / raw",
+    "TabPFN-TS": "TabPFN-TS / log",
+    "GBC": "GBC / default"
+  },
+  "calibration_factors": {
+    "Brownian / default": 0.19734071553071936,
+    "Chronos-2 / log": 0.1116948710418618,
+    "Chronos-2 / raw": 0.11586938518644804,
+    "EWMA 12h / default": 0.33394595115641673,
+    "EWMA 48h / default": 0.1235413495450149,
+    "GBC / default": 0.11272725074098823,
+    "Last block / default": 10.0,
+    "Price uncertainty / default": 0.1,
+    "TabPFN-TS / log": 0.24906500214703178,
+    "TabPFN-TS / raw": 0.19256594805237226,
+    "Trailing 12h / default": 10.0,
+    "Trailing 48h / default": 0.5667099852518117,
+    "Training mean / default": 0.1
+  },
+  "frozen_utc": "2026-12-02T20:08:41.772743+00:00",
+  "selection_uses": "Validation six-hour QLIKE only",
+  "protocol_sha256": "de3adec6e1cdde823a82f69b3d3cd62fdbb660b439d480d30b159358a123a3d0"
+}

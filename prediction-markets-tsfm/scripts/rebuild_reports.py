@@ -36,8 +36,9 @@ def main():
     for slug, category in CATEGORIES.items():
         summary += ["--root", ROOT / "studies" / slug, "--expected-category", category]
     run(*summary, "--output", "results/category-summary")
+    run("-m", "volatilitystudy", "--reports-only")
     run("scripts/multicategory_presentation.py")
-    print("All four category reports and the combined presentation were rebuilt offline.")
+    print("All four category reports, Science/Tech volatility and the combined presentation were rebuilt offline.")
 
 
 if __name__ == "__main__":
