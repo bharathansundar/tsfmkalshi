@@ -1,0 +1,263 @@
+{
+  "category": "Elections",
+  "catalog_contracts": 22709,
+  "catalog_events": 3814,
+  "selected_contracts": 2271,
+  "selected_events": 881,
+  "metadata_stage_counts": {
+    "no_unambiguous_maturity": 2217,
+    "test_first_origin_before_test_start": 22,
+    "test_open_before_model_release": 11,
+    "metadata_eligible_test": 17,
+    "metadata_eligible_validation": 4
+  },
+  "reason_examples": {
+    "no_unambiguous_maturity": [
+      {
+        "ticker": "CONTROLH-2026-R",
+        "title": "Will Republicans win the House in 2026?",
+        "rule": "If the Republican Party has won control of the House in 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "SENATETX-26-R",
+        "title": "Will Republicans win the Senate race in Texas?",
+        "rule": "If a representative of the Republican party is sworn in as a Senator of Texas for the term beginning in 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "GOVPARTYTX-26-R",
+        "title": "Will the Republican party win the governorship in Texas",
+        "rule": "If a representative of the Republican party is inaugurated as the governor of Texas pursuant to the 2026 election, then the market resolves to Yes."
+      },
+      {
+        "ticker": "CONTROLS-2026-R",
+        "title": "Will Republicans win the U.S. Senate in 2026?",
+        "rule": "If the Republican Party has won control of the U.S. Senate in 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXMAYORLA-26-SPRA",
+        "title": "Who will win Los Angeles Mayoral Election?",
+        "rule": "If Spencer Pratt wins the 2026 Los Angeles Mayoral Election, then the market resolves to Yes."
+      }
+    ],
+    "test_first_origin_before_test_start": [
+      {
+        "ticker": "KXDSENATESEATS-27-ABOVE52",
+        "title": "Will the Democratic Party hold more than 52 seats in the 120th Congress?",
+        "rule": "If the Democratic Party has above 52 Senate seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXDSENATESEATS-27-52",
+        "title": "Will the Democratic Party hold 52 seats in the 120th Congress?",
+        "rule": "If the Democratic Party has exactly 52 Senate seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXDSENATESEATS-27-51",
+        "title": "Will the Democratic Party hold 51 seats in the 120th Congress?",
+        "rule": "If the Democratic Party has exactly 51 Senate seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXDHOUSESEATS-27-249",
+        "title": "Will the Democratic party win above 249 House seats in the 120th Congress?",
+        "rule": "If the Democratic party has above 249 House seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXDSENATESEATS-27-BELOW45",
+        "title": "Will the Democratic Party hold less than 45 seats in the 120th Congress?",
+        "rule": "If the Democratic Party has below 45 Senate seats on Feb 1, 2027, then the market resolves to Yes."
+      }
+    ],
+    "test_open_before_model_release": [
+      {
+        "ticker": "KXRHOUSESEATS-27-193",
+        "title": "Will the Republican Party have fewer than 193 House seats on Feb 1, 2027?",
+        "rule": "If the Republican Party has below 193 House seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXRHOUSESEATS-27-220",
+        "title": "Will the Republican Party win 218-222 seats in the 120th Congress?",
+        "rule": "If the Republican Party has between 218-222 House seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXRHOUSESEATS-27-225",
+        "title": "Will the Republican Party win 223-227 seats in the 120th Congress?",
+        "rule": "If the Republican Party has between 223-227 House seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXRHOUSESEATS-27-237",
+        "title": "Will the Republican Party have more than 237 House seats on Feb 1, 2027?",
+        "rule": "If the Republican Party has above 237 House seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXRHOUSESEATS-27-195",
+        "title": "Will the Republican Party win 193-197 seats in the 120th Congress?",
+        "rule": "If the Republican Party has between 193-197 House seats on Feb 1, 2027, then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_test": [
+      {
+        "ticker": "RSENATESEATS-27-E46",
+        "title": "Will the Republican party hold exactly 46 Senate seats in the 120th Congress?",
+        "rule": "If the Republican party has exactly 46 Senate seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXDSENATESEATSH-27-B53",
+        "title": "Will the Democratic party hold fewer than 53 Senate seats in the 120th Congress?",
+        "rule": "If the Democratic party has below 53 Senate seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "RSENATESEATS-27-E54",
+        "title": "Will the Republican party hold exactly 54 Senate seats in the 120th Congress?",
+        "rule": "If the Republican party has exactly 54 Senate seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "RSENATESEATS-27-E55",
+        "title": "Will the Republican party hold exactly 55 Senate seats in the 120th Congress?",
+        "rule": "If the Republican party has exactly 55 Senate seats on Feb 1, 2027, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXDSENATESEATSH-27-A57",
+        "title": "Will the Democratic party hold more than 57 Senate seats in the 120th Congress?",
+        "rule": "If the Democratic party has above 57 Senate seats on Feb 1, 2027, then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_validation": [
+      {
+        "ticker": "KXVENEZUELALEADER2-26JUN01-NMAD",
+        "title": "Will Nicol\u00e1s Maduro be the head of state of Venezuela on Jun 1, 2026?",
+        "rule": "If only Nicol\u00e1s Maduro officially holds the position of the head of state of Venezuela on Jun 1, 2026 at 10:00 AM ET, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXVENEZUELALEADER2-26JUN01-DROD",
+        "title": "Will Delcy Rodr\u00edguez be the head of state of Venezuela on Jun 1, 2026?",
+        "rule": "If only Delcy Rodr\u00edguez officially holds the position of the head of state of Venezuela on Jun 1, 2026 at 10:00 AM ET, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXVENEZUELALEADER2-26JUN01-2",
+        "title": "Will two or more persons be the head of state of Venezuela on Jun 1, 2026?",
+        "rule": "If two or more persons officially holds the position of the head of state of Venezuela on Jun 1, 2026 at 10:00 AM ET, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXVENEZUELALEADER2-26JUN01-MCM",
+        "title": "Will Mar\u00eda Corina Machado be the head of state of Venezuela on Jun 1, 2026?",
+        "rule": "If only Mar\u00eda Corina Machado officially holds the position of the head of state of Venezuela on Jun 1, 2026 at 10:00 AM ET, then the market resolves to Yes."
+      }
+    ]
+  },
+  "original_collector_candle_contracts": 54,
+  "original_collector_candle_requests": 114,
+  "original_module_hashes_match": true,
+  "config_changed_fields": [
+    "category"
+  ],
+  "metadata_eligible": {
+    "test": {
+      "event": 3,
+      "ticker": 17
+    },
+    "validation": {
+      "event": 1,
+      "ticker": 4
+    }
+  },
+  "final_cohort": {
+    "test": {
+      "event": 1,
+      "ticker": 1
+    },
+    "validation": {
+      "event": 1,
+      "ticker": 3
+    }
+  },
+  "path_rows": 400,
+  "contracts_excluded_by_hourly_quotes_or_alignment": 17,
+  "score_blind_calculation_support": {
+    "checked_utc": "2026-12-01T04:16:27.162725+00:00",
+    "splits": {
+      "train": {
+        "contracts": 0,
+        "events": 0,
+        "outcomes": {}
+      },
+      "validation": {
+        "contracts": 3,
+        "events": 1,
+        "outcomes": {
+          "0": 2,
+          "1": 1
+        }
+      },
+      "test": {
+        "contracts": 1,
+        "events": 1,
+        "outcomes": {
+          "1": 1
+        }
+      }
+    },
+    "price_targets": {
+      "1": {
+        "contracts": 1,
+        "events": 1,
+        "nonzero_changes": 0
+      },
+      "5": {
+        "contracts": 1,
+        "events": 1,
+        "nonzero_changes": 1
+      },
+      "20": {
+        "contracts": 1,
+        "events": 1,
+        "nonzero_changes": 1
+      }
+    },
+    "test_calibration": {
+      "50": {
+        "distinct_market_prices": 1,
+        "no_price_range": [],
+        "yes_price_range": [
+          0.4649999999999999,
+          0.4649999999999999
+        ],
+        "complete_or_quasi_separation": false
+      },
+      "75": {
+        "distinct_market_prices": 1,
+        "no_price_range": [],
+        "yes_price_range": [
+          0.6499999999999999,
+          0.6499999999999999
+        ],
+        "complete_or_quasi_separation": false
+      },
+      "90": {
+        "distinct_market_prices": 1,
+        "no_price_range": [],
+        "yes_price_range": [
+          0.3299999999999999,
+          0.3299999999999999
+        ],
+        "complete_or_quasi_separation": false
+      }
+    },
+    "undefined_reasons": [
+      "original_typical_paths_figure_requires_6_distinct_events",
+      "test_cluster_covariance_undefined_G_le_1",
+      "test_unpenalized_logistic_calibration_missing_outcome_class",
+      "price_horizon_1_cluster_covariance_undefined_G_le_1",
+      "price_horizon_5_cluster_covariance_undefined_G_le_1",
+      "price_horizon_20_cluster_covariance_undefined_G_le_1"
+    ],
+    "warnings": [
+      "missing_train_split_not_required_by_original_models_or_evaluation"
+    ],
+    "total_retained_events": 2,
+    "original_analysis_runnable_from_data": false,
+    "small_sample_below_10_test_events": true,
+    "small_sample_flag_is_exclusion": false,
+    "uses_forecast_scores": false
+  },
+  "hourly_rows": 221625,
+  "hourly_contracts": 54
+}

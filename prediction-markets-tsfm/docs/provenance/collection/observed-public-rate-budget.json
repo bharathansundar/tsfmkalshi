@@ -1,0 +1,20 @@
+{
+  "category": "Economics",
+  "slug": "economics",
+  "updated": "2026-12-01T02:50:41.405553+00:00",
+  "elapsed_seconds": 1151.62,
+  "completed_fetches": {
+    "series": 1,
+    "historical": 940,
+    "markets": 942,
+    "events": 217
+  },
+  "network_successes": 2100,
+  "request_interval_seconds": 0.5,
+  "observed_rate_headers": {
+    "x-ratelimit-remaining": "550",
+    "x-ratelimit-reset": "0.25",
+    "x-ratelimit-cost": "50",
+    "x-ratelimit-limit": "600"
+  }
+}

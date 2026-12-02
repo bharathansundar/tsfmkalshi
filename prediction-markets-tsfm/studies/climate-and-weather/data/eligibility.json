@@ -1,0 +1,280 @@
+{
+  "category": "Climate and Weather",
+  "catalog_contracts": 293681,
+  "catalog_events": 32014,
+  "selected_contracts": 29369,
+  "selected_events": 9362,
+  "metadata_stage_counts": {
+    "no_unambiguous_maturity": 3646,
+    "metadata_eligible_train": 10633,
+    "metadata_eligible_validation": 7060,
+    "metadata_eligible_test": 7962,
+    "test_first_origin_before_test_start": 68
+  },
+  "reason_examples": {
+    "no_unambiguous_maturity": [
+      {
+        "ticker": "KXRAINNYC-26JAN04-T0",
+        "title": "Will it **rain** in New York City on Sunday?",
+        "rule": "If the number of inches of precipitation recorded at Central Park, New York on January 04, 2026 is strictly greater than 0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXRAINNYC-26JAN02-T0",
+        "title": "Will it **rain** in New York City on Friday?",
+        "rule": "If the number of inches of precipitation recorded at Central Park, New York on January 02, 2026 is strictly greater than 0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXSNOWSTORM-26JANNYC-12.0",
+        "title": "Snow in New York City from Jan 24\u201326?",
+        "rule": "If the total snowfall in New York City from Jan 24, 2026 through Jan 26, 2026 is strictly greater than 12.0 inches, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXRAINNYC-26FEB07-T0",
+        "title": "Will it **rain** in New York City on Saturday?",
+        "rule": "If the number of inches of precipitation recorded at Central Park, New York on February 07, 2026 is strictly greater than 0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXRAINNYC-26JAN07-T0",
+        "title": "Will it **rain** in New York City on Wednesday?",
+        "rule": "If the number of inches of precipitation recorded at Central Park, New York on January 07, 2026 is strictly greater than 0, then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_train": [
+      {
+        "ticker": "KXHIGHNY-26JAN10-T52",
+        "title": "Will the **high temp in NYC** be <52\u00b0 on Jan 10, 2026?",
+        "rule": "If the highest temperature recorded in Central Park, New York for January 10, 2026 as reported by the National Weather Service's Climatological Report (Daily), is less than 52\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHCHI-26MAR03-B41.5",
+        "title": "Will the high temp in Chicago be 41-42\u00b0 on Mar 3, 2026?",
+        "rule": "If the highest temperature recorded at Chicago Midway, IL for March 03, 2026, is between 41-42\u00b0 according to the National Weather Service's Climatological Report (Daily), then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHNY-26FEB07-T24",
+        "title": "Will the **high temp in NYC** be <24\u00b0 on Feb 7, 2026?",
+        "rule": "If the highest temperature recorded in Central Park, New York for February 07, 2026 as reported by the National Weather Service's Climatological Report (Daily), is less than 24\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHCHI-26JAN19-T16",
+        "title": "Will the high temp in Chicago be <16\u00b0 on Jan 19, 2026?",
+        "rule": "If the highest temperature recorded at Chicago Midway, IL for January 19, 2026, is less than 16\u00b0 according to the National Weather Service's Climatological Report (Daily), then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHCHI-26JAN23-T5",
+        "title": "Will the high temp in Chicago be <5\u00b0 on Jan 23, 2026?",
+        "rule": "If the highest temperature recorded at Chicago Midway, IL for January 23, 2026, is less than 5\u00b0 according to the National Weather Service's Climatological Report (Daily), then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_validation": [
+      {
+        "ticker": "KXHIGHMIA-26JUL06-B91.5",
+        "title": "Will the **high temp in Miami** be 91-92\u00b0 on Jul 6, 2026?",
+        "rule": "If the highest temperature recorded at Miami International Airport for July 06, 2026 as reported by the National Weather Service's Climatological Report (Daily), is between 91-92\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26JUL19-T80",
+        "title": "Will the **high temp in LA** be >80\u00b0 on Jul 19, 2026?",
+        "rule": "If the highest temperature recorded in Los Angeles Airport, CA for July 19, 2026 as reported by the National Weather Service's Climatological Report (Daily), is greater than 80\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26JUL11-T80",
+        "title": "Will the **high temp in LA** be >80\u00b0 on Jul 11, 2026?",
+        "rule": "If the highest temperature recorded in Los Angeles Airport, CA for July 11, 2026 as reported by the National Weather Service's Climatological Report (Daily), is greater than 80\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26JUL15-T85",
+        "title": "Will the **high temp in LA** be >85\u00b0 on Jul 15, 2026?",
+        "rule": "If the highest temperature recorded in Los Angeles Airport, CA for July 15, 2026 as reported by the National Weather Service's Climatological Report (Daily), is greater than 85\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26JUL05-T77",
+        "title": "Will the **high temp in LA** be >77\u00b0 on Jul 5, 2026?",
+        "rule": "If the highest temperature recorded in Los Angeles Airport, CA for July 05, 2026 as reported by the National Weather Service's Climatological Report (Daily), is greater than 77\u00b0, then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_test": [
+      {
+        "ticker": "KXHIGHLAX-26AUG27-T89",
+        "title": "Will the maximum temperature be >89\u00b0 on Aug 27, 2026?",
+        "rule": "If the maximum temperature recorded at Los Angeles (CLILAX) for Aug 27, 2026, is greater than 89\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26OCT07-T90",
+        "title": "Will the maximum temperature be >90\u00b0 on Oct 7, 2026?",
+        "rule": "If the maximum temperature recorded at Los Angeles (CLILAX) for Oct 7, 2026, is greater than 90\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26SEP03-B76.5",
+        "title": "Will the maximum temperature be 76-77\u00b0 on Sep 3, 2026?",
+        "rule": "If the maximum temperature recorded at Los Angeles (CLILAX) for Sep 3, 2026, is between 76-77\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHTSFO-26NOV19-B60.5",
+        "title": "Will the maximum temperature be 60-61\u00b0 on Nov 19, 2026?",
+        "rule": "If the maximum temperature recorded at San Francisco (CLISFO) for Nov 19, 2026, is between 60-61\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26OCT02-T92",
+        "title": "Will the maximum temperature be >92\u00b0 on Oct 2, 2026?",
+        "rule": "If the maximum temperature recorded at Los Angeles (CLILAX) for Oct 2, 2026, is greater than 92\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes."
+      }
+    ],
+    "test_first_origin_before_test_start": [
+      {
+        "ticker": "KXHIGHLAX-26JUL31-T87",
+        "title": "Will the **high temp in LA** be >87\u00b0 on Jul 31, 2026?",
+        "rule": "If the highest temperature recorded in Los Angeles Airport, CA for July 31, 2026 as reported by the National Weather Service's Climatological Report (Daily), is greater than 87\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26JUL31-B82.5",
+        "title": "Will the **high temp in LA** be 82-83\u00b0 on Jul 31, 2026?",
+        "rule": "If the highest temperature recorded in Los Angeles Airport, CA for July 31, 2026 as reported by the National Weather Service's Climatological Report (Daily), is between 82-83\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26JUL31-T80",
+        "title": "Will the **high temp in LA** be <80\u00b0 on Jul 31, 2026?",
+        "rule": "If the highest temperature recorded in Los Angeles Airport, CA for July 31, 2026 as reported by the National Weather Service's Climatological Report (Daily), is less than 80\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26JUL31-B80.5",
+        "title": "Will the **high temp in LA** be 80-81\u00b0 on Jul 31, 2026?",
+        "rule": "If the highest temperature recorded in Los Angeles Airport, CA for July 31, 2026 as reported by the National Weather Service's Climatological Report (Daily), is between 80-81\u00b0, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXHIGHLAX-26JUL31-B84.5",
+        "title": "Will the **high temp in LA** be 84-85\u00b0 on Jul 31, 2026?",
+        "rule": "If the highest temperature recorded in Los Angeles Airport, CA for July 31, 2026 as reported by the National Weather Service's Climatological Report (Daily), is between 84-85\u00b0, then the market resolves to Yes."
+      }
+    ]
+  },
+  "original_collector_candle_contracts": 25723,
+  "original_collector_candle_requests": 25723,
+  "original_module_hashes_match": true,
+  "config_changed_fields": [
+    "category"
+  ],
+  "metadata_eligible": {
+    "test": {
+      "event": 3421,
+      "ticker": 7962
+    },
+    "train": {
+      "event": 2896,
+      "ticker": 10633
+    },
+    "validation": {
+      "event": 2425,
+      "ticker": 7060
+    }
+  },
+  "final_cohort": {
+    "test": {
+      "event": 338,
+      "ticker": 528
+    },
+    "train": {
+      "event": 753,
+      "ticker": 1332
+    },
+    "validation": {
+      "event": 504,
+      "ticker": 820
+    }
+  },
+  "path_rows": 268000,
+  "contracts_excluded_by_hourly_quotes_or_alignment": 22975,
+  "score_blind_calculation_support": {
+    "checked_utc": "2026-12-01T07:16:11.172923+00:00",
+    "splits": {
+      "train": {
+        "contracts": 1332,
+        "events": 753,
+        "outcomes": {
+          "0": 688,
+          "1": 644
+        }
+      },
+      "validation": {
+        "contracts": 820,
+        "events": 504,
+        "outcomes": {
+          "0": 375,
+          "1": 445
+        }
+      },
+      "test": {
+        "contracts": 528,
+        "events": 338,
+        "outcomes": {
+          "0": 240,
+          "1": 288
+        }
+      }
+    },
+    "price_targets": {
+      "1": {
+        "contracts": 7,
+        "events": 5,
+        "nonzero_changes": 7
+      },
+      "5": {
+        "contracts": 522,
+        "events": 334,
+        "nonzero_changes": 507
+      },
+      "20": {
+        "contracts": 260,
+        "events": 191,
+        "nonzero_changes": 256
+      }
+    },
+    "test_calibration": {
+      "50": {
+        "distinct_market_prices": 168,
+        "no_price_range": [
+          0.015,
+          0.8
+        ],
+        "yes_price_range": [
+          0.015,
+          0.94
+        ],
+        "complete_or_quasi_separation": false
+      },
+      "75": {
+        "distinct_market_prices": 184,
+        "no_price_range": [
+          0.015,
+          0.975
+        ],
+        "yes_price_range": [
+          0.015,
+          0.985
+        ],
+        "complete_or_quasi_separation": false
+      },
+      "90": {
+        "distinct_market_prices": 140,
+        "no_price_range": [
+          0.015,
+          0.985
+        ],
+        "yes_price_range": [
+          0.015,
+          0.985
+        ],
+        "complete_or_quasi_separation": false
+      }
+    },
+    "undefined_reasons": [],
+    "warnings": [],
+    "total_retained_events": 1595,
+    "original_analysis_runnable_from_data": true,
+    "small_sample_below_10_test_events": false,
+    "small_sample_flag_is_exclusion": false,
+    "uses_forecast_scores": false
+  },
+  "hourly_rows": 930081,
+  "hourly_contracts": 25723
+}

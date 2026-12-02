@@ -1,0 +1,72 @@
+{
+  "source_presentation": {
+    "path": "slides/presentation.pdf",
+    "sha256": "101ccf0772fe323f13c14c1e5459931b40e0e767b4da2df0132dda97e4694c6b"
+  },
+  "sources": [
+    {
+      "path": "results/primary-forest.csv",
+      "sha256": "9a91a0fb5f277f22e633907143aed5b6ab88e9d89af7446825f03cb37e377adb"
+    },
+    {
+      "path": "results/price-test.csv",
+      "sha256": "759a1f42f44afdd328232617c25260a86ff24a2d8210242065f02576a4f9373f"
+    },
+    {
+      "path": "studies/economics/results/primary-forest.csv",
+      "sha256": "11331eaa510406c70fe7f7e8cff5d50c25e68bd886db12473b8b5764b2ef3b35"
+    },
+    {
+      "path": "studies/economics/results/price-test.csv",
+      "sha256": "de2a517788d97087e52bc93ec7acfe7ded7c9e99474bf3c884b50ac274d3c60f"
+    },
+    {
+      "path": "studies/politics/results/primary-forest.csv",
+      "sha256": "7c161a0673ea55b92eadbebb22fe54176ee21453c486a7087258915ff5f17e70"
+    },
+    {
+      "path": "studies/politics/results/price-test.csv",
+      "sha256": "66e2b4af2562b48e63dd474894322a92fa406914d58e28384731e704f945701a"
+    },
+    {
+      "path": "studies/climate-and-weather/results/primary-forest.csv",
+      "sha256": "0cdff0d0a89866de5e56edee1aec8adccecd15c9b164587eb41cd79725b188b9"
+    },
+    {
+      "path": "studies/climate-and-weather/results/price-test.csv",
+      "sha256": "36a491ee2dbf4f8419f4fad13f6bbe59a1dbf147e6a6c85163af476f278d732d"
+    }
+  ],
+  "source_page_mapping_zero_based": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    "R2 categories",
+    17,
+    18,
+    "R4 categories",
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "physical_pages": 26,
+  "numbered_slides": 21,
+  "inference": "Unchanged saved estimates; pointwise intervals. R4 is unadjusted secondary analysis.",
+  "output_sha256": "6c26870a00c5d775c4289daea79f1caa34793204547317577bb05b236459026d"
+}

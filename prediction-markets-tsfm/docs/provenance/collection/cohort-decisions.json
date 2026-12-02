@@ -1,0 +1,89 @@
+[
+  {
+    "slug": "economics",
+    "category": "Economics",
+    "checked_utc": "2026-11-30T22:16:24.881251-06:00",
+    "eligibility_file": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category_data\\economics-eligibility.json",
+    "runnable": true,
+    "reasons": [],
+    "uses_forecast_scores": false,
+    "final_snapshot": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\economics\\20261201T032417450123Z-final\\ready.json"
+  },
+  {
+    "slug": "elections",
+    "category": "Elections",
+    "checked_utc": "2026-11-30T22:16:27.460571-06:00",
+    "eligibility_file": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category_data\\elections-eligibility.json",
+    "runnable": false,
+    "reasons": [
+      "original_typical_paths_figure_requires_6_distinct_events",
+      "test_cluster_covariance_undefined_G_le_1",
+      "test_unpenalized_logistic_calibration_missing_outcome_class",
+      "price_horizon_1_cluster_covariance_undefined_G_le_1",
+      "price_horizon_5_cluster_covariance_undefined_G_le_1",
+      "price_horizon_20_cluster_covariance_undefined_G_le_1"
+    ],
+    "uses_forecast_scores": false
+  },
+  {
+    "slug": "politics",
+    "category": "Politics",
+    "checked_utc": "2026-11-30T22:23:46.044773-06:00",
+    "eligibility_file": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category_data\\politics-eligibility.json",
+    "runnable": true,
+    "reasons": [],
+    "uses_forecast_scores": false,
+    "final_snapshot": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\politics\\20261201T042348569087Z-final\\ready.json"
+  },
+  {
+    "category": "Commodities",
+    "slug": "commodities",
+    "recorded_utc": "2026-12-01T05:07:09.4653704Z",
+    "status": "resource_deferred",
+    "scientifically_ineligible": false,
+    "runnable": null,
+    "uses_forecast_scores": false,
+    "required_candle_requests": 67050,
+    "resource_threshold": 10000,
+    "candle_requests_made": 0,
+    "catalog_complete": true,
+    "amendment_file": "resource-priority-amendment.json",
+    "reason": "Exact acquisition burden exceeds the frozen resource criterion; resume Climate and Weather."
+  },
+  {
+    "category": "Transportation",
+    "slug": "transportation",
+    "checked_utc": "2026-12-01T05:24:02.7634633Z",
+    "status": "scientifically_ineligible",
+    "runnable": false,
+    "scientifically_ineligible": true,
+    "uses_forecast_scores": false,
+    "reasons": [
+      "no_eligible_paths"
+    ],
+    "catalog_contracts": 1,
+    "catalog_events": 1,
+    "selected_contracts": 1,
+    "parser_eligible_contracts": 0,
+    "required_candle_requests": 0,
+    "metadata_seconds": 19.88,
+    "metadata_budget_seconds": 600,
+    "resource_threshold": 5000,
+    "original_preparation_error": "No eligible paths; inspect category and hourly bid/ask fields",
+    "eligibility_file": "transportation-eligibility.json",
+    "amendment_file": "final-resource-probe-transportation.json",
+    "action": "Resume Climate and Weather; no further resource probes."
+  },
+  {
+    "slug": "climate-and-weather",
+    "category": "Climate and Weather",
+    "checked_utc": "2026-12-01T07:16:14.558808+00:00",
+    "eligibility_file": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category_data\\climate-and-weather-eligibility.json",
+    "runnable": true,
+    "reasons": [],
+    "uses_forecast_scores": false,
+    "final_snapshot": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\climate-and-weather\\20261201T071640587410Z-final\\ready.json",
+    "status": "complete",
+    "resource_amendment": "final-resource-probe-transportation.json"
+  }
+]

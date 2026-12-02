@@ -1,0 +1,204 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-12-01T15:25:34.289678+00:00",
+  "original_artifacts_exact_head_blobs": 59,
+  "removed_tracked_bytecode_paths": [
+    "prediction-markets-tsfm/marketstudy/__pycache__/__init__.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/brownian.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/clock.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/evaluate.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/exchange.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/figures.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/forecast.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/foundations.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/gbc.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/geometry.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/inference.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/presentation.cpython-312.pyc",
+    "prediction-markets-tsfm/marketstudy/__pycache__/sample.cpython-312.pyc",
+    "prediction-markets-tsfm/tests/__pycache__/test_study.cpython-312.pyc"
+  ],
+  "newline_only_working_tree_restorations": [
+    {
+      "path": "prediction-markets-tsfm/data/source.json",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "65b66bb18b7f4b823047db375a0dad287a7d64d349a962d6e10160c942b09623",
+      "head_blob_sha256": "50b9432544429728744cb614890e7642bf168ef6fb28cb69c72d8977e474b18e"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/comparisons.csv",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "f185faf2835afee641918b8d74479fa532d738a1536220ddc837dc4581939737",
+      "head_blob_sha256": "3bf9a3476cad55989037a9752eb0040bd97703fa6c31b234d19fdf93e2709c25"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/murphy.csv",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "b84281d6f66c365e75b4ce1a0f0a900c84d6efbe2f301641aeb6fe8b762035c0",
+      "head_blob_sha256": "3ea8ea67a2e3d946e92a2c2b3038bfe24b1d8873af2db801ee06f11a5884d93f"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/mz-calibration.csv",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "6357aa2cbfd0bf3c1f572365efb2836cb0119318571a21591eea75aa3c964bb5",
+      "head_blob_sha256": "8f4366aba2db7eda1f39e57537d972cd7350a2a5992bf4277789d00815ea9e97"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/price-test.csv",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "0c497f9515a89ceb149b8bc1265c3b99ac19b605a6111b076749578fcb2c129b",
+      "head_blob_sha256": "759a1f42f44afdd328232617c25260a86ff24a2d8210242065f02576a4f9373f"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/primary-forest.csv",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "8e67cd7876679aa61c9d7a12f333453dcc694a51954ad0428518bafd06b30fe4",
+      "head_blob_sha256": "9a91a0fb5f277f22e633907143aed5b6ab88e9d89af7446825f03cb37e377adb"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/proper-scores.csv",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "67486eaa7e2a85b8be60ffe3c22e350ed0f3023fef89cbccaba5ceaa018943fc",
+      "head_blob_sha256": "5b6dad149445f641f72109105087620471a64f6f13aa0068d7251830b66e94df"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/recalibration.csv",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "1ab66da6d28eedf7e15a9767baefcb6517eab16a751cd73d3cb5f9bcc00c01d9",
+      "head_blob_sha256": "d033fc4486ed2711199420511833074f4310e549d5a3a129d0de5a23edf07c96"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/reliability.csv",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "8c6bfe9ecd8d13cbecfb8b4d34cb702e21f1285c989c5d94ac9ee5ab2fe46653",
+      "head_blob_sha256": "64748dbf74259de17102d6704f2807f2489a7aedf08027306f9cceac946c0530"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/sample-counts.csv",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "fdfdd1b6099ba2177f1fe8e6ebb299c870d5f9908a4c3861872a61de4d8c4e0c",
+      "head_blob_sha256": "8209c7e168071cbe01026e8ed36499400c3c7afedde9c6efc89afd5c7366009a"
+    },
+    {
+      "path": "prediction-markets-tsfm/results/selection.json",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "0dd90356fdcbb7ea339a39e6da7727ac430f30508d764a375e5470bee70af222",
+      "head_blob_sha256": "a218fe2bd3e720ddef2321aa47c4dbc6f3e5f380219b733d9ff8806c2c84fd43"
+    },
+    {
+      "path": "prediction-markets-tsfm/study.toml",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "8daf31b372cad752874913ed30b60a5cb130df54d8c605303ea62f0aef92388d",
+      "head_blob_sha256": "7164f65148418b76e956fbc07df94b5bcfa51092d09da823dc4ef059a0b0142e"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/__init__.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "5f31f6968e5d44d2b28e5cd71ad4febbd2019d8b026d4ba7b9196daa7f15d03a",
+      "head_blob_sha256": "de2594cca0c9d98c22b49c7fb561cb5a672368c5e4f531d1c294a120cb20af9b"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/brownian.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "92a8a9e5695d19b2fd3ef6fdff1a760e462df761494fec2197da9e172f499b51",
+      "head_blob_sha256": "5566d8596861b4bdff85dfebc74cd054c6a2434e63b69480e1bd8a061eeeab37"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/clock.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "fb4f40fa6f3ffa26eaf36f39f9d80c66862e603f5f7a8fd261cb7ff706933d3a",
+      "head_blob_sha256": "fc76272e3a7b011cbaa9421045f772687f273121560814c7489b9f565435dfed"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/evaluate.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "2a8c97f1d1b4e4c33074738144d8a5ed3212c86112e29125701f36962392d749",
+      "head_blob_sha256": "10d9c931c3310a3226728c705c6f30413fc08f38b34fbff453ca1b2b0f31e745"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/exchange.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "662ca63c7abf25cb1c414b1e5c079b2f1f5e7b459ddd9b55590b409705585e8e",
+      "head_blob_sha256": "f504606c7a7b1351d29156b2285203b83d74d698a335076660b5f9bd3a7b6f1f"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/figures.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "2c4a27ed1713b753e819ca38cfa6362eb21de0a631fa1899cf16f058c5383a33",
+      "head_blob_sha256": "fc7aa10293c84dbc1008b74ad549764fd6403c2d1a7859a771b372b618ce3f70"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/forecast.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "f48180e795274f5207e1479f5cda5fdb90236386a27f7316d999edc069d90fc5",
+      "head_blob_sha256": "772aba9f946239efc1c15ae0755cbafe82dd011a456287bcdca63adfe2c73541"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/foundations.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "2ad7f0c57177f1b9cd9fc174cd8f765311a75e0499719867d39ec75a67595449",
+      "head_blob_sha256": "b7b0458557a845998db7c04f199747a8567ad68a9ea9ce070016dffb1e98e79d"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/gbc.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "3a34953ed9b164934a40ce6a5c3f5d6d8aea0b6a44746ae3cdf1dbcc393516a6",
+      "head_blob_sha256": "a2bd172a7d52075ba0efe70b407b9db1fe424184e979b85709e1d18cab98a00a"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/geometry.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "86e48755d79145503ce2f58fffc47792647840cd7001d5a9abd3c8c76b6dd965",
+      "head_blob_sha256": "4899e6af9a0d83ac5e835b5ba7985258f6d5b1696cc43c9e5e647c3a1f9da419"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/inference.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "a369026570f2c1acc7d4e57dc06855d9fed59ea451f0248a8a9f7cde42fdf920",
+      "head_blob_sha256": "6f2dbc3bdbf3cf3102d5446bd509698ef83f3f981c5783f423184c5f8aa12aae"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/presentation.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "445cea3027aaaa50eb47afe096acd751f35ca03f8a89697709e8eef082a207b5",
+      "head_blob_sha256": "c977530fe04685eb948f93468fae26ffd3dcebd4fd8fbe7cc7cce2f66984508b"
+    },
+    {
+      "path": "prediction-markets-tsfm/marketstudy/sample.py",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "9f02d7128648a102732a5ff1aca113983ffc8a2642b0221a8d5249a9dfa7a2d3",
+      "head_blob_sha256": "4e363e8ff0e9eb6d05e1898efdef89189f22d859cb0b3ad82a129b23a0f8a852"
+    },
+    {
+      "path": "prediction-markets-tsfm/requirements-models.txt",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "a3adfb266c18a52873e6978826fd39d7f2a604b64c5816b73d97ce932b84c5e5",
+      "head_blob_sha256": "7319d5af754fbc6b3ae9e784e7e2d967b416125971e17a17d497c04245738ae2"
+    },
+    {
+      "path": "prediction-markets-tsfm/requirements.txt",
+      "reason": "Git checkout newline translation only",
+      "before_sha256": "02ba057eb33df2f770ea0d985f0e53a8b54752ce4e3e203f8cdca9ea49b503dc",
+      "head_blob_sha256": "e61b68669ff44e5cc08ea30dc7f8fa8537bd49633e645429e79b5c9b1355f1c0"
+    }
+  ],
+  "latest_pass_restorations": [
+    "prediction-markets-tsfm/marketstudy/__init__.py",
+    "prediction-markets-tsfm/marketstudy/brownian.py",
+    "prediction-markets-tsfm/marketstudy/clock.py",
+    "prediction-markets-tsfm/marketstudy/evaluate.py",
+    "prediction-markets-tsfm/marketstudy/exchange.py",
+    "prediction-markets-tsfm/marketstudy/figures.py",
+    "prediction-markets-tsfm/marketstudy/forecast.py",
+    "prediction-markets-tsfm/marketstudy/foundations.py",
+    "prediction-markets-tsfm/marketstudy/gbc.py",
+    "prediction-markets-tsfm/marketstudy/geometry.py",
+    "prediction-markets-tsfm/marketstudy/inference.py",
+    "prediction-markets-tsfm/marketstudy/presentation.py",
+    "prediction-markets-tsfm/marketstudy/sample.py",
+    "prediction-markets-tsfm/requirements-models.txt",
+    "prediction-markets-tsfm/requirements.txt"
+  ],
+  "scientific_changes": false,
+  "note": "Only unchanged original files were restored to their exact existing Git blobs. New reports and category files were not touched; combined manifests must be regenerated after this restoration."
+}

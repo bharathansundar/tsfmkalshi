@@ -1,0 +1,910 @@
+{
+  "status": "final",
+  "category": "Politics",
+  "slug": "politics",
+  "source_root": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics",
+  "snapshot_root": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\politics\\20261201T042348569087Z-final",
+  "paths_file": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\politics\\20261201T042348569087Z-final\\data\\paths.csv.gz",
+  "config_sha256": "1fadadf4f751f54e463ab39e69d4e099b4792b8a0f8603fa477f29dbef06b063",
+  "paths_sha256": "43f071d3736f3345a6707d9b90428c759ce64b386bb67d386be2c9fd288eb3ff",
+  "catalog_sha256": "cff54f1606d67fb82953e9ea95531588471ddbb79e1303ac2fc287148e7ddfb3",
+  "expected_candle_contracts": 97,
+  "complete_tickers": [
+    "KXGOVSHUT-26JAN31",
+    "KXAPRPOTUSEOY-26JAN01-40",
+    "KXMAMDANISWEARING-26JAN01-HPIK",
+    "KXWHCOS-26",
+    "KXTRUMPAPPROVE-26OCT21-E38.6",
+    "KXVOTEHUBTRUMPUPDOWN-26JUN04",
+    "KXTRUMPAPPROVE-26OCT09-U38.1",
+    "KXAPRPOTUS-26JAN09-42.0",
+    "KXAPRPOTUSEOY-26JAN01-44.45",
+    "KXTRUMPAPPROVE-26OCT21-U38.6",
+    "KXAPRPOTUS-26NOV06-37.2",
+    "KXVOTEHUBTRUMPUPDOWN-26APR30",
+    "KXTRUMPNOMNUM-26OCT25-T1",
+    "KXTRUMPAPPROVE-26OCT09-A38.7",
+    "KXTRUMPAPPROVE-26OCT09-E38.1",
+    "KXAPRPOTUSEOY-26JAN01-43.45",
+    "KXAPRPOTUSEOY-26JAN01-41.45",
+    "KXTRUMPAPPROVE-26OCT15-A38.8",
+    "KXAPRPOTUS-26JUL24-40.2",
+    "KXTRUMPAPPROVE-26NOV01-A38.7",
+    "KXTRUMPAPPROVE-26OCT20-E39.2",
+    "KXTRUMPAPPROVE-26OCT24-E38.7",
+    "KXAPRPOTUSEOY-26JAN01-42.45",
+    "KXAPRPOTUS-26JUL31-40.2",
+    "KXTRUMPAPPROVE-26SEP29-E38.7",
+    "KXAPRPOTUS-26SEP25-38.7",
+    "KXAPRPOTUS-26JUL17-39.6",
+    "KXTRUMPAPPROVE-26OCT30-E38.3",
+    "KXTRUMPAPPROVE-26OCT20-U38.6",
+    "KXTRUMPAPPROVE-26OCT19-E38.8",
+    "KXVOTEHUBTRUMPUPDOWN-26APR23",
+    "KXTRUMPAPPROVE-26SEP25-E38.8",
+    "KXTRUMPAPPROVE-26SEP30-U38.6",
+    "KXTRUMPAPPROVE-26SEP22-U39.9",
+    "KXTRUMPAPPROVE-26SEP22-E39.9",
+    "KXTRUMPAPPROVE-26OCT15-E38.5",
+    "KXTRUMPAPPROVE-26OCT02-E38.5",
+    "KXTRUMPVH-26NOV06-T37.6",
+    "KXTRUMPAPPROVE-26OCT18-U38.4",
+    "KXTRUMPAPPROVE-26SEP24-U38.7",
+    "KXTRUMPAPPROVE-26OCT10-A37.9",
+    "KXTRUMPAPPROVE-26OCT12-A38.1",
+    "KXTRUMPAPPROVE-26OCT06-E38.2",
+    "KXTRUMPAPPROVE-26OCT20-A39.2",
+    "KXTRUMPAPPROVE-26OCT06-E38.4",
+    "KXAPRPOTUS-26APR10-40.2",
+    "KXTRUMPAPPROVE-26OCT27-U38.2",
+    "KXAPRPOTUS-26JUN19-39.0",
+    "KXTRUMPACT-26NOV15-T2",
+    "KXTRUMPAPPROVE-26SEP30-E38.9",
+    "KXTRUMPAPPROVE-26SEP23-U39.6",
+    "KXTRUMPAPPROVE-26OCT18-E38.4",
+    "KXTRUMPAPPROVE-26OCT02-U38.5",
+    "KXTRUMPAPPROVE-26OCT18-E38.8",
+    "KXFEDLEADJUNE-26JUN17-JPOW",
+    "KXTRUMPAPPROVE-26OCT20-E38.9",
+    "KXTRUMPAPPROVE-26OCT06-A38.6",
+    "KXTRUMPAPPROVE-26SEP29-E38.8",
+    "KXTRUMPAPPROVE-26OCT23-E38.4",
+    "KXTRUMPAPPROVE-26OCT06-U38.0",
+    "KXTRUMPAPPROVE-26OCT14-A38.4",
+    "KXTRUMPAPPROVE-26OCT26-E38.5",
+    "KXFEDLEADJUNE-26JUN17-KWAR",
+    "KXAPRPOTUSEOY-26JAN01-40.45",
+    "KXTRUMPAPPROVE-26SEP30-E38.8",
+    "KXTRUMPAPPROVE-26OCT24-E38.8",
+    "KXVOTEHUBTRUMPUPDOWN-26MAY28",
+    "KXTRUMPAPPROVE-26OCT07-U38.1",
+    "KXTRUMPAPPROVE-26OCT17-E38.6",
+    "KXTRUMPAPPROVE-26OCT23-E38.3",
+    "KXVOTEHUBTRUMPUPDOWN-26MAY21",
+    "KXMAMDANISWEARING-26JAN01-HJEF",
+    "KXTRUMPAPPROVE-26OCT20-E38.8",
+    "KXTRUMPAPPROVE-26SEP26-E38.8",
+    "KXTRUMPAPPROVE-26OCT05-E38.5",
+    "KXTRUMPAPPROVE-26OCT15-E38.8",
+    "KXTRUMPAPPROVE-26OCT18-E38.9",
+    "KXAPRPOTUS-26JAN09-42.15",
+    "KXTRUMPAPPROVE-26OCT20-E38.6",
+    "KXTRUMPAPPROVE-26OCT20-E38.7",
+    "KXAPRPOTUS-26APR03-40.8",
+    "KXTRUMPAPPROVE-26OCT03-E38.1",
+    "KXTRUMPAPPROVE-26SEP30-E38.7",
+    "KXVOTEHUBTRUMPUPDOWN-26JAN08",
+    "KXTARIFFRATEPRC-26JAN01-14",
+    "KXTRUMPAPPROVE-26NOV02-A39.1",
+    "KXAPRPOTUS-26JUN26-39.6",
+    "KXTRUMPAPPROVE-26OCT15-E38.7",
+    "KXTRUMPAPPROVE-26OCT19-E38.9",
+    "KXTRUMPAPPROVE-26OCT21-E38.7",
+    "KXTRUMPAPPROVE-26OCT13-A38.4",
+    "KXAPRPOTUS-26JAN09-42.95",
+    "KXTRUMPAPPROVE-26OCT07-E38.4",
+    "KXTRUMPAPPROVE-26NOV02-E39.1",
+    "KXTRUMPAPPROVE-26SEP26-E38.7",
+    "KXTRUMPAPPROVE-26OCT06-E38.5",
+    "KXTRUMPVH-26NOV20-T38.5"
+  ],
+  "missing_tickers": [],
+  "path_tickers": [
+    "KXAPRPOTUS-26APR03-40.8",
+    "KXAPRPOTUS-26APR10-40.2",
+    "KXAPRPOTUS-26JUL24-40.2",
+    "KXAPRPOTUS-26JUL31-40.2",
+    "KXAPRPOTUS-26JUN19-39.0",
+    "KXAPRPOTUS-26JUN26-39.6",
+    "KXAPRPOTUS-26NOV06-37.2",
+    "KXAPRPOTUS-26SEP25-38.7",
+    "KXAPRPOTUSEOY-26JAN01-40",
+    "KXAPRPOTUSEOY-26JAN01-40.45",
+    "KXAPRPOTUSEOY-26JAN01-41.45",
+    "KXAPRPOTUSEOY-26JAN01-42.45",
+    "KXAPRPOTUSEOY-26JAN01-43.45",
+    "KXAPRPOTUSEOY-26JAN01-44.45",
+    "KXFEDLEADJUNE-26JUN17-JPOW",
+    "KXFEDLEADJUNE-26JUN17-KWAR",
+    "KXGOVSHUT-26JAN31",
+    "KXTARIFFRATEPRC-26JAN01-14",
+    "KXTRUMPAPPROVE-26NOV01-A38.7",
+    "KXTRUMPAPPROVE-26NOV02-A39.1",
+    "KXTRUMPAPPROVE-26NOV02-E39.1",
+    "KXTRUMPAPPROVE-26OCT02-E38.5",
+    "KXTRUMPAPPROVE-26OCT02-U38.5",
+    "KXTRUMPAPPROVE-26OCT03-E38.1",
+    "KXTRUMPAPPROVE-26OCT05-E38.5",
+    "KXTRUMPAPPROVE-26OCT06-A38.6",
+    "KXTRUMPAPPROVE-26OCT06-E38.2",
+    "KXTRUMPAPPROVE-26OCT06-E38.4",
+    "KXTRUMPAPPROVE-26OCT06-E38.5",
+    "KXTRUMPAPPROVE-26OCT06-U38.0",
+    "KXTRUMPAPPROVE-26OCT07-E38.4",
+    "KXTRUMPAPPROVE-26OCT07-U38.1",
+    "KXTRUMPAPPROVE-26OCT09-E38.1",
+    "KXTRUMPAPPROVE-26OCT09-U38.1",
+    "KXTRUMPAPPROVE-26OCT10-A37.9",
+    "KXTRUMPAPPROVE-26OCT12-A38.1",
+    "KXTRUMPAPPROVE-26OCT13-A38.4",
+    "KXTRUMPAPPROVE-26OCT14-A38.4",
+    "KXTRUMPAPPROVE-26OCT15-A38.8",
+    "KXTRUMPAPPROVE-26OCT15-E38.5",
+    "KXTRUMPAPPROVE-26OCT15-E38.8",
+    "KXTRUMPAPPROVE-26OCT17-E38.6",
+    "KXTRUMPAPPROVE-26OCT18-E38.4",
+    "KXTRUMPAPPROVE-26OCT18-E38.8",
+    "KXTRUMPAPPROVE-26OCT18-E38.9",
+    "KXTRUMPAPPROVE-26OCT19-E38.8",
+    "KXTRUMPAPPROVE-26OCT19-E38.9",
+    "KXTRUMPAPPROVE-26OCT20-A39.2",
+    "KXTRUMPAPPROVE-26OCT20-E38.6",
+    "KXTRUMPAPPROVE-26OCT20-E38.7",
+    "KXTRUMPAPPROVE-26OCT20-E38.8",
+    "KXTRUMPAPPROVE-26OCT20-E38.9",
+    "KXTRUMPAPPROVE-26OCT20-E39.2",
+    "KXTRUMPAPPROVE-26OCT20-U38.6",
+    "KXTRUMPAPPROVE-26OCT21-E38.6",
+    "KXTRUMPAPPROVE-26OCT21-U38.6",
+    "KXTRUMPAPPROVE-26OCT23-E38.3",
+    "KXTRUMPAPPROVE-26OCT23-E38.4",
+    "KXTRUMPAPPROVE-26OCT24-E38.7",
+    "KXTRUMPAPPROVE-26OCT24-E38.8",
+    "KXTRUMPAPPROVE-26OCT26-E38.5",
+    "KXTRUMPAPPROVE-26OCT30-E38.3",
+    "KXTRUMPAPPROVE-26SEP22-E39.9",
+    "KXTRUMPAPPROVE-26SEP22-U39.9",
+    "KXTRUMPAPPROVE-26SEP24-U38.7",
+    "KXTRUMPAPPROVE-26SEP25-E38.8",
+    "KXTRUMPAPPROVE-26SEP26-E38.7",
+    "KXTRUMPAPPROVE-26SEP26-E38.8",
+    "KXTRUMPAPPROVE-26SEP29-E38.7",
+    "KXTRUMPAPPROVE-26SEP29-E38.8",
+    "KXTRUMPAPPROVE-26SEP30-E38.7",
+    "KXTRUMPAPPROVE-26SEP30-E38.8",
+    "KXTRUMPAPPROVE-26SEP30-E38.9",
+    "KXTRUMPAPPROVE-26SEP30-U38.6",
+    "KXTRUMPVH-26NOV06-T37.6",
+    "KXVOTEHUBTRUMPUPDOWN-26APR23",
+    "KXVOTEHUBTRUMPUPDOWN-26APR30",
+    "KXVOTEHUBTRUMPUPDOWN-26JAN08",
+    "KXVOTEHUBTRUMPUPDOWN-26JUN04",
+    "KXVOTEHUBTRUMPUPDOWN-26MAY21",
+    "KXVOTEHUBTRUMPUPDOWN-26MAY28",
+    "KXWHCOS-26"
+  ],
+  "splits": {
+    "test": {
+      "event": 31,
+      "ticker": 59
+    },
+    "train": {
+      "event": 8,
+      "ticker": 13
+    },
+    "validation": {
+      "event": 9,
+      "ticker": 10
+    }
+  },
+  "original_prepare_used": true,
+  "full_catalog_used": true,
+  "api_cache_dir": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01",
+  "final_paths_exactly_verified": true,
+  "cutoff_source": {
+    "url": "https://api.elections.kalshi.com/trade-api/v2/historical/cutoff?",
+    "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\a05676151b99598a31157066f72b8b75408c067bd75cc5232e4dbae78c2c3488.json.gz",
+    "sha256": "27abbc10b1cd3388b8be6e600bdfc41265da09663803092375c2d72c519bef9f"
+  },
+  "candle_chunks": {
+    "KXGOVSHUT-26JAN31": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXGOVSHUT-26JAN31/candlesticks?start_ts=1762887600&end_ts=1769875200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\f83b546697efa9f4f58ad9a7d3a8d3cfe41d5219b1db4c6d05374ca5c216a15c.json.gz",
+        "sha256": "9f4d38f085effb9ca80bf5588b398f31b37f1906623a0f0d2cb888c3f26f9161"
+      }
+    ],
+    "KXAPRPOTUSEOY-26JAN01-40": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUSEOY-26JAN01-40/candlesticks?start_ts=1758117600&end_ts=1767283200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\bdc27d6b5b6ad1acc2abeca0610b971533603749a7366e2c5d4737c22d472e5e.json.gz",
+        "sha256": "2fcc7cfbb42b9da2fb08273b499ab7ebe1fa87011a441418176fe41be946f23f"
+      }
+    ],
+    "KXMAMDANISWEARING-26JAN01-HPIK": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXMAMDANISWEARING-26JAN01-HPIK/candlesticks?start_ts=1762441200&end_ts=1767329940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\abf6500fd5f0e64f61aae7855f0992ac16f9dd6f70231e9f532540015ffc36ad.json.gz",
+        "sha256": "0f1c76aa539112eeccd26bb7d0150d8c3c2a628db98ee636505b4c07b5a97a4a"
+      }
+    ],
+    "KXWHCOS-26": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXWHCOS-26/candlesticks?start_ts=1732723200&end_ts=1748923200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\db8ab54ac7b12bd8976ea599af5645c31e0235fdbda54f87cc1e5684a792bfe8.json.gz",
+        "sha256": "5f499fc6f39161be931353917c0677277ce7172ef2b7f9380edc55b1a2f079dd"
+      },
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXWHCOS-26/candlesticks?start_ts=1748923201&end_ts=1765123201&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\31387ff6750ca7646236109176a6cf4ecfc4df15802e8eb3c947fb095de5487e.json.gz",
+        "sha256": "3db14099f200298307fe991a08faac7a8d6fdc661e4b69118a6abeedde4dd7d5"
+      },
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXWHCOS-26/candlesticks?start_ts=1765123202&end_ts=1767257753&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\0f0f6baa4addaaac9b06e1b0d91a318ed3f12a6d948e1468af75f51ab736c0f9.json.gz",
+        "sha256": "78b6ab93f92fe0b2139e23cab99defa5aef492492b4c1afe1e92ab6dbeea10a2"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT21-E38.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT21-E38.6/candlesticks?start_ts=1792504920&end_ts=1792601940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\c1dbed3f0561f3ccc5e54932c8d775296e0f20da288386ede8f7d202f52c1e4e.json.gz",
+        "sha256": "210792b680b6ec8cbec11a0e983b42c44903905da17e49f36ba2ebd2fce63fc4"
+      }
+    ],
+    "KXVOTEHUBTRUMPUPDOWN-26JUN04": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXVOTEHUBTRUMPUPDOWN-26JUN04/candlesticks?start_ts=1780067400&end_ts=1780631940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\e8e6b17fc67a86756123b99ef5da57fb6623212e16851f9aa6bb9410330ff6a2.json.gz",
+        "sha256": "c3464594361e5bdc0567b7348359a0cd3c2639bd2b1a24d8e80c93a8830f9450"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT09-U38.1": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT09-U38.1/candlesticks?start_ts=1791468060&end_ts=1791565140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\37c116d64f237f2b81942e3927ae5a111db53cd5597b6514769bef26eba08fe8.json.gz",
+        "sha256": "86f7ccd1773215f653d2ed38438443fc05efd7f4a1fec8144048741bd45e9925"
+      }
+    ],
+    "KXAPRPOTUS-26JAN09-42.0": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26JAN09-42.0/candlesticks?start_ts=1767380400&end_ts=1767974400&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\01e6e96c92b8b46a8feb25ad600402d4293c4e1196a9480784829d154377031d.json.gz",
+        "sha256": "5673183140a4e91b6376452f8eb537bc7eb69ad58fd01ddb4f284bb955812b3a"
+      }
+    ],
+    "KXAPRPOTUSEOY-26JAN01-44.45": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUSEOY-26JAN01-44.45/candlesticks?start_ts=1758117600&end_ts=1767283200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\15da72b06551cfda75534e9d8b6e2128e59081326375e364b3e512d02605a9bb.json.gz",
+        "sha256": "91ec368bd9c73effc0a5289048afbde99e9428cd9d18d33f433c2dff37bf1ab5"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT21-U38.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT21-U38.6/candlesticks?start_ts=1792504920&end_ts=1792601940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\32f4a8632b28230fda4f480f67cf3b5271fffc074862952772ece567dca30b8b.json.gz",
+        "sha256": "c9b72730370885860fa263624c778e8670015ddfe2f33237d8a5219533395986"
+      }
+    ],
+    "KXAPRPOTUS-26NOV06-37.2": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXAPRPOTUS/markets/KXAPRPOTUS-26NOV06-37.2/candlesticks?start_ts=1793372440&end_ts=1793980800&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\a3041846eefc531a90f9bac0c9155354d6e70a98f8ce7b8dabfa996147a5ccd1.json.gz",
+        "sha256": "c3a11ec8f15d6cce9e701369f523e5b55da72f1f01be03e40bc66e60dfba4ad8"
+      }
+    ],
+    "KXVOTEHUBTRUMPUPDOWN-26APR30": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXVOTEHUBTRUMPUPDOWN-26APR30/candlesticks?start_ts=1777050000&end_ts=1777607940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\a16cd4e904035c65720cbe1656213dce46cfe1fe1285df75535e8a4075072f0a.json.gz",
+        "sha256": "4b2e2428d99b94592998429330af7fd936b24e77b04fe069022de37bba5067ed"
+      }
+    ],
+    "KXTRUMPNOMNUM-26OCT25-T1": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPNOMNUM/markets/KXTRUMPNOMNUM-26OCT25-T1/candlesticks?start_ts=1792936800&end_ts=1793545200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\a98e17c79bf18fac7be31ec72b1b6e802b87f18e21b34d7206683b5e5b56cc4d.json.gz",
+        "sha256": "7229efdcfb518b74da94c30319bffad8c934febd38482480c891a2c366f26735"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT09-A38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT09-A38.7/candlesticks?start_ts=1791468060&end_ts=1791565140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\a15f4d3f0c5bc2220aae6bfea5158214ef3a261b523270b9be938007c9c72c8d.json.gz",
+        "sha256": "1fc5633f8403a2b422a3bb08ab40ae899e00bd215dfb6ed46354eb3a3758e04d"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT09-E38.1": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT09-E38.1/candlesticks?start_ts=1791468060&end_ts=1791565140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\abb17d03cd5b6d99e3e5f8189f06a1f2b405d2436f4f55f36c3546e9b2d0f372.json.gz",
+        "sha256": "4e5111faf4e5778a1b7343cf987b9038835b234a4aed6b6adbfd2c7962d1418f"
+      }
+    ],
+    "KXAPRPOTUSEOY-26JAN01-43.45": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUSEOY-26JAN01-43.45/candlesticks?start_ts=1758117600&end_ts=1767283200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\7123cafeadf29176dcb69bff4d4f94ab58d9df2b54417535c4ad94886732b82f.json.gz",
+        "sha256": "0bb984ecf2f37bd9bcd7e123ecb9e223a3f81ba39450b8719f9dca4cb725fc97"
+      }
+    ],
+    "KXAPRPOTUSEOY-26JAN01-41.45": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUSEOY-26JAN01-41.45/candlesticks?start_ts=1758117600&end_ts=1767283200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\ad48019db5b1bed503995f809bff2d602f31f9196221f25e19fb9eedc256aae8.json.gz",
+        "sha256": "b0385c2dfcd65a41c4f5274f812dbff8c8e12187f0f78fcd3a1710254e0bf60a"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT15-A38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT15-A38.8/candlesticks?start_ts=1791986460&end_ts=1792083540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\2542674180688bf43bd45ec18ca8e7c4082f94aef38c6e56715a1351bb672981.json.gz",
+        "sha256": "1a9500c79ea6abccc2fa7df4ec95f76bd14dec0116998f615f3502cacc1011df"
+      }
+    ],
+    "KXAPRPOTUS-26JUL24-40.2": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26JUL24-40.2/candlesticks?start_ts=1784300400&end_ts=1784905200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\e6c382bdd9d0c76bd4873ffdbc5069bd11c7d1fc072f63c444ddb2a4fa038468.json.gz",
+        "sha256": "4140bf7ccbe4788f1fdac88f2b467814afcbf6b414f97bd00afd132c02672c54"
+      }
+    ],
+    "KXTRUMPAPPROVE-26NOV01-A38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26NOV01-A38.7/candlesticks?start_ts=1793455260&end_ts=1793555940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\1a62f4e313202e3c2f14574a660900b8ae85394c43d4fce3d2254480b3bd01b6.json.gz",
+        "sha256": "4014da39a2330855c7becffda7ecdf474d0992b4067226885c9056fc74bf57dd"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT20-E39.2": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT20-E39.2/candlesticks?start_ts=1792418460&end_ts=1792515540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\9510e4474723218778704421bfa3f82b5eaa89b09990db7df8ea8cd7b604e429.json.gz",
+        "sha256": "0393fc822035f585108a87c3fb12ebb9b80f03b0449516584675a43e37f5357e"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT24-E38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT24-E38.7/candlesticks?start_ts=1792764060&end_ts=1792861140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\aed78b19a1645e4cf1e65ff855760675eb830b0fd43b1abe98f0b5893f50ec7a.json.gz",
+        "sha256": "db3648a7758aa9861fcb417e0eb7410f05c7254df795bdf73450f6cf1496492e"
+      }
+    ],
+    "KXAPRPOTUSEOY-26JAN01-42.45": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUSEOY-26JAN01-42.45/candlesticks?start_ts=1758117600&end_ts=1767283200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\991f2dd4c0a642c7a596e8e00f4d2dee95242a4aa6dfe98bd3a52b5fa1e76161.json.gz",
+        "sha256": "1e3c59d2a40d402349a123d6ea2c0ad592104abaa39dd04d3ba496e0f3cbd3e7"
+      }
+    ],
+    "KXAPRPOTUS-26JUL31-40.2": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26JUL31-40.2/candlesticks?start_ts=1784905200&end_ts=1785510000&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\80dd9f07e448c40a08615afa2876f71092258cd66c9720e6f57c3430ca7c3174.json.gz",
+        "sha256": "7418bd85811f7791125c3e5c6b07560454fa0e24abcede684daf9694c6dd27f3"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP29-E38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP29-E38.7/candlesticks?start_ts=1790604060&end_ts=1790701140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\42ac0ca6fe2d1b2e198edb6a459619e8dc379e7b5e76283850983d620e02a6e6.json.gz",
+        "sha256": "ee4f6c78c5bccafab1339be90b8402f621258dc31d661b5e81f5f2e2f565d17c"
+      }
+    ],
+    "KXAPRPOTUS-26SEP25-38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26SEP25-38.7/candlesticks?start_ts=1789747200&end_ts=1790348400&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\e94929f8343ddc11a076496d7bd27675e09dd5f2a3de1e70be172a9ddd42cff6.json.gz",
+        "sha256": "33548aca66c86a037af278bcf070c37e0d0cac731345ec3397a96985bf83cc04"
+      }
+    ],
+    "KXAPRPOTUS-26JUL17-39.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26JUL17-39.6/candlesticks?start_ts=1783695600&end_ts=1784300400&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\e5777cc9482ab9253d5568f6c242b9f1cc2219e29e2f53adcb9fe9ee452ed786.json.gz",
+        "sha256": "357eedb40443b60818334ed1e57034ee3df809535fa016d16def90294701f736"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT30-E38.3": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT30-E38.3/candlesticks?start_ts=1793282460&end_ts=1793379540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\f5911f0601805941c4ef0a87b1180191920b956ed3e1f0c089578b99b9509d5d.json.gz",
+        "sha256": "d1bca07c99f2e6d2433b6fb482fe8e4df2c140a7f56d3decb5c217abda4787ae"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT20-U38.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT20-U38.6/candlesticks?start_ts=1792418460&end_ts=1792515540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\dd8b3575620fdf3aa8f0a9ead88da118d1f8b58b13ff38e011550de5523da621.json.gz",
+        "sha256": "0eacf8833d1bb4eb0d614341b9f0269c2e36c2b455e50ed4143090b3abf51e92"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT19-E38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT19-E38.8/candlesticks?start_ts=1792332060&end_ts=1792429140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\4a25638184be627b28201915e5cba31b8a02f5957d615c55976e64e9a561cbb6.json.gz",
+        "sha256": "a95e182d2d67ec59842509e13252372442d02574cb99d636194768b28e646857"
+      }
+    ],
+    "KXVOTEHUBTRUMPUPDOWN-26APR23": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXVOTEHUBTRUMPUPDOWN-26APR23/candlesticks?start_ts=1776441600&end_ts=1777003140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\3a2817f2ad734cfd5b71c80e7b458cde53b12b0348a2948b7e7c74bc783bdfe6.json.gz",
+        "sha256": "6088e08af0ef6195bb6a414d24b9f9b57957b64430e2ff75204b048157e8bf03"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP25-E38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP25-E38.8/candlesticks?start_ts=1790258460&end_ts=1790355540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\082e77170badffa29bfd8398a5da9bf9dfca5e076bc4e7710c75077fcf06dd3b.json.gz",
+        "sha256": "679788f00ff8433ea17d1ece27d6b134876961ea97c17204de34de2e73c83c28"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP30-U38.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP30-U38.6/candlesticks?start_ts=1790690460&end_ts=1790787540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\9864fc495d91ed327835271205eb95b16683c2c69620237c05b6bf092f7a6841.json.gz",
+        "sha256": "0c47483838845fa4760a38dff2d46d08b14cffd695c24aaa8fa4e42befbb29be"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP22-U39.9": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP22-U39.9/candlesticks?start_ts=1789999260&end_ts=1790096340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\70ba9aff41230cb10e22ce4ec618bb00fb1104c7c31b0a79db592cde2707b961.json.gz",
+        "sha256": "501a10c5fac8b00d3c8939422af3ff6d307c955e3dda1081d99fa67b6b677eaf"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP22-E39.9": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP22-E39.9/candlesticks?start_ts=1789999260&end_ts=1790096340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\a3f5ab20414a202507c819b5c3af10a1b808659d26cab5ccc754223bcc6fd709.json.gz",
+        "sha256": "d02eff241bedfeb7a554b4f674864d14112fc0bc27293381bd896cf79ac8633d"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT15-E38.5": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT15-E38.5/candlesticks?start_ts=1791986460&end_ts=1792083540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\a31307d392f606fdcd7aeea323ed616186e30065739f182112ebc4f22b5d728c.json.gz",
+        "sha256": "ebbfbe1b22a2c43f571168995aa3dc87681b8b83a7f797cbcc3646e384df62cd"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT02-E38.5": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT02-E38.5/candlesticks?start_ts=1790863260&end_ts=1790960340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\fe9a89a83633d6215af26855c9279352868f3e283f7402b4c2b2e86f89bad73f.json.gz",
+        "sha256": "d2d09ce8a79c908a974a6a9c5c895cf7002a67a56fcab177d6141bec3816d301"
+      }
+    ],
+    "KXTRUMPVH-26NOV06-T37.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPVH/markets/KXTRUMPVH-26NOV06-T37.6/candlesticks?start_ts=1793378053&end_ts=1793977140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\31dd8c6ef69df1f829d71346910df243a6f238c0947fdc76084f3b5caf80728f.json.gz",
+        "sha256": "1d46c89918adc99c6b3cb276d68c7dc13b6fd1790079095cb6fcdde09473eabb"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT18-U38.4": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT18-U38.4/candlesticks?start_ts=1792245660&end_ts=1792342740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\01a84f44f29e01ae8b95550a46c1489946843615bf6345acf254f9f631edb50a.json.gz",
+        "sha256": "7924792c9efaeb8216066104ea980878986fe1de4b649f1c4d86c86562f6cbb8"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP24-U38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP24-U38.7/candlesticks?start_ts=1790172060&end_ts=1790269140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\e4efc36c231eb5efcf12c98c3553355f11866b08d201aa9b540575abd54ec6f5.json.gz",
+        "sha256": "11c984db70c070801af470bd9d51b5236c3708a6960401af8e3c64b71c7df934"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT10-A37.9": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT10-A37.9/candlesticks?start_ts=1791554460&end_ts=1791651540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\12ed4f520c0e3433824db6b6036b1e33e1046eba3b2157a5eadc1a500e249dc5.json.gz",
+        "sha256": "30f8fcd114039fe9d510dda849c2d75c1ca57a6a368074bef3d628c1c8e840b7"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT12-A38.1": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT12-A38.1/candlesticks?start_ts=1791727320&end_ts=1791824340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\dd17772b82cce20633fa22d6650907609ae623d7a13fef3e8d4f5a2d1baf47c0.json.gz",
+        "sha256": "5306dfcac4d9a8347762d4778970c130d87cd08ad3d5e38d0d00654d0f2f216d"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT06-E38.2": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT06-E38.2/candlesticks?start_ts=1791208860&end_ts=1791305940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\95533f3155c95905b05badd69e5b0683fb58dd7cd4ccd592a7983a00bfe902a4.json.gz",
+        "sha256": "2c3599e737cb66d613bbc9dec4bd3b88bd1b088d17307219e0e7d248ad94f968"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT20-A39.2": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT20-A39.2/candlesticks?start_ts=1792418460&end_ts=1792515540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\b460a1cd966437046d8b57f0a92803ad9f18a88a239336ac53f6460cf28cde7a.json.gz",
+        "sha256": "55e8734598ca28efd70aaa9ad1363f14b3cd4f9514971342d3181bf495459d75"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT06-E38.4": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT06-E38.4/candlesticks?start_ts=1791208860&end_ts=1791305940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\ee9c63d90c92994bfc6e329c5dff8d1122149e4ebdb3f9afedbd2e1f4873c8a5.json.gz",
+        "sha256": "d0e37ee059a6980ceccbd21841027d59fe36a7b339812d89ac652fb7d3f6f59b"
+      }
+    ],
+    "KXAPRPOTUS-26APR10-40.2": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26APR10-40.2/candlesticks?start_ts=1775235600&end_ts=1775833200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\79c0c3f1839c17ac6e293c53f14e86b946d2738f55b7c1ddcb20202c9b4ded5f.json.gz",
+        "sha256": "d4e8f647efed5ae4db1142155fc9ffcf9121eacfa8536300622d547ef44df2ac"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT27-U38.2": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT27-U38.2/candlesticks?start_ts=1793023260&end_ts=1793120340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\7435bdb4a136e4c4eb7fbd2f229ce18c651c26e444a8911b930e3073c07cee73.json.gz",
+        "sha256": "1a42da7f9ac8ddfdc693f3f1eb3b6db5971ca7bac5dc8c8f97bac8ba637cb11e"
+      }
+    ],
+    "KXAPRPOTUS-26JUN19-39.0": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26JUN19-39.0/candlesticks?start_ts=1781276400&end_ts=1781881200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\6bd7a5be48b20de34204a27db185852f4fbd3bb86521088820b8ab6997b46a26.json.gz",
+        "sha256": "53a603e66eb5fa482bf264958f1bca4678a23058e9f0b8b359fa6b8b764d7ba9"
+      }
+    ],
+    "KXTRUMPACT-26NOV15-T2": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPACT/markets/KXTRUMPACT-26NOV15-T2/candlesticks?start_ts=1794762000&end_ts=1795359600&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\5d589b11c777ebddbb107eaa293a3361d70b9950382fda67caca41e8fdbca4e6.json.gz",
+        "sha256": "c294be5b239ffd54737f9f672559c2a4a94391d623c7ded5477255e7570de963"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP30-E38.9": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP30-E38.9/candlesticks?start_ts=1790690460&end_ts=1790787540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\96023393a10a80020ccf31e8af6a21a6115e385990513d5517f96b9e61bfbdd0.json.gz",
+        "sha256": "2b03312399131f48e72f7eb71075bd141f1968d4ec6dedfc79f3b0ea0e75a5f6"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP23-U39.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP23-U39.6/candlesticks?start_ts=1790085660&end_ts=1790182740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\eff09b18a3b76dd126a79cc1dcb10945690faf8a2b6b10588fd8d74342fce808.json.gz",
+        "sha256": "f9038f7e2c588856d337eac47bc27412a688de502ddddfcf61aa52d238f50457"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT18-E38.4": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT18-E38.4/candlesticks?start_ts=1792245660&end_ts=1792342740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\60c85b3eef2f05754bfeb56d3515fc37039b913e6a89a3278f2629fac7f3ea76.json.gz",
+        "sha256": "0152b909d4dc6a4bf2819b34b3e6561389164a90625b69ad369b3ba3c8a182f2"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT02-U38.5": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT02-U38.5/candlesticks?start_ts=1790863260&end_ts=1790960340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\af9b4eeb743ed088cf5fbafdb83089a850972e11858ece241bc0a9f521a445f4.json.gz",
+        "sha256": "09d2c4d6f71ddd63a63c9756dc6dba34c450bdcb0a61a2eec6575f3f86448135"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT18-E38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT18-E38.8/candlesticks?start_ts=1792245660&end_ts=1792342740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\e8bc72df044016d6093046e2fa8cab738bb2d68fd9f3650143061e8d8509cbe2.json.gz",
+        "sha256": "9b31bd1f22d9ae62702d0367e48c4cb2c5444acee8dab6c805a3500f02fbb314"
+      }
+    ],
+    "KXFEDLEADJUNE-26JUN17-JPOW": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXFEDLEADJUNE-26JUN17-JPOW/candlesticks?start_ts=1770130800&end_ts=1781704740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\41768baded47c9580d0181616cbe1c0fdd5646b34d20d3b785453219411319ee.json.gz",
+        "sha256": "5dbae2ce0e02f2ac787d7e5874e8b3fb6e7357e692ea7be1c3af7511e0a75d1e"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT20-E38.9": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT20-E38.9/candlesticks?start_ts=1792418460&end_ts=1792515540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\57a135076739862beb5e625ae9f600b7b9fc3b9c56b4d8cf43d112d483f06ff5.json.gz",
+        "sha256": "5892668a5f6a7ef7ee1fb781beca38b2f199be15316ebc3b92701d598af1bb51"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT06-A38.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT06-A38.6/candlesticks?start_ts=1791208860&end_ts=1791305940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\cd74826988678e3ef717a92779ee368e15f3dd5c769eb772456ddfbcd22e44c9.json.gz",
+        "sha256": "9a1753440d16e9749a9d5ffbe6815d68f55bfe8403e66dfef55ec2b0bb4abaa0"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP29-E38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP29-E38.8/candlesticks?start_ts=1790604060&end_ts=1790701140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\43ac714e3467260667bf31df554d33a4796222c55ea3c52f82eb05176374904b.json.gz",
+        "sha256": "886a10d475f8ca56e7e50bc7c617485517d9cb7e385f058ee0e9ccc7cf60508d"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT23-E38.4": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT23-E38.4/candlesticks?start_ts=1792677660&end_ts=1792774740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\2f7f49e9234405351165f7ef1d572c41c7298ef5c29c5a0ee639950eaaa5588a.json.gz",
+        "sha256": "6847714ed52081aa104568e8479a06a3b94aab6133e114e2d7e8a7d1b931080b"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT06-U38.0": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT06-U38.0/candlesticks?start_ts=1791208860&end_ts=1791305940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\256a2d58e293f39356b30e3cc6c72298bed40dd292ed7addeaf6b210328bd802.json.gz",
+        "sha256": "c13d2116531017996c0411d3c3f7d5bd2343d5e9ff18053de99ebb7977152d54"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT14-A38.4": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT14-A38.4/candlesticks?start_ts=1791900060&end_ts=1791997140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\b9826f8731aab57feaa2333ca5796c801e465fc2be7df5d35cf89ffe0c5438ed.json.gz",
+        "sha256": "f6e7ab72ba39335bb1dfb9dd92c86537c990a7512d9817023dbb19c4cd1f326f"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT26-E38.5": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT26-E38.5/candlesticks?start_ts=1792936860&end_ts=1793033940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\99e09698725a8132e70a08d82f30a645eb8dfc8b50dced72aa53ebbc985dd385.json.gz",
+        "sha256": "6b0819e2b598ed51da318ba80df5c825149d7214ccb46c1db54f9036c199945e"
+      }
+    ],
+    "KXFEDLEADJUNE-26JUN17-KWAR": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXFEDLEADJUNE-26JUN17-KWAR/candlesticks?start_ts=1770130800&end_ts=1781704740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\4e6b3d2f1e40c7ac1d639c2a13c7b2c0582b23771248be3b4ca44addaa7834d5.json.gz",
+        "sha256": "a3f3f1e883565180794586aaa8b105d569fd733a0aac9252fa79b0c860f25e3e"
+      }
+    ],
+    "KXAPRPOTUSEOY-26JAN01-40.45": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUSEOY-26JAN01-40.45/candlesticks?start_ts=1758117600&end_ts=1767283200&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\f75bf971ff707c5b66a3421a6ec49971f2f83e752c99cd7373c2fd6e00cd754a.json.gz",
+        "sha256": "e562ea1c1ae4f6277423f04255f6b7c39555d2461589b94f0596e22211efbe97"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP30-E38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP30-E38.8/candlesticks?start_ts=1790690460&end_ts=1790787540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\f672fd6734ca64f6640f82ad9326e06a6b26ac12eddbec5986d8023bad55476e.json.gz",
+        "sha256": "b296e38af5bd3de6017a707f72b02b43108636b019f7312d16c4f62f9a13b2ab"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT24-E38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT24-E38.8/candlesticks?start_ts=1792764060&end_ts=1792861140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\bf529421b2dd8b256705304a04b6b182e389f0ad0cda33f5ab23834c90a10d83.json.gz",
+        "sha256": "78b8aae561816d9465475a7cb6935cdade7345fa6a4785488e569e0af5b2fe11"
+      }
+    ],
+    "KXVOTEHUBTRUMPUPDOWN-26MAY28": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXVOTEHUBTRUMPUPDOWN-26MAY28/candlesticks?start_ts=1779460200&end_ts=1780027140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\b52667b10939bd96d9e5acbadc341227033d414d645b54ed92ea7563adba1cc8.json.gz",
+        "sha256": "01a7ede2a73dfbf22b39b233f0eab6d893577667c8b6b04730c568b478093e45"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT07-U38.1": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT07-U38.1/candlesticks?start_ts=1791295260&end_ts=1791392340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\ba5b74ba73d77d3282a71b66dac377a791d05f473be654b070c3bf6c8ea35477.json.gz",
+        "sha256": "9fb01e7af5972a9bf97dfd9a23bc51fc9afec95a9aaede79a2c2658bf5b175eb"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT17-E38.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT17-E38.6/candlesticks?start_ts=1792159260&end_ts=1792256340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\bd3304530dbbe14776643ffc03e1d23b4c0741e9b4bcd5b0d3edaa2b4348e3de.json.gz",
+        "sha256": "4dd4025a3f398e539ff5a9d842cb814280216a5722dc9b1f8c6590c76b0ac3ff"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT23-E38.3": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT23-E38.3/candlesticks?start_ts=1792677660&end_ts=1792774740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\1cd9641a361bf3edacdda34dfcb7b99fb521f656f9f714fd94e67038fe45569c.json.gz",
+        "sha256": "3e28fcb678947604bd8ec5b914485bfc280852a76298bad3a3f38e82ebb78fab"
+      }
+    ],
+    "KXVOTEHUBTRUMPUPDOWN-26MAY21": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXVOTEHUBTRUMPUPDOWN-26MAY21/candlesticks?start_ts=1778855400&end_ts=1779422340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\cee2399ad3343594693f2d0b3e3e094c8d007779029346de6a93f620a9014a7a.json.gz",
+        "sha256": "8ad83deba3692204142592d5978358ae2943ed40a2c203fb1d94197dc6203ea4"
+      }
+    ],
+    "KXMAMDANISWEARING-26JAN01-HJEF": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXMAMDANISWEARING-26JAN01-HJEF/candlesticks?start_ts=1762441200&end_ts=1767329940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\05fe0a15970b6a200f2fb67d0b879e0fd812656973dbf8868c13f27fb7efd37d.json.gz",
+        "sha256": "1a543707a8ac6fef7b257fe012bcc9388a725c12793fbc4064adec3274005513"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT20-E38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT20-E38.8/candlesticks?start_ts=1792418460&end_ts=1792515540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\d493394f8e2448e511efd83cb740c00b8db41f3cbcee5a128c245abd37e07173.json.gz",
+        "sha256": "3fcd18c409821d3decf160f46b3a04e1a863ef7f3d9fbd1faf25017b31f4d2eb"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP26-E38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP26-E38.8/candlesticks?start_ts=1790344860&end_ts=1790441940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\18aaae44ffc582a78000f211746ecced38638c7700b47a4713e056b35e016c84.json.gz",
+        "sha256": "97a9b04642a9dd7afc49809bc5057e58ef23be9af19bd8dd398b856d434b5900"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT05-E38.5": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT05-E38.5/candlesticks?start_ts=1791122460&end_ts=1791219540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\3406f7c906017e0ed93ee1becae000fd323ef6d8e22ea98ea4d7281019fa5c83.json.gz",
+        "sha256": "26b34e34f2aa599b6108366e7ce78015b649066b7605b250222c881d6fa43ea6"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT15-E38.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT15-E38.8/candlesticks?start_ts=1791986460&end_ts=1792083540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\548cda7e70532ee84d88f5403215fb1d389a838b6de42fde5d61eb4f79f7b53b.json.gz",
+        "sha256": "f54676032b3510b121469c88730d73acbfcdbddb318bb843b631ea3f1fd0ca4f"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT18-E38.9": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT18-E38.9/candlesticks?start_ts=1792245660&end_ts=1792342740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\5ac4f5ce05d57370f8273dae9f63ed24f29a1810076d7bfe0fec7e378da90ddc.json.gz",
+        "sha256": "77fb82637bcb3faf676f3d9b10ce9e3b8fdca1bbb0c255e25edc823af0701a6a"
+      }
+    ],
+    "KXAPRPOTUS-26JAN09-42.15": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26JAN09-42.15/candlesticks?start_ts=1767380400&end_ts=1767974400&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\7c41175516fa87090ceb5d77ba1557ffb4e02ce5a9942d088f3d193a5435eb99.json.gz",
+        "sha256": "efa64f71bc4759d4e3d5bce0dfe5d16d02de426be56a65e26105b191ece129a2"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT20-E38.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT20-E38.6/candlesticks?start_ts=1792418460&end_ts=1792515540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\1525a06432c62a674e53ad7ac81c40e1b0a26a97941086bb44bafc1885eb237e.json.gz",
+        "sha256": "11fc409530c5a8c177f56a2372b6d42f29be8df95508b807f5966b668884fc3f"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT20-E38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT20-E38.7/candlesticks?start_ts=1792418460&end_ts=1792515540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\aab06643adb68fdee790def9103369f4d132baa3c1aeaaede70f993f641d23b3.json.gz",
+        "sha256": "7ef07df154beecc58471f54a542ebedb9e2d5163a237ed90cc7c79406b0604ea"
+      }
+    ],
+    "KXAPRPOTUS-26APR03-40.8": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26APR03-40.8/candlesticks?start_ts=1774630800&end_ts=1775228400&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\7d7035c32c93b7ee0b9f786305e299e1cbd3f173b0fffc75b660c75c60c7a671.json.gz",
+        "sha256": "decf3f6242dd790313ce1100d41a1eb0e3b4704c2efd475c3867a2e59ca69976"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT03-E38.1": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT03-E38.1/candlesticks?start_ts=1790949660&end_ts=1791046740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\a1e889be91ff2c6e73414681b1c08686abdadc4c7af260a3e72cbab6a2604d1e.json.gz",
+        "sha256": "69d936ba44fa7cf7acdc6878393f50115565535242e74d63356fe84ade3da53f"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP30-E38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP30-E38.7/candlesticks?start_ts=1790690460&end_ts=1790787540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\c8c1c6e7ffb76460edfad3c6fbc7e5b873edb67272b58a55acfd875ecbee5c9f.json.gz",
+        "sha256": "1bdae669bfa63184883d198d1c2dbe41c9a08cf5ee453e08640c799ec98b4ba9"
+      }
+    ],
+    "KXVOTEHUBTRUMPUPDOWN-26JAN08": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXVOTEHUBTRUMPUPDOWN-26JAN08/candlesticks?start_ts=1767452400&end_ts=1767934740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\67c5b59b0cae118e4c806d01e74aed2a1366ed853c0f6e5d7c3370179d7d2ad2.json.gz",
+        "sha256": "d2f1de906b6f696a1983287130a8a2ccda9543cece8bc5a8543589ffee6f2de1"
+      }
+    ],
+    "KXTARIFFRATEPRC-26JAN01-14": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTARIFFRATEPRC-26JAN01-14/candlesticks?start_ts=1757253600&end_ts=1767243540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\1ff5abdd1e65ce069584ea4c51153b19839e91674519c6038a2384f80fab4727.json.gz",
+        "sha256": "0ad66ee163f9a8cbe474f0671880d1f789fda4c10a5c058d06a2a99dfa1905c0"
+      }
+    ],
+    "KXTRUMPAPPROVE-26NOV02-A39.1": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26NOV02-A39.1/candlesticks?start_ts=1793545320&end_ts=1793642340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\c5bf9b345292b086f3a61dbb3c9e6627027c7a9ec050b2af01d479091e24e9a4.json.gz",
+        "sha256": "45628e74bb20f2de798e02f4c96a19053b69094b0d88ed28106b40a140e9569d"
+      }
+    ],
+    "KXAPRPOTUS-26JUN26-39.6": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26JUN26-39.6/candlesticks?start_ts=1781881200&end_ts=1782486000&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\b0edb6f258eda6dc409b06875cd49f326631b3684703f36e7ea20dc48647d9a7.json.gz",
+        "sha256": "2a9a7267100fa86f1f6d04fd3d2a3c1131fb4b5917aa35ab35f55d66acbac48b"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT15-E38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT15-E38.7/candlesticks?start_ts=1791986460&end_ts=1792083540&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\a34b7b7f8d155bcf87d9265561530cd819a057566ad2f00b1f2915ecd3cdecbf.json.gz",
+        "sha256": "10b2d8c094dc90cdeeb07ae31ddce0e17d298fecf9dfe7815a1b4fc898981c7b"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT19-E38.9": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT19-E38.9/candlesticks?start_ts=1792332060&end_ts=1792429140&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\779089051a5c2e0a5dc08db4bee8c16911414faf06f296fd18c1468263cc40da.json.gz",
+        "sha256": "9f74a1a0fb81cf0a9c9697b21c48525acc00345b09ac03e9dd2eaf398e131b43"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT21-E38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT21-E38.7/candlesticks?start_ts=1792504920&end_ts=1792601940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\25af9fb7f06c001ae5a26a1883f7d6ab311b3d02b2165fc5789194ca376cf97b.json.gz",
+        "sha256": "01df5fa1f33071a8f20b00657e3755b60600168c183fb0b574eeb3e48f3312e0"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT13-A38.4": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT13-A38.4/candlesticks?start_ts=1791813660&end_ts=1791910740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\847ef0da3c448bba6ade8ae9be1559c37bf5dc9d73c4a3ef40d74889c14c2fa9.json.gz",
+        "sha256": "792d1640d593abe0efe9fc5e2022af3a5125f880fa3b478a6201333a22502b1f"
+      }
+    ],
+    "KXAPRPOTUS-26JAN09-42.95": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXAPRPOTUS-26JAN09-42.95/candlesticks?start_ts=1767380400&end_ts=1767974400&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\507f62a6f829549c01c6ea3c8195e350f371fa13a89dc1522642ddbaff4c25fd.json.gz",
+        "sha256": "e50875dbcf741ba5d6b4fd524e01fea74cf11f7a06159e4cb4abf3b766c9c11d"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT07-E38.4": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT07-E38.4/candlesticks?start_ts=1791295260&end_ts=1791392340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\6341a630265c7c5e76185fcdf6f9d1864d9bb9d3f88d2fe94ac2033b976f126f.json.gz",
+        "sha256": "2421fd0807442c6f8df8dd0fe1a49c3ae6b1a08ce7419b3914b43db2da5ed372"
+      }
+    ],
+    "KXTRUMPAPPROVE-26NOV02-E39.1": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26NOV02-E39.1/candlesticks?start_ts=1793545320&end_ts=1793642340&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\124864a6ca9ff6d657ae1add9089a10c811474e893c893abb39eb0d8a26cc5d5.json.gz",
+        "sha256": "481f7238f0640156df5e0a98103dc0096501d97082c3ca8e4cb144a85cf72eab"
+      }
+    ],
+    "KXTRUMPAPPROVE-26SEP26-E38.7": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXTRUMPAPPROVE-26SEP26-E38.7/candlesticks?start_ts=1790344860&end_ts=1790441940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\2e8f89fa18c0a03dd163996854b227de8dbaa810edd9104b2f74b034f4e3b96e.json.gz",
+        "sha256": "60e3a466caa313b405004115a58d2f15005dc7eea169a1b267aabce82ce61f3f"
+      }
+    ],
+    "KXTRUMPAPPROVE-26OCT06-E38.5": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPAPPROVE/markets/KXTRUMPAPPROVE-26OCT06-E38.5/candlesticks?start_ts=1791208860&end_ts=1791305940&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\bc1d013d372e149beaf0ed4325814a32a7fc3b02ceafd0e153efe25effad666f.json.gz",
+        "sha256": "037def2db51aacc9a1bb839e2502a8a6f9d073cd9fc18c0d4a9e0aafff727821"
+      }
+    ],
+    "KXTRUMPVH-26NOV20-T38.5": [
+      {
+        "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXTRUMPVH/markets/KXTRUMPVH-26NOV20-T38.5/candlesticks?start_ts=1794587653&end_ts=1795186740&period_interval=60",
+        "cache_path": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics\\.cache\\api\\2026-12-01\\219e27c9f3025b45eb70dc9a79fa526084ca08700538f059046a139fb2be2401.json.gz",
+        "sha256": "273ccff0788ee713f2dc39871b839953a6f2dd5a495bcb6e58057a598829d637"
+      }
+    ]
+  }
+}

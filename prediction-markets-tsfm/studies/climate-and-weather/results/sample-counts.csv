@@ -1,0 +1,4 @@
+split,events,contracts,median_life_days,median_spread_cents
+Train,753,1332,1.5833333333333333,2.0
+Validation,504,820,1.5833333333333333,2.0
+Test,338,528,1.5833333333333333,2.0

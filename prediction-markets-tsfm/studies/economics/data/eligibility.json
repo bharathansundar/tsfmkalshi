@@ -1,0 +1,308 @@
+{
+  "category": "Economics",
+  "catalog_contracts": 83896,
+  "catalog_events": 5878,
+  "selected_contracts": 8390,
+  "selected_events": 2151,
+  "metadata_stage_counts": {
+    "test_open_before_model_release": 10,
+    "no_unambiguous_maturity": 3155,
+    "metadata_eligible_validation": 1065,
+    "metadata_eligible_train": 508,
+    "metadata_eligible_test": 3611,
+    "test_first_origin_before_test_start": 41
+  },
+  "reason_examples": {
+    "test_open_before_model_release": [
+      {
+        "ticker": "KXFEDDECISION-26SEP-H0",
+        "title": "Will the Federal Reserve Hike rates by 0bps at their September 2026 meeting?",
+        "rule": "If the Federal Reserve does a Hike of 0bps on September 16, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26SEP-H26",
+        "title": "Will the Federal Reserve Hike rates by >25bps at their September 2026 meeting?",
+        "rule": "If the Federal Reserve does a Hike of   25bps on September 16, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26SEP-H25",
+        "title": "Will the Federal Reserve Hike rates by 25bps at their September 2026 meeting?",
+        "rule": "If the Federal Reserve does a Hike of 25bps on September 16, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26SEP-C25",
+        "title": "Will the Federal Reserve Cut rates by 25bps at their September 2026 meeting?",
+        "rule": "If the Federal Reserve does a Cut of 25bps on September 16, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26OCT-H0",
+        "title": "Will the Federal Reserve Hike rates by 0bps at their October 2026 meeting?",
+        "rule": "If the Federal Reserve does a Hike of 0bps on October 28, 2026, then the market resolves to Yes."
+      }
+    ],
+    "no_unambiguous_maturity": [
+      {
+        "ticker": "KXLAYOFFSYINFO-26-494000",
+        "title": "More tech layoffs in 2026 than in 2025?",
+        "rule": "If there are more than 447,000 layoffs in the information sector in 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXGOVTCUTS-25-1",
+        "title": "Will government spending decrease by 1 before 2025?",
+        "rule": "If government spending decreases by at least $1 billion during Q4 2024 to Q4 2025, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXRATECUTCOUNT-25DEC31-T3",
+        "title": "Will the Fed cut rates 3 times?",
+        "rule": "If the Fed cuts 3 times before 2026, the market resolves to Yes."
+      },
+      {
+        "ticker": "KXRATECUTCOUNT-25DEC31-T2",
+        "title": "Will the Fed cut rates 2 times?",
+        "rule": "If the Fed cuts 2 times before 2026, the market resolves to Yes."
+      },
+      {
+        "ticker": "RECSSNBER-25",
+        "title": "Will there be a recession in 2025?",
+        "rule": "If there are two consecutive quarters of negative GDP growth in 2024 or 2025, according to the Bureau of Economic Analysis, then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_validation": [
+      {
+        "ticker": "KXFEDDECISION-26JUL-H0",
+        "title": "Will the Federal Reserve Hike rates by 0bps at their July 2026 meeting?",
+        "rule": "If the Federal Reserve does a Hike of 0bps on July 29, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26JUL-H25",
+        "title": "Will the Federal Reserve Hike rates by 25bps at their July 2026 meeting?",
+        "rule": "If the Federal Reserve does a Hike of 25bps on July 29, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26JUL-H26",
+        "title": "Will the Federal Reserve Hike rates by >25bps at their July 2026 meeting?",
+        "rule": "If the Federal Reserve does a Hike of   25bps on July 29, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26JUN-H0",
+        "title": "Will the Federal Reserve Hike rates by 0bps at their June 2026 meeting?",
+        "rule": "If the Federal Reserve does a Hike of 0bps on June 17, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26JUN-C25",
+        "title": "Will the Federal Reserve Cut rates by 25bps at their June 2026 meeting?",
+        "rule": "If the Federal Reserve does a Cut of 25bps on June 17, 2026, then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_train": [
+      {
+        "ticker": "KXFEDDECISION-26JAN-C25",
+        "title": "Will the Federal Reserve Cut rates by 25bps at their January 2026 meeting?",
+        "rule": "If the Federal Reserve does a Cut of 25bps on January 28, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-25DEC-H0",
+        "title": "Will the Federal Reserve Hike rates by 0bps at their December 2025 meeting?",
+        "rule": "If the Federal Reserve does a Hike of 0bps on December 10, 2025, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26MAR-C25",
+        "title": "Will the Federal Reserve Cut rates by 25bps at their March 2026 meeting?",
+        "rule": "If the Federal Reserve does a Cut of 25bps on March 18, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-26MAR-H0",
+        "title": "Will the Federal Reserve Hike rates by 0bps at their March 2026 meeting?",
+        "rule": "If the Federal Reserve does a Hike of 0bps on March 18, 2026, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXFEDDECISION-25DEC-C25",
+        "title": "Will the Federal Reserve Cut rates by 25bps at their December 2025 meeting?",
+        "rule": "If the Federal Reserve does a Cut of 25bps on December 10, 2025, then the market resolves to Yes."
+      }
+    ],
+    "metadata_eligible_test": [
+      {
+        "ticker": "KXAAAGASM-26NOV30-3.50",
+        "title": "Will average **gas prices** be above $3.50?",
+        "rule": "If average regular gas prices for United States are strictly greater than $3.50 on Nov 30, 2026 according to AAA, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAAAGASW-26NOV23-3.6400",
+        "title": "Will average **gas prices** be above $3.6400?",
+        "rule": "If average regular gas prices for United States are strictly greater than $3.6400 on Nov 23, 2026 according to AAA, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAAAGASW-26OCT26-4.2800",
+        "title": "Will average **gas prices** be above $4.2800?",
+        "rule": "If average regular gas prices for United States are strictly greater than $4.2800 on Oct 26, 2026 according to AAA, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAAAGASW-26NOV09-4.0200",
+        "title": "Will average **gas prices** be above $4.0200?",
+        "rule": "If average regular gas prices for United States are strictly greater than $4.0200 on Nov 9, 2026 according to AAA, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAAAGASW-26NOV30-3.5200",
+        "title": "Will average **gas prices** be above $3.5200?",
+        "rule": "If average regular gas prices for United States are strictly greater than $3.5200 on Nov 30, 2026 according to AAA, then the market resolves to Yes."
+      }
+    ],
+    "test_first_origin_before_test_start": [
+      {
+        "ticker": "KXAAAGASM-26AUG31-4.10",
+        "title": "Will average **gas prices** be above $4.10?",
+        "rule": "If average regular gas prices for United States are strictly greater than $4.10 on Aug 31, 2026 according to AAA, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAAAGASM-26AUG31-4.00",
+        "title": "Will average **gas prices** be above $4.00?",
+        "rule": "If average regular gas prices for United States are strictly greater than $4.00 on Aug 31, 2026 according to AAA, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAAAGASW-26AUG03-4.100",
+        "title": "Will average **gas prices** be above $4.100?",
+        "rule": "If average regular gas prices for United States are strictly greater than $4.100 on Aug 3, 2026 according to AAA, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAAAGASM-26AUG31-4.20",
+        "title": "Will average **gas prices** be above $4.20?",
+        "rule": "If average regular gas prices for United States are strictly greater than $4.20 on Aug 31, 2026 according to AAA, then the market resolves to Yes."
+      },
+      {
+        "ticker": "KXAAAGASM-26AUG31-3.90",
+        "title": "Will average **gas prices** be above $3.90?",
+        "rule": "If average regular gas prices for United States are strictly greater than $3.90 on Aug 31, 2026 according to AAA, then the market resolves to Yes."
+      }
+    ]
+  },
+  "original_collector_candle_contracts": 5235,
+  "original_collector_candle_requests": 5281,
+  "original_module_hashes_match": true,
+  "config_changed_fields": [
+    "category"
+  ],
+  "metadata_eligible": {
+    "test": {
+      "event": 1104,
+      "ticker": 3611
+    },
+    "train": {
+      "event": 74,
+      "ticker": 508
+    },
+    "validation": {
+      "event": 117,
+      "ticker": 1065
+    }
+  },
+  "final_cohort": {
+    "test": {
+      "event": 32,
+      "ticker": 62
+    },
+    "train": {
+      "event": 31,
+      "ticker": 75
+    },
+    "validation": {
+      "event": 20,
+      "ticker": 38
+    }
+  },
+  "path_rows": 17500,
+  "contracts_excluded_by_hourly_quotes_or_alignment": 5009,
+  "score_blind_calculation_support": {
+    "checked_utc": "2026-12-01T04:16:24.011228+00:00",
+    "splits": {
+      "train": {
+        "contracts": 75,
+        "events": 31,
+        "outcomes": {
+          "0": 48,
+          "1": 27
+        }
+      },
+      "validation": {
+        "contracts": 38,
+        "events": 20,
+        "outcomes": {
+          "0": 27,
+          "1": 11
+        }
+      },
+      "test": {
+        "contracts": 62,
+        "events": 32,
+        "outcomes": {
+          "0": 42,
+          "1": 20
+        }
+      }
+    },
+    "price_targets": {
+      "1": {
+        "contracts": 59,
+        "events": 29,
+        "nonzero_changes": 41
+      },
+      "5": {
+        "contracts": 62,
+        "events": 32,
+        "nonzero_changes": 54
+      },
+      "20": {
+        "contracts": 11,
+        "events": 7,
+        "nonzero_changes": 10
+      }
+    },
+    "test_calibration": {
+      "50": {
+        "distinct_market_prices": 57,
+        "no_price_range": [
+          0.015,
+          0.97
+        ],
+        "yes_price_range": [
+          0.085,
+          0.965
+        ],
+        "complete_or_quasi_separation": false
+      },
+      "75": {
+        "distinct_market_prices": 48,
+        "no_price_range": [
+          0.015,
+          0.94
+        ],
+        "yes_price_range": [
+          0.035,
+          0.985
+        ],
+        "complete_or_quasi_separation": false
+      },
+      "90": {
+        "distinct_market_prices": 39,
+        "no_price_range": [
+          0.015,
+          0.71
+        ],
+        "yes_price_range": [
+          0.1,
+          0.985
+        ],
+        "complete_or_quasi_separation": false
+      }
+    },
+    "undefined_reasons": [],
+    "warnings": [],
+    "total_retained_events": 83,
+    "original_analysis_runnable_from_data": true,
+    "small_sample_below_10_test_events": false,
+    "small_sample_flag_is_exclusion": false,
+    "uses_forecast_scores": false
+  },
+  "hourly_rows": 532401,
+  "hourly_contracts": 5234
+}

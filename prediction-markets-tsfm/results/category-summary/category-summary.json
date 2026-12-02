@@ -1,0 +1,214 @@
+{
+  "categories": [
+    {
+      "category": "Economics",
+      "selection": {
+        "best_foundation": "Chronos-2",
+        "best_path": "Brownian",
+        "horizon_p": 0.8729753557230935,
+        "raw_interval_escape": 0.7096774193548387,
+        "raw_interval_n": 124
+      },
+      "configuration": {
+        "category": "Economics",
+        "window_start": "2025-12-01T00:00:00Z",
+        "window_end": "2026-12-01T00:00:00Z",
+        "validation_start": "2026-05-01T00:00:00Z",
+        "test_start": "2026-08-01T00:00:00Z",
+        "latest_model_release": "2025-10-30T14:58:57Z",
+        "volume_fraction": 0.1,
+        "steps": 100,
+        "origins": [
+          50,
+          75,
+          90
+        ],
+        "price_horizons": [
+          1,
+          5,
+          20
+        ],
+        "max_origin_spread": 0.25,
+        "seed": 41916,
+        "bootstrap_draws": 2000,
+        "simulations": 1000000
+      }
+    },
+    {
+      "category": "Politics",
+      "selection": {
+        "best_foundation": "Chronos-2",
+        "best_path": "Brownian",
+        "horizon_p": 0.06663598698296351,
+        "raw_interval_escape": 0.3559322033898305,
+        "raw_interval_n": 118
+      },
+      "configuration": {
+        "category": "Politics",
+        "window_start": "2025-12-01T00:00:00Z",
+        "window_end": "2026-12-01T00:00:00Z",
+        "validation_start": "2026-05-01T00:00:00Z",
+        "test_start": "2026-08-01T00:00:00Z",
+        "latest_model_release": "2025-10-30T14:58:57Z",
+        "volume_fraction": 0.1,
+        "steps": 100,
+        "origins": [
+          50,
+          75,
+          90
+        ],
+        "price_horizons": [
+          1,
+          5,
+          20
+        ],
+        "max_origin_spread": 0.25,
+        "seed": 41916,
+        "bootstrap_draws": 2000,
+        "simulations": 1000000
+      }
+    },
+    {
+      "category": "Climate and Weather",
+      "selection": {
+        "best_foundation": "Chronos-2",
+        "best_path": "Chronos-2",
+        "horizon_p": 0.00019082083852927395,
+        "raw_interval_escape": 0.39678030303030304,
+        "raw_interval_n": 1056
+      },
+      "configuration": {
+        "category": "Climate and Weather",
+        "window_start": "2025-12-01T00:00:00Z",
+        "window_end": "2026-12-01T00:00:00Z",
+        "validation_start": "2026-05-01T00:00:00Z",
+        "test_start": "2026-08-01T00:00:00Z",
+        "latest_model_release": "2025-10-30T14:58:57Z",
+        "volume_fraction": 0.1,
+        "steps": 100,
+        "origins": [
+          50,
+          75,
+          90
+        ],
+        "price_horizons": [
+          1,
+          5,
+          20
+        ],
+        "max_origin_spread": 0.25,
+        "seed": 41916,
+        "bootstrap_draws": 2000,
+        "simulations": 1000000
+      }
+    }
+  ],
+  "expected_categories": [
+    "Economics",
+    "Politics",
+    "Climate and Weather"
+  ],
+  "completion_proofs": [
+    {
+      "category": "Economics",
+      "root": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics",
+      "final_paths_sha256": "7aa1145a65332f2c6ba555d5db2cf7340f74dc7f06e5c35b4c318eeb7983a64f",
+      "completion_sha256": "ad5558f5836a749ad9ca00597bb21ea54b3165f02f9fd997c62a6706d224a612",
+      "verification_sha256": "c5d5d7d43053f9a5fa38f2ce609b4241b3a4399e4573854189c5383ecccf2258",
+      "verified_artifacts": 30,
+      "config": {
+        "category": "Economics",
+        "window_start": "2025-12-01T00:00:00Z",
+        "window_end": "2026-12-01T00:00:00Z",
+        "validation_start": "2026-05-01T00:00:00Z",
+        "test_start": "2026-08-01T00:00:00Z",
+        "latest_model_release": "2025-10-30T14:58:57Z",
+        "volume_fraction": 0.1,
+        "steps": 100,
+        "origins": [
+          50,
+          75,
+          90
+        ],
+        "price_horizons": [
+          1,
+          5,
+          20
+        ],
+        "max_origin_spread": 0.25,
+        "seed": 41916,
+        "bootstrap_draws": 2000,
+        "simulations": 1000000
+      }
+    },
+    {
+      "category": "Politics",
+      "root": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\politics",
+      "final_paths_sha256": "43f071d3736f3345a6707d9b90428c759ce64b386bb67d386be2c9fd288eb3ff",
+      "completion_sha256": "105fbd0e77f67b42a70888349fe755de78a9a1151add5e3c36cf42695e6fcfc4",
+      "verification_sha256": "136ae11e41ce5c3881c80bee954ac28cdaa6da26b80410017fe77fe69edeb5f6",
+      "verified_artifacts": 30,
+      "config": {
+        "category": "Politics",
+        "window_start": "2025-12-01T00:00:00Z",
+        "window_end": "2026-12-01T00:00:00Z",
+        "validation_start": "2026-05-01T00:00:00Z",
+        "test_start": "2026-08-01T00:00:00Z",
+        "latest_model_release": "2025-10-30T14:58:57Z",
+        "volume_fraction": 0.1,
+        "steps": 100,
+        "origins": [
+          50,
+          75,
+          90
+        ],
+        "price_horizons": [
+          1,
+          5,
+          20
+        ],
+        "max_origin_spread": 0.25,
+        "seed": 41916,
+        "bootstrap_draws": 2000,
+        "simulations": 1000000
+      }
+    },
+    {
+      "category": "Climate and Weather",
+      "root": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\climate-and-weather",
+      "final_paths_sha256": "c0a93681d80edd978fc9cadc95c1108535c6aed021c5f64df8e75fe00a663510",
+      "completion_sha256": "dd0cfde691dabc08887f9ad90f1e5674ed723a828d1202716991a27ee0713159",
+      "verification_sha256": "e88a9c53b9020af0beb1d5eca9404104c288a69ff3d0d2ded1a66dd08fec3bc3",
+      "verified_artifacts": 30,
+      "config": {
+        "category": "Climate and Weather",
+        "window_start": "2025-12-01T00:00:00Z",
+        "window_end": "2026-12-01T00:00:00Z",
+        "validation_start": "2026-05-01T00:00:00Z",
+        "test_start": "2026-08-01T00:00:00Z",
+        "latest_model_release": "2025-10-30T14:58:57Z",
+        "volume_fraction": 0.1,
+        "steps": 100,
+        "origins": [
+          50,
+          75,
+          90
+        ],
+        "price_horizons": [
+          1,
+          5,
+          20
+        ],
+        "max_origin_spread": 0.25,
+        "seed": 41916,
+        "bootstrap_draws": 2000,
+        "simulations": 1000000
+      }
+    }
+  ],
+  "across_category_family_size": 9,
+  "family": "All C1-C3 tests in the completed new categories; none selected by scores",
+  "units": "Original mean paired Brier difference multiplied by 100; negative favors left model",
+  "confidence_intervals": "Original 95% event bootstrap intervals, not simultaneous intervals",
+  "original_methods_unchanged": true
+}

@@ -1,0 +1,15 @@
+{
+  "pinned_commit": "7dbb6ee257873382f9ab14df8ac9abe29ddd471a",
+  "category": "Politics",
+  "transport_start_rps": 3,
+  "method_changes": "Only category changed; unchanged original collector and sample.prepare. Transport is paced at most 3 requests/sec, below measured public-bucket refill at assumed 50-token request cost; backs off on HTTP 429 and honors Retry-After if present.",
+  "data_sha256": {
+    "data\\collection_transport.json": "6c6cacf157b862cd09e5057cf4f866a8e42363090bde3c7c8d6e44ca49434140",
+    "data\\contracts.csv.gz": "cff54f1606d67fb82953e9ea95531588471ddbb79e1303ac2fc287148e7ddfb3",
+    "data\\eligibility.json": "3be05d71fcd095eb9f77510cf4062abdbb893af4d191783d9ed04ce999c83004",
+    "data\\hourly.csv.gz": "c802228aee59f5554a202db0194531651ee26033b14b7dacb7318d02b2d74206",
+    "data\\paths.csv.gz": "9a17ed96f15b4b2ae1b869f2b9c3d248592bc94d066947e471a703cfcaf09111",
+    "data\\source.json": "8b006c5803e3d42208fc28a25a96b20e9a3238fbb8d3ba560f4e76db51343d10"
+  },
+  "hashes_updated_utc": "2026-12-01T04:23:45.997290+00:00"
+}
