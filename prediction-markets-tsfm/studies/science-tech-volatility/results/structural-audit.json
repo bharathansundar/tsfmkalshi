@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-12-02T20:25:49.265140+00:00",
+  "scope": "Read-only structural forecast audit; no training, model selection, or test-score computation",
+  "structural_sha256": "61737f2fd3629bef3dab6e8fbc99d02cf609e25de1cd695ae0175c2c78f85c2f",
+  "auditor_sha256": "feeabd1eaebd0c3a87c13678d77957c1880b38c912523c1ba2590ff8cc2555d6",
+  "synthetic_checks": [
+    "Synthetic prefix uses mid column, crops initial gaps, forward-fills interior gaps, appends the actual origin quote, and ignores future quotes/targets",
+    "Closed-form constant-path fixture verifies observed first-quote baseline, joint path dependence and antithetic-pair Monte Carlo standard errors",
+    "Known log-RV quantiles are sorted, inverse-transformed and integrated on the RV scale with constant tails; no marginal-hour quantiles are added",
+    "Fixed-seed synthetic simulator is deterministic, uses 8-by-5 patches, encodes identifiable hourly horizon/duration, and produces bounded nonnegative RV targets"
+  ],
+  "saved_run": {
+    "prefix_contracts": 70,
+    "scored_rows": 170,
+    "validation_and_test_probes": [
+      "KXCHINAAI-26JUL27-MOON",
+      "KXANTHSHARE-26NOV23-5.6"
+    ],
+    "earliest_validation_origin_utc": "2026-05-21T20:00:00+00:00",
+    "latest_training_target_utc": "2026-04-24T20:00:00+00:00",
+    "latest_validation_sibling_settlement_utc": "2026-07-31T15:25:01.042707+00:00",
+    "earliest_test_origin_utc": "2026-08-08T20:00:00+00:00",
+    "input_sha256": {
+      "data/paths.csv.gz": "268c4a44d9b1917eae9ba959b0c24c821f96d2e7559b032d46d9358be51037f9",
+      "data/hourly.csv.gz": "f09979fb3fbaadb79aa7b544b39239f098b628915320f9bd1bf1d47433302cc8",
+      "data/contracts.csv.gz": "44bf56cda32b45283d83998c358beff875622ac7a1419c38fae9f65b28e57c65"
+    },
+    "checkpoint_sha256": "641a297d7681e96c40bb49462818dca23cdb552e7e453d4e5a3b98c603b1de5b",
+    "checks": [
+      "All structural prefixes end at the hourly origin and use its actual observed quote",
+      "Training RV targets precede validation origins; validation sibling settlements precede test origins",
+      "All scored structural targets precede scheduled maturity and have matching candidate keys",
+      "Corrupting every future normalized/hourly quote, future RV target and settlement label leaves every model input identical",
+      "Saved GBC quantiles independently reproduce every aggregate mean forecast",
+      "Validation and test structural forecasts are deterministic, match saved forecasts and survive future-data corruption",
+      "GBC checkpoint records exactly one million synthetic simulations and the expected new RV target/scale",
+      "Source inputs remain byte-identical after this read-only audit"
+    ]
+  }
+}

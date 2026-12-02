@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "unavailable_imports": [
+    "chronos",
+    "tabpfn",
+    "tabpfn_time_series",
+    "torch"
+  ],
+  "description": "Offline reports rebuilt while all heavyweight model imports were disabled"
+}

@@ -4,13 +4,16 @@
 Science and Technology is the main case study. The same pipeline is repeated in
 Economics, Politics, and Climate and Weather, with the original models and
 research questions.
+A separate extension forecasts **future realized price variance in Science and
+Technology only**, using the same model families.
 
 ## Presentation and results
 
-- **[Combined presentation](slides/multicategory-presentation.pdf)**: the original template and Science/Tech question order, followed by three cross-category slides. It has 22 numbered slides, or 27 PDF pages including the title and roadmaps.
+- **[Combined presentation](slides/multicategory-presentation.pdf)**: the original template and Science/Tech question order, one new volatility slide after R5 (PDF page 21), and three cross-category slides. It has **23 numbered slides / 28 PDF pages** including the title and roadmaps.
 - **[Presenter notes](slides/multicategory-speaker-notes.md)**: a 25-minute speaking plan plus five minutes for questions, with sources and interpretation cues.
 - **[Original template](slides/main-template.pdf)** and **[original Science/Tech presentation](slides/presentation.pdf)** remain intact.
 - [Cross-category headline comparisons](results/category-summary/category-comparison.pdf) and [four-category primary comparison](figs/multicategory/foundation-vs-price.pdf).
+- **[Science/Tech volatility study](studies/science-tech-volatility/README.md)**: [full results](studies/science-tech-volatility/results/), [figures](figs/science-tech-volatility/), and the [slide exhibit](figs/science-tech-volatility/slide-summary.pdf).
 
 | Study | Primary test sample | Complete individual deck | Figures and results |
 | --- | --- | --- | --- |
@@ -20,7 +23,8 @@ research questions.
 | Climate and Weather | 338 events / 528 contracts | [PDF](studies/climate-and-weather/slides/presentation.pdf) | [Figures](studies/climate-and-weather/figs/) / [Results](studies/climate-and-weather/results/) |
 
 Each individual deck retains the original main-deck order through numbered slide
-19/19. The combined deck adds three comparison slides before the conclusions.
+19/19. The combined deck adds one volatility slide and three comparison slides
+before the conclusions.
 All figures have vector PDF and 300-dpi PNG versions. The scope includes Market,
 recalibrated Market, Brownian, **Chronos-2**, **TabPFN-TS**, and the original
 synthetic GBC. It excludes TimesFM, backup analyses, R7-R9, and the separate
@@ -46,20 +50,59 @@ Plotted bootstrap intervals are the original **pointwise** 95% intervals, not
 simultaneous intervals. Future-price results are mixed across categories and
 horizons; they are secondary and distinct from settlement prediction.
 
-## What stays the same as main
+## Science/Tech volatility extension
 
-This branch starts directly from `main` at
+The new task predicts the **sum of squared hourly midpoint changes** over the
+next **6 hours** (primary), with 12 and 24 hours secondary. It uses the original
+Science/Tech cohort and whole-event splits, with complete observed target
+windows. The primary test has **33 events / 54 contracts**. Forecasts are newly
+produced for this target; saved price-forecast uncertainty is not substituted for
+realized variance.
+
+| Model role | Volatility task |
+| --- | --- |
+| Market | Recent realized variance, using the validation-selected EWMA with 48-hour half-life |
+| Recalibrated Market | The same EWMA, multiplied by a validation-fitted scale |
+| Brownian | Joint hourly quote paths from the original belief filter, including spread noise; expected squared increments |
+| Chronos-2 | Fresh forecasts of realized-variance blocks using the pinned foundation checkpoint |
+| TabPFN-TS | Fresh forecasts of realized-variance blocks using the pinned foundation checkpoint |
+| GBC | The original network architecture retrained on one million simulations for the realized-variance target |
+
+The complete results retain raw and validation-scaled forecasts, all benchmark
+candidates, three horizons, event-bootstrap intervals and sensitivity checks.
+Primary QLIKE contrasts use a separate **Holm12** family (four models × three
+horizons); variance MSE is secondary. This extension follows earlier inspection
+of the same cohort and is **exploratory**, not an independent confirmation.
+See the [frozen protocol](studies/science-tech-volatility/protocol.json) and
+[study documentation](studies/science-tech-volatility/README.md) for target
+construction, selection provenance, model adaptations and interpretation.
+
+**Volatility finding.** None of the four models establishes a primary six-hour
+QLIKE gain after Holm12 correction. TabPFN-TS reduces observed variance MSE by
+**7.2%, 9.1% and 13.7%** at 6, 12 and 24 hours versus the selected, scaled EWMA.
+The prespecified 48-hour rolling-variance benchmark achieves larger reductions
+of **11.8%, 18.3% and 27.6%** against that same reference. These results do not
+establish a robust model advantage over simple market-volatility forecasts.
+
+## Branch provenance and unchanged reference
+
+`codex/science-tech-volatility` starts directly from the PR branch
+`codex/multi-category-results` at
+`f09ace9aaf46d714072c0ef941684b3689f23a14`.
+That branch began at `main` commit
 `7dbb6ee257873382f9ab14df8ac9abe29ddd471a`. The original
 `marketstudy/` Python source, Science/Tech data, model outputs, figures, original
 PDFs and synthetic checkpoint are unchanged. Tracked Python bytecode was removed
 and is now ignored.
 
-The new studies share one source package. Each has its own `study.toml`, `data/`,
+The three category replications share one source package. Each has its own `study.toml`, `data/`,
 `results/`, `figs/` and `slides/`. Only the category and output destination change
 in the statistical pipeline. Wrapper scripts handle collection pacing, isolated
 paths, verification and reporting. [The source lock](scripts/source-lock.json)
 checks the original Python code; Git text line endings are normalized for that
 check, while data, forecast and checkpoint checks use exact bytes.
+The separate `volatilitystudy/` package adds the new target without changing
+the original `marketstudy/` analysis or its saved results.
 
 Every category uses the frozen **December 1, 2025 to November 30, 2026 UTC**
 settlement window, top **10% of contracts by lifetime volume**, the original
@@ -93,6 +136,16 @@ python -m pip check
 
 ```sh
 python scripts/multicategory_presentation.py
+```
+
+**Rebuild the volatility statistics and figures offline**, then update its
+slide in the combined presentation:
+
+```sh
+python -m volatilitystudy --reports-only
+python scripts/multicategory_presentation.py
+# Equivalent, where make is available:
+make report-volatility
 ```
 
 **Rebuild all statistics, figures and presentations offline** from saved
@@ -144,6 +197,20 @@ Foundation weights live in the ignored `.cache/weights/`. GBC uses the original
 checkpoint at `results/gbc.pt`, trained on **1,000,000** simulations; its simulator
 and training code remain in `marketstudy/gbc.py`. Rebuild reports after inference.
 
+**Rerun all four volatility models**, including training the separate GBC
+variance predictor from simulated paths:
+
+```sh
+python -m pip install -r requirements-models.txt
+python scripts/download_weights.py
+python -m volatilitystudy --weights .cache/weights
+python scripts/multicategory_presentation.py
+```
+
+Replace `.cache/weights` with the directory containing the pinned foundation
+checkpoints if stored elsewhere. The volatility study saves its own GBC weights;
+it does not overwrite the original settlement/future-price checkpoint.
+
 To collect another category with the same settings:
 
 ```sh
@@ -162,16 +229,19 @@ Category eligibility is checked without weakening the original rules.
 ```text
 prediction-markets-tsfm/
   marketstudy/          Original shared simulation, forecast and evaluation code
+  volatilitystudy/      Separate Science/Tech realized-variance forecasting task
   data/                Original Science/Tech frozen analysis data
   results/             Original Science/Tech forecasts, statistics and GBC weights
     category-summary/  Three-category replication comparisons and Holm9 family
   figs/                Original Science/Tech figures
     multicategory/     Presentation comparisons, with source CSVs
+    science-tech-volatility/  Volatility report and presentation figures
   slides/              Original template and deck, combined deck and speaker notes
   studies/
     economics/         study.toml + data/results/figs/slides + provenance
     politics/          Same layout
     climate-and-weather/
+    science-tech-volatility/  Protocol, direct-target forecasts, results and provenance
   scripts/             Category wrappers, report builders and verification
   tests/               Original scientific tests
   docs/                Methods, collection decisions and execution provenance

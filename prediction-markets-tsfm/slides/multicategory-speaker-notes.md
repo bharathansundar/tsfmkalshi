@@ -1,8 +1,8 @@
 # Presenter notes: Science and Technology with cross-category evidence
 
-Budget: 23:25 of speaking cues, 95 seconds of transition cushion, then 5 minutes of questions (30 minutes total).
+Budget: 24:40 of speaking cues, 20 seconds of transition cushion, then 5 minutes of questions (30 minutes total).
 
-The PDF retains the original template's cover, authors, section layout and original question order. Three new comparison slides extend the main deck to 22 numbered slides (27 physical pages including the cover and roadmaps). There are no backup analyses or supervised challenger models.
+The PDF retains the original template's cover, authors, section layout and original question order. Three category comparisons and one Science/Tech volatility slide extend the main deck to 23 numbered slides (28 physical pages including the cover and roadmaps). The volatility slide follows R5 and uses the same four model families. There are no backup analyses or kitchen-sink challengers.
 
 Rebuild from the repository's `prediction-markets-tsfm` directory with `python scripts/multicategory_presentation.py`. Values come from saved original-model results. The builder does not rerun statistical tests or select models.
 
@@ -160,55 +160,63 @@ GBC minus Chronos is -0.54 Brier points, with an interval from -2.86 to +1.75. T
 
 Sources: results/comparisons.csv.
 
-## PDF page 21: Category support
+## PDF page 21: Science and Tech volatility
 
-Target: 45 seconds. Start around 16:45.
+Target: 75 seconds. Start around 16:45.
+
+This is a separate target: summed squared hourly midpoint changes. Six hours is primary; twelve and twenty-four hours are secondary. There are 33 primary test events and 54 contracts. Chronos-2 and TabPFN-TS forecast new realized-variance histories. Brownian simulates joint hourly quotes with spread noise. GBC retrains the original network on one million simulated paths for the variance target. These are new task forecasts, not uncertainty extracted from saved price forecasts. The reference is recent-market volatility, selected and scaled using validation only. Positive QLIKE gain favors the model. Pointwise bootstrap intervals and Holm12 paired t-tests can differ. No primary QLIKE gain passes Holm12; the smallest adjusted p is 0.981. Raw references and all horizons remain in the full results: calibration and the large validation-to-test variance shift limit a general superiority claim. The same cohort was already inspected, so this extension remains exploratory rather than an independent confirmation.
+
+Sources: studies/science-tech-volatility/protocol.json; studies/science-tech-volatility/results/selected-comparisons.csv; studies/science-tech-volatility/results/all-scores.csv; figs/science-tech-volatility/slide-summary.pdf.
+
+## PDF page 22: Category support
+
+Target: 45 seconds. Start around 18:00.
 
 Keep the axes on event counts. Climate dominates sample size but is not pooled with the smaller categories. Same methods do not guarantee identical populations. Elections and World could not support the unchanged filters; Commodities was deferred for acquisition cost before model comparisons.
 
 Sources: figs/multicategory/test-samples.csv; docs/provenance/category-selection.md.
 
-## PDF page 22: Cross-category primary result
+## PDF page 23: Cross-category primary result
 
-Target: 100 seconds. Start around 17:30.
+Target: 100 seconds. Start around 18:45.
 
 Start at Science and Tech, then compare the three replication intervals. Climate's unadjusted interval excludes zero, but its adjusted p=.283 does not support a family-wide claim of improvement. Intervals are pointwise while the displayed p-values adjust the declared families. We did not test whether category effects differ.
 
 Sources: figs/multicategory/headline-comparisons.csv.
 
-## PDF page 23: Climate and calibration
+## PDF page 24: Climate and calibration
 
-Target: 100 seconds. Start around 19:10.
+Target: 100 seconds. Start around 20:25.
 
 The observed Brier scores are .235892 for price, .227302 for Chronos and .209089 for recalibrated price. Relative reductions are 3.6% and 11.4%. The supported headline test is raw Chronos versus recalibrated price: +1.82 Brier points, CI +0.64 to +2.95, Holm9 p=.0254. Recalibrated versus raw price is outside that headline family. R3 gives both forecasts their own validation recalibration: Chronos' remaining gain is +0.16 Brier points, CI -0.28 to +0.63. This is the more direct control for calibration, and does not establish added history value.
 
 Sources: figs/multicategory/climate-calibration.csv; results/category-summary/category-comparisons.csv; studies/climate-and-weather/results/recalibration.csv.
 
-## PDF page 24: Conclusions transition
+## PDF page 25: Conclusions transition
 
-Target: 10 seconds. Start around 20:50.
+Target: 10 seconds. Start around 22:05.
 
-Return to the four original research questions.
+Return to the four original research questions and distinguish the added volatility task.
 
-## PDF page 25: Limits
+## PDF page 26: Limits
 
-Target: 65 seconds. Start around 21:00.
+Target: 65 seconds. Start around 22:15.
 
 Point to the sample and design limitations that constrain generalization. Inconclusive is not equivalent. Lifetime-volume selection is retrospective. The secondary Climate one-step sample is only five events. Fees and risk premia matter for any trading interpretation.
 
 Sources: docs/methods.md; studies/climate-and-weather/results/price-test.csv.
 
-## PDF page 26: Four answers
+## PDF page 27: Four answers
 
-Target: 80 seconds. Start around 22:05.
+Target: 80 seconds. Start around 23:20.
 
 The main contribution is a disciplined benchmark comparison across settings. Calibration can matter, but the selected foundation model did not establish a robust settlement advantage. No corrected GBC advantage appears either. Price-path results vary by horizon and category; secondary unadjusted signals do not overturn the primary outcome result.
 
 Sources: results/comparisons.csv; results/category-summary/category-comparisons.csv; studies/*/results/price-test.csv.
 
-## PDF page 27: Questions
+## PDF page 28: Questions
 
-Target: 0 seconds. Start around 23:25.
+Target: 0 seconds. Start around 24:40.
 
 Reserve five minutes for questions. Keep the per-category full decks and saved tables available for reference; they are not appended as backup slides.
 

@@ -1,0 +1,6 @@
+{
+  "mean_three_hour_rv": 0.0043852565747659255,
+  "price_uncertainty_coefficient": 0.044278038118912455,
+  "events": 27,
+  "training_windows": 5955
+}

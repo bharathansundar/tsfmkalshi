@@ -1,7 +1,7 @@
 {
   "template": "slides/main-template.pdf",
-  "pages": 27,
-  "numbered_slides": 22,
+  "pages": 28,
+  "numbered_slides": 23,
   "source_template_pages_zero_based": [
     0,
     1,
@@ -26,6 +26,7 @@
     null,
     null,
     null,
+    null,
     20,
     21,
     22,
@@ -34,10 +35,17 @@
   "added_pages_one_based": [
     21,
     22,
-    23
+    23,
+    24
   ],
-  "inference": "Original S&T Holm3; three added categories Holm9; original pointwise bootstrap intervals",
-  "scope": "Original slide models only; no backup analyses or supervised challenger extension",
+  "volatility_page_one_based": 21,
+  "category_comparison_pages_one_based": [
+    22,
+    23,
+    24
+  ],
+  "inference": "Original S&T Holm3; three added categories Holm9; separate volatility Holm12; pointwise bootstrap intervals",
+  "scope": "Original model families; Science/Tech volatility extension; no backup analyses or kitchen-sink challengers",
   "sources": [
     {
       "path": "results/comparisons.csv",
@@ -106,6 +114,34 @@
     {
       "path": "results/category-summary/category-comparisons.csv",
       "sha256": "25646d1bbafb28555fad251f2eef496f1eecddab10ef14bb4d6820137698e29b"
+    },
+    {
+      "path": "studies/science-tech-volatility/results/selected-comparisons.csv",
+      "sha256": "370f96304df19829535105998d5e19210cc8af1c3679136cc39931e9c5935591"
+    },
+    {
+      "path": "studies/science-tech-volatility/results/all-scores.csv",
+      "sha256": "ee33fa5b0fcbe2dff5e068118c7f300c8f0af7c7cfd0318166647cef74fa1ec1"
+    },
+    {
+      "path": "studies/science-tech-volatility/results/validation-selection.json",
+      "sha256": "ef02307cb720d5759858528531f8d9f81d835aa0d61e883a9d4902472e87d15e"
+    },
+    {
+      "path": "studies/science-tech-volatility/results/targets.csv",
+      "sha256": "39d97f566630c171bcf1deccd532dc50314b63b82ca8220cb0e0589dce199495"
+    },
+    {
+      "path": "studies/science-tech-volatility/results/audit.json",
+      "sha256": "b2c3ea9192781578c4750ee5824b252acb02ebb5e53c90874544e644377f70df"
+    },
+    {
+      "path": "studies/science-tech-volatility/protocol.json",
+      "sha256": "de3adec6e1cdde823a82f69b3d3cd62fdbb660b439d480d30b159358a123a3d0"
+    },
+    {
+      "path": "figs/science-tech-volatility/slide-summary.pdf",
+      "sha256": "f36cbd3425c5f6c072689acf21543ff892a2f55cb7fb177fc2cf751edea3b961"
     },
     {
       "path": "slides/main-template.pdf",
@@ -196,6 +232,6 @@
       "sha256": "10453a0743ce8fee32492763262be0637a4ae06f33ee9e2d217dbd5343274bfc"
     }
   ],
-  "builder_sha256": "083de09ef0b28555b73cc628869dc0699521bae26034ae3612514cc91436f679",
-  "presentation_sha256": "bab7951cc5bc30b9dff87b67f39f81a7ab1eda3f66da5348a837b893a292b86b"
+  "builder_sha256": "32e06752f53b2be0eac2e2a95ccc71cbd93d2f8df4b60756f4fd0bb8cf3f2b0f",
+  "presentation_sha256": "a2cfb3ec591cbced09284dc37946af3173b907b59c7e41d7665f73ac731c6483"
 }

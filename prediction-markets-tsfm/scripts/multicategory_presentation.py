@@ -2,8 +2,9 @@
 
 No forecasts, fits, bootstrap samples or statistical tests are rerun. The original
 Science and Technology presentation builder fills a temporary template copy.
-This adapter adds three category-comparison pages and updates interpretation,
-navigation and numbering. Original source, data and individual decks stay intact.
+This adapter adds three category-comparison pages and one Science and Technology
+volatility page, and updates interpretation, navigation and numbering. Original
+source, data and individual decks stay intact.
 
 Run from prediction-markets-tsfm: python scripts/multicategory_presentation.py
 """
@@ -39,6 +40,40 @@ SLUGS = [None, "economics", "politics", "climate-and-weather"]
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def load_volatility(root):
+    """Validate the separate task's saved results before writing its narrative."""
+    study = root / "studies/science-tech-volatility"
+    paths = [study / "results" / name for name in (
+        "selected-comparisons.csv", "all-scores.csv", "validation-selection.json",
+        "targets.csv", "audit.json",
+    )]
+    paths += [study / "protocol.json", root / "figs/science-tech-volatility/slide-summary.pdf"]
+    sources = [{"path": path.relative_to(root).as_posix(), "sha256": sha(path)} for path in paths]
+    comparisons = pd.read_csv(paths[0])
+    selected = json.loads(paths[2].read_text())
+    primary = comparisons[comparisons.horizon == 6].set_index("family")
+    models = ["Brownian", "Chronos-2", "TabPFN-TS", "GBC"]
+    if set(primary.index) != set(models) or len(primary) != len(models):
+        raise ValueError("Volatility slide requires all four original model families")
+    primary = primary.loc[models]
+    if primary.events.nunique() != 1 or primary.contracts.nunique() != 1:
+        raise ValueError("Volatility models must share the same primary test sample")
+    if not set(models).issubset(selected["chosen"]):
+        raise ValueError("Missing validation-frozen volatility model choices")
+    adjusted_column = next((name for name in ("holm_p", "holm12") if name in primary), None)
+    if adjusted_column is None:
+        raise ValueError("Expected four-model, three-horizon adjusted volatility tests")
+    supported = primary[(primary.gain_qlike > 0) & (primary[adjusted_column] < .05)]
+    return {
+        "events": int(primary.events.iloc[0]),
+        "contracts": int(primary.contracts.iloc[0]),
+        "benchmark": selected["chosen"]["benchmark"].split(" / ")[0],
+        "supported": list(supported.index),
+        "min_adjusted_p": float(primary[adjusted_column].min()),
+        "sources": sources,
+    }
 
 
 def load_results(root):
@@ -157,6 +192,8 @@ def figures(root, comp, scores, counts):
 
 def build(root):
     comp, scores, counts, sources = load_results(root)
+    volatility = load_volatility(root)
+    sources.extend(volatility["sources"])
     figure_dir = figures(root, comp, scores, counts)
     original = importlib.import_module("marketstudy.presentation")
     template = root / "slides/main-template.pdf"
@@ -175,7 +212,7 @@ def build(root):
             original.SLIDES = original_slides
 
         doc = pdf.open()
-        mapping = list(range(20)) + [None, None, None] + list(range(20,24))
+        mapping = list(range(20)) + [None, None, None, None] + list(range(20,24))
         for source_page in mapping:
             doc.insert_pdf(source, from_page=21 if source_page is None else source_page, to_page=21 if source_page is None else source_page)
         source.close()
@@ -258,13 +295,31 @@ def build(root):
 
     p=doc[20]
     clear(p)
+    title(p,"Science and Tech: forecasting volatility")
+    text(p,(17,37,438,53),"New target: sum of squared hourly price changes over the next 6 hours",8)
+    reference=volatility["benchmark"].replace("EWMA 48h","EWMA (48h half-life)")
+    text(p,(17,53,438,66),f"Reference: recent market volatility, {reference}, scaled on validation",7.3)
+    with pdf.open(root / "figs/science-tech-volatility/slide-summary.pdf") as exhibit:
+        p.show_pdf_page(pdf.Rect(13,66,441,184),exhibit,0)
+    text(p,(17,187,438,202),f"{volatility['events']} test events / {volatility['contracts']} contracts. Pointwise 95% bootstrap intervals; Holm12 paired t-tests across four models × three horizons.",6.7)
+    if not volatility["supported"]:
+        volatility_takeaway=f"No 6-hour QLIKE gain survives correction (smallest adjusted p = {volatility['min_adjusted_p']:.3f}). The volatility extension remains exploratory."
+        volatility_summary="The Science and Tech volatility extension also finds no supported primary gain."
+    else:
+        winners=", ".join(volatility["supported"])
+        volatility_takeaway=f"{winners} improves primary QLIKE against the validation-selected reference. Raw-reference sensitivity matters before claiming a general volatility advantage."
+        volatility_summary="The separate volatility experiment requires its own benchmark and calibration checks."
+    note(p,volatility_takeaway,size=7.5)
+
+    p=doc[21]
+    clear(p)
     title(p,"Same protocol, different amounts of evidence")
     text(p,(17,39,438,60),"Primary settlement comparison at 75% of scheduled life",8.5)
     figure(p,"test-samples",(14,63,440,177))
     text(p,(18,180,437,201),"Top 10% by volume within each category, followed by the same maturity and quote filters. Equal event weights within each category.",7.6)
     note(p,"The extension broadens the setting. Smaller samples leave wide uncertainty, and a common filter does not make category composition identical.")
 
-    p=doc[21]
+    p=doc[22]
     clear(p)
     title(p,"No robust foundation-model gain over current price")
     text(p,(17,39,438,61),"Chronos-2 wins validation selection in all four categories",8.5)
@@ -272,7 +327,7 @@ def build(root):
     text(p,(17,187,439,203),"* S&T: original Holm3. Added categories: Holm9. Event-bootstrap 95% intervals are pointwise, not simultaneous.",6.6)
     note(p,"Climate favors Chronos on the point estimate. Its gain over price does not survive the nine-test correction (adjusted p = 0.283).")
 
-    p=doc[22]
+    p=doc[23]
     clear(p)
     title(p,"Climate: recalibration sets a stronger benchmark")
     text(p,(17,39,438,59),"338 test events at the primary 75% origin",8.5)
@@ -288,7 +343,7 @@ def build(root):
     recal=pd.read_csv(recal_path).set_index("model").loc["Chronos-2"]
     note(p,f"After recalibrating both forecasts, Chronos gains only {recal.after:+.2f} Brier points (95% CI {recal.after_lo:+.2f} to {recal.after_hi:+.2f}). Additional history value remains unestablished.",size=7.5)
 
-    p=doc[24]
+    p=doc[25]
     clear(p)
     title(p,"What the evidence can and cannot establish")
     paragraph(p,17,45,200,"Selected cohorts","Lifetime volume and valid books at all origins select liquid, surviving contracts. These are retrospective cohorts.",h=56)
@@ -296,11 +351,11 @@ def build(root):
     paragraph(p,17,187,200,"Model assumptions","The Brownian and GBC results depend on their observation model and simulation prior.",h=50,size=7.8)
     paragraph(p,235,45,199,"No equivalence claim","An inconclusive comparison can allow meaningful gains and losses. It does not prove market efficiency.",h=56)
     paragraph(p,235,111,199,"Calibration and history","A raw-price win may come from calibration. Compare with a price-only correction before crediting history.",h=65)
-    paragraph(p,235,187,199,"Scope of the conclusion","No category-difference test or trading-return test. New events would provide a stronger replication.",h=50,size=7.8)
+    paragraph(p,235,187,199,"Exploratory extension","Volatility uses the previously studied Science/Tech cohort. It is not a fresh confirmatory test; new events would strengthen replication.",h=50,size=7.3)
 
-    p=doc[25]
+    p=doc[26]
     clear(p)
-    title(p,"Four questions, with evidence across categories")
+    title(p,"Original questions, plus a volatility extension")
     answers=[
         ("Calibration", "Climate's recalibrated price beats Chronos (Holm9 p = 0.025). Bias correction is an essential benchmark.", "R1, R3"),
         ("Outcome history", "No selected-foundation gain over current price survives the relevant headline correction in any tested category.", "R2"),
@@ -312,19 +367,19 @@ def build(root):
         text(p,(17,y,119,y+32),heading,8.2,True,RED)
         text(p,(124,y,394,y+36),body,8)
         text(p,(404,y,438,y+25),ref,7.2,True)
-    note(p,"Price remains a demanding benchmark. Useful recalibration does not establish additional information in price history.",y=207)
-    clear(doc[26],(12,102,443,166))
-    text(doc[26],(20,113,434,139),"Code, frozen inputs, forecasts and figures accompany this presentation",8,align=1)
+    note(p,"Price remains a demanding benchmark. "+volatility_summary,y=207,size=7.3)
+    clear(doc[27],(12,102,443,166))
+    text(doc[27],(20,113,434,139),"Code, frozen inputs, forecasts and figures accompany this presentation",8,align=1)
 
     # Preserve template section transitions while adding the comparison section.
-    roadmaps={1:0,8:1,14:2,23:4}
+    roadmaps={1:0,8:1,14:2,24:4}
     sections=["Question and data","Models and protocol","Science and Tech results","Cross-category comparison","Conclusions"]
     for page_index, active in roadmaps.items():
         p=doc[page_index]
         clear(p)
         for i,name in enumerate(sections):
             text(p,(17,60+i*28,438,82+i*28),f"{i+1}. {name}",9.2,color=RED if i==active else (.70,.62,.63))
-    # Twenty-two numbered slides: the original nineteen plus three comparisons.
+    # Original nineteen, three category comparisons, one volatility extension.
     numbered=0
     toc=[]
     for i,p in enumerate(doc):
@@ -332,21 +387,21 @@ def build(root):
             continue
         if i<=7: section=sections[0]
         elif i<=13: section=sections[1]
-        elif i<=19: section=sections[2]
-        elif i<=22: section=sections[3]
+        elif i<=20: section=sections[2]
+        elif i<=23: section=sections[3]
         else: section=sections[4]
         clear(p,(294,243,448,255))
         text(p,(296,245,417,255),section,4.6,color=GRAY,align=2)
         if i not in roadmaps:
             numbered+=1
-            text(p,(420,245,446,255),f"{numbered} / 22",4.6,color=GRAY,align=2)
-        if i in [2,9,15,20,24]:
+            text(p,(420,245,446,255),f"{numbered} / 23",4.6,color=GRAY,align=2)
+        if i in [2,9,15,21,25]:
             toc.append([1,section,i+1])
-    assert numbered==22 and len(doc)==27
+    assert numbered==23 and len(doc)==28
     doc.set_toc(toc)
     doc.set_metadata({"title":"Learning from Prediction-Market Dynamics: Science and Technology with Cross-Category Evidence",
         "author":"Basia Karwowska, Bharathan Sundar, Tongtong Jin, Vincent Drenth",
-        "subject":"Original models only. Science and Technology plus Economics, Politics, and Climate and Weather."})
+        "subject":"Original model families. Four-category evidence and a Science and Technology volatility extension."})
     target=root/"slides/multicategory-presentation.pdf"
     doc.subset_fonts()
     doc.save(target,garbage=4,deflate=True)
@@ -358,18 +413,21 @@ def build(root):
     for path in [root/"study.toml",recal_path]:
         sources.append({"path":path.relative_to(root).as_posix(),"sha256":sha(path)})
     sources=list({row["path"]:row for row in sources}.values())
-    manifest={"template": "slides/main-template.pdf", "pages":27,"numbered_slides":22,
-        "source_template_pages_zero_based":mapping,"added_pages_one_based":[21,22,23],
-        "inference":"Original S&T Holm3; three added categories Holm9; original pointwise bootstrap intervals",
-        "scope":"Original slide models only; no backup analyses or supervised challenger extension",
+    manifest={"template": "slides/main-template.pdf", "pages":28,"numbered_slides":23,
+        "source_template_pages_zero_based":mapping,"added_pages_one_based":[21,22,23,24],
+        "volatility_page_one_based":21,"category_comparison_pages_one_based":[22,23,24],
+        "inference":"Original S&T Holm3; three added categories Holm9; separate volatility Holm12; pointwise bootstrap intervals",
+        "scope":"Original model families; Science/Tech volatility extension; no backup analyses or kitchen-sink challengers",
         "sources":sources,"builder_sha256":sha(Path(__file__)),"presentation_sha256":sha(target)}
     (root/"slides/multicategory-manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
-    write_speaker_notes(root)
-    print(json.dumps({"presentation":str(target),"pages":27,"numbered_slides":22,"sha256":sha(target)}))
+    write_speaker_notes(root,volatility)
+    print(json.dumps({"presentation":str(target),"pages":28,"numbered_slides":23,"sha256":sha(target)}))
 
 
-def write_speaker_notes(root):
+def write_speaker_notes(root,volatility):
     """Portable notes for the PDF talk; timings sum to 25 minutes plus Q&A."""
+    volatility_result=(f"No primary QLIKE gain passes Holm12; the smallest adjusted p is {volatility['min_adjusted_p']:.3f}. "
+        if not volatility["supported"] else "Interpret any supported primary result alongside the raw-reference sensitivity. ")
     cues=[
         (20,"Opening","The current price already combines information from traders. We ask whether its history improves forecasts of settlement. Science and Technology is our main case, followed by three category replications.","slides/main-template.pdf"),
         (10,"Roadmap","Explain the method once, then move from the main case to the cross-category comparison.",""),
@@ -391,20 +449,21 @@ def write_speaker_notes(root):
         (85,"R3 calibration versus history","The Brownian model is the validation-selected path model. After both forecasts receive the validation calibration procedure, its gain is +0.41 Brier points with an interval including zero. The decomposition is descriptive; it does not identify a causal mechanism.","results/recalibration.csv; results/murphy.csv"),
         (70,"R4 future prices","Science and Tech provides no clear foundation-model CRPS gain or directional drift result. One-step Chronos skill is -1.8%, CI -15.5% to 8.5%. Do not generalize this to every horizon in other categories. The null is a distributional benchmark, not a single flat-price forecast.","results/price-test.csv"),
         (60,"R5 prior versus scale","GBC minus Chronos is -0.54 Brier points, with an interval from -2.86 to +1.75. This leaves both improvement and deterioration plausible. Simulation-specific assumptions limit what the comparison says about Bayesian methods generally.","results/comparisons.csv"),
+        (75,"Science and Tech volatility",f"This is a separate target: summed squared hourly midpoint changes. Six hours is primary; twelve and twenty-four hours are secondary. There are {volatility['events']} primary test events and {volatility['contracts']} contracts. Chronos-2 and TabPFN-TS forecast new realized-variance histories. Brownian simulates joint hourly quotes with spread noise. GBC retrains the original network on one million simulated paths for the variance target. These are new task forecasts, not uncertainty extracted from saved price forecasts. The reference is recent-market volatility, selected and scaled using validation only. Positive QLIKE gain favors the model. Pointwise bootstrap intervals and Holm12 paired t-tests can differ. "+volatility_result+"Raw references and all horizons remain in the full results: calibration and the large validation-to-test variance shift limit a general superiority claim. The same cohort was already inspected, so this extension remains exploratory rather than an independent confirmation.","studies/science-tech-volatility/protocol.json; studies/science-tech-volatility/results/selected-comparisons.csv; studies/science-tech-volatility/results/all-scores.csv; figs/science-tech-volatility/slide-summary.pdf"),
         (45,"Category support","Keep the axes on event counts. Climate dominates sample size but is not pooled with the smaller categories. Same methods do not guarantee identical populations. Elections and World could not support the unchanged filters; Commodities was deferred for acquisition cost before model comparisons.","figs/multicategory/test-samples.csv; docs/provenance/category-selection.md"),
         (100,"Cross-category primary result","Start at Science and Tech, then compare the three replication intervals. Climate's unadjusted interval excludes zero, but its adjusted p=.283 does not support a family-wide claim of improvement. Intervals are pointwise while the displayed p-values adjust the declared families. We did not test whether category effects differ.","figs/multicategory/headline-comparisons.csv"),
         (100,"Climate and calibration","The observed Brier scores are .235892 for price, .227302 for Chronos and .209089 for recalibrated price. Relative reductions are 3.6% and 11.4%. The supported headline test is raw Chronos versus recalibrated price: +1.82 Brier points, CI +0.64 to +2.95, Holm9 p=.0254. Recalibrated versus raw price is outside that headline family. R3 gives both forecasts their own validation recalibration: Chronos' remaining gain is +0.16 Brier points, CI -0.28 to +0.63. This is the more direct control for calibration, and does not establish added history value.","figs/multicategory/climate-calibration.csv; results/category-summary/category-comparisons.csv; studies/climate-and-weather/results/recalibration.csv"),
-        (10,"Conclusions transition","Return to the four original research questions.",""),
+        (10,"Conclusions transition","Return to the four original research questions and distinguish the added volatility task.",""),
         (65,"Limits","Point to the sample and design limitations that constrain generalization. Inconclusive is not equivalent. Lifetime-volume selection is retrospective. The secondary Climate one-step sample is only five events. Fees and risk premia matter for any trading interpretation.","docs/methods.md; studies/climate-and-weather/results/price-test.csv"),
         (80,"Four answers","The main contribution is a disciplined benchmark comparison across settings. Calibration can matter, but the selected foundation model did not establish a robust settlement advantage. No corrected GBC advantage appears either. Price-path results vary by horizon and category; secondary unadjusted signals do not overturn the primary outcome result.","results/comparisons.csv; results/category-summary/category-comparisons.csv; studies/*/results/price-test.csv"),
         (0,"Questions","Reserve five minutes for questions. Keep the per-category full decks and saved tables available for reference; they are not appended as backup slides.","README.md"),
     ]
     total=sum(row[0] for row in cues)
     # A small explicit cushion remains for transitions in a 25-minute delivery.
-    assert total <= 1500 and len(cues)==27, total
+    assert total <= 1500 and len(cues)==28, total
     lines=["# Presenter notes: Science and Technology with cross-category evidence", "",
         f"Budget: {total//60}:{total%60:02d} of speaking cues, {(1500-total)} seconds of transition cushion, then 5 minutes of questions (30 minutes total).", "",
-        "The PDF retains the original template's cover, authors, section layout and original question order. Three new comparison slides extend the main deck to 22 numbered slides (27 physical pages including the cover and roadmaps). There are no backup analyses or supervised challenger models.", "",
+        "The PDF retains the original template's cover, authors, section layout and original question order. Three category comparisons and one Science/Tech volatility slide extend the main deck to 23 numbered slides (28 physical pages including the cover and roadmaps). The volatility slide follows R5 and uses the same four model families. There are no backup analyses or kitchen-sink challengers.", "",
         "Rebuild from the repository's `prediction-markets-tsfm` directory with `python scripts/multicategory_presentation.py`. Values come from saved original-model results. The builder does not rerun statistical tests or select models.", ""]
     elapsed=0
     for page,(seconds,heading,body,source) in enumerate(cues,1):

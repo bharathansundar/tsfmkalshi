@@ -1,0 +1,9 @@
+{
+  "simulations": 1000000,
+  "seed": 41916,
+  "seconds": 109.09834169968963,
+  "checkpoint_sha256": "641a297d7681e96c40bb49462818dca23cdb552e7e453d4e5a3b98c603b1de5b",
+  "real_training_labels": 0,
+  "torch_version": "2.15.0+cpu",
+  "simulator": "Original GBC prior on a grid of 76 prefix quotes and 24 future hourly quotes"
+}

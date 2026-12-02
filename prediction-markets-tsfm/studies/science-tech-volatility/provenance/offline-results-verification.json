@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-12-02T20:29:24.218310+00:00",
+  "run_type": "reports-only",
+  "description": "Supplied run matches the saved targets, model forecasts, statistics, frozen choices and GBC checkpoint",
+  "numeric_tolerance": {
+    "rtol": 1e-12,
+    "atol": 1e-12
+  },
+  "csv_files": [
+    {
+      "file": "all-calibrated-forecasts.csv.gz",
+      "rows": 2210
+    },
+    {
+      "file": "all-candidate-comparisons.csv",
+      "rows": 39
+    },
+    {
+      "file": "all-scores.csv",
+      "rows": 156
+    },
+    {
+      "file": "availability.csv",
+      "rows": 405
+    },
+    {
+      "file": "benchmark-sensitivity.csv",
+      "rows": 168
+    },
+    {
+      "file": "benchmark-training.csv.gz",
+      "rows": 5955
+    },
+    {
+      "file": "forecast-benchmarks.csv",
+      "rows": 1659
+    },
+    {
+      "file": "forecast-Chronos-2.csv",
+      "rows": 420
+    },
+    {
+      "file": "forecast-structural.csv",
+      "rows": 420
+    },
+    {
+      "file": "forecast-TabPFN-TS.csv",
+      "rows": 420
+    },
+    {
+      "file": "quantiles-Chronos-2.csv.gz",
+      "rows": 1120
+    },
+    {
+      "file": "quantiles-GBC.csv.gz",
+      "rows": 210
+    },
+    {
+      "file": "quantiles-TabPFN-TS.csv.gz",
+      "rows": 1120
+    },
+    {
+      "file": "secondary-mse-inference.csv",
+      "rows": 12
+    },
+    {
+      "file": "selected-comparisons.csv",
+      "rows": 12
+    },
+    {
+      "file": "stability.csv",
+      "rows": 60
+    },
+    {
+      "file": "structural-inputs.csv",
+      "rows": 70
+    },
+    {
+      "file": "target-distribution-shift.csv",
+      "rows": 9
+    },
+    {
+      "file": "targets.csv",
+      "rows": 262
+    },
+    {
+      "file": "test-ledger.csv.gz",
+      "rows": 1729
+    },
+    {
+      "file": "validation-ranking.csv",
+      "rows": 13
+    }
+  ],
+  "history_arrays": 774,
+  "gbc_checkpoint_sha256": "641a297d7681e96c40bb49462818dca23cdb552e7e453d4e5a3b98c603b1de5b",
+  "validation_choices_and_factors_identical": true,
+  "input_hashes_identical": true
+}
