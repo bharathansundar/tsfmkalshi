@@ -1,0 +1,23 @@
+{
+  "analysis": "Exploratory pooled replication of the original R1-R5 analysis",
+  "base_branch": "codex/multi-category-results",
+  "base_commit": "f09ace9aaf46d714072c0ef941684b3689f23a14",
+  "categories": [
+    "Science and Technology",
+    "Economics",
+    "Politics",
+    "Climate and Weather"
+  ],
+  "cohort": "Union of the four existing cohorts; retain top-decile lifetime-volume selection within each category and every original eligibility filter. No new acquisition or outcome-based exclusions.",
+  "splits": "Retain the identical original calendar cutoffs, with whole events assigned to one split. Validate that every validation settlement precedes every test forecast origin.",
+  "forecasts": "Concatenate raw per-contract forecasts, not price histories or category-calibrated predictions. The original models operate independently on each contract; unchanged input/checkpoint/configuration makes cached forecasts reusable.",
+  "fitting": "Select the foundation model by pooled event-balanced validation Brier loss at 75% life. Refit every calibration map on pooled validation data only using the original regularized two-parameter logistic fit. GBC retains its original synthetic checkpoint. No cross-contract model training is introduced.",
+  "primary": "Original equal-event outcome Brier comparison at 75% life; C1 selected FM minus raw Market, C2 selected FM minus pooled recalibrated Market, C3 GBC minus selected FM. Original event bootstrap intervals and Holm3 correction.",
+  "secondary": "Original origins 50/90%, proper scores, reliability, decomposition, recalibration-controlled gains, future-price distribution CRPS and drift regressions at 1/5/20 normalized-life steps. No new volatility task or point-forecast MSE claim.",
+  "composition_sensitivity": "Using the same pooled-validation selection and calibration maps, report equal-category evaluation weights, each category, and every leave-one-category-out evaluation. Do not reselect models or choose a favorable sensitivity as the headline.",
+  "dependence_sensitivity": "For primary contrasts and recalibration-controlled FM gain, report event, series, and UTC settlement-week cluster uncertainty while preserving the equal-event or equal-category point estimand. Bootstrap whole clusters. Category-balanced event bootstrap is stratified by category. Diagnostic intervals are pointwise.",
+  "secondary_multiplicity": "Supplement the original price-distribution results with paired event-level CRPS-gain and drift tests. Report Holm12 within each family and Holm24 across both. These corrections do not cover earlier exploratory analyses.",
+  "diagnostic_bootstrap_draws": 9999,
+  "seed": 41916,
+  "status": "Specified before calculating pooled results, after individual-category results and other exploratory analyses had already been examined. This is not a fresh confirmatory holdout."
+}

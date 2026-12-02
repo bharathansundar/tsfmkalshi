@@ -11,6 +11,7 @@ research questions.
 - **[Presenter notes](slides/multicategory-speaker-notes.md)**: a 25-minute speaking plan plus five minutes for questions, with sources and interpretation cues.
 - **[Original template](slides/main-template.pdf)** and **[original Science/Tech presentation](slides/presentation.pdf)** remain intact.
 - [Cross-category headline comparisons](results/category-summary/category-comparison.pdf) and [four-category primary comparison](figs/multicategory/foundation-vs-price.pdf).
+- [Exploratory pooled analysis](studies/pooled-categories/README.md): the same four cohorts evaluated together, with pooled validation calibration, complete R1-R5 figures, and category/dependence sensitivity checks. The presentation remains unchanged.
 
 | Study | Primary test sample | Complete individual deck | Figures and results |
 | --- | --- | --- | --- |

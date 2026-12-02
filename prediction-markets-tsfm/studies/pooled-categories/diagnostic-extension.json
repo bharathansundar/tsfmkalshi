@@ -1,0 +1,8 @@
+{
+  "added_after_first_pooled_results": true,
+  "reason": "The original pooled R4 analysis showed a positive GBC 20-step CRPS gain and positive TabPFN-TS 20-step drift relationship. Check whether these survive event dependence and category composition.",
+  "coverage": "Apply the same diagnostics to all four models and all three price horizons, not only favorable cells.",
+  "checks": "Event, series and UTC settlement-week clustering for the pooled and equal-category-weight estimates; every individual category and every leave-one-category-out sample with event clustering. Use the original frozen forecasts without refitting or tuning.",
+  "multiplicity": "Holm12 separately for CRPS gains and drift slopes, Holm24 across both; apply separately within each weighting/clustering diagnostic. Not a correction across the exploratory search history.",
+  "interpretation": "Diagnostics of already observed secondary results. Not a new confirmatory result. CRPS gain is distributional skill; drift regression is an association and does not establish point-prediction MSE improvement or trading profitability."
+}

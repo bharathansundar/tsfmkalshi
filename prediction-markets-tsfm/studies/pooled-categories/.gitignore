@@ -1,0 +1,4 @@
+# Rebuilt by scripts/pooled_analysis.py from the four tracked source cohorts.
+data/
+results/outcomes-*.csv.gz
+results/prices-*.csv.gz

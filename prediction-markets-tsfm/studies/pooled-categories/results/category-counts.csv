@@ -1,0 +1,13 @@
+category,split,events,contracts
+Science and Technology,test,37,62
+Science and Technology,train,27,50
+Science and Technology,validation,18,23
+Economics,test,32,62
+Economics,train,31,75
+Economics,validation,20,38
+Politics,test,31,59
+Politics,train,8,13
+Politics,validation,9,10
+Climate and Weather,test,338,528
+Climate and Weather,train,753,1332
+Climate and Weather,validation,504,820

@@ -16,3 +16,5 @@ prediction-markets-tsfm/slides/** -text
 prediction-markets-tsfm/studies/** -text
 prediction-markets-tsfm/docs/provenance/**/*.json -text
 prediction-markets-tsfm/docs/provenance/*.json -text
+# Preserve generated Windows artifact bytes while recognizing CRLF line endings.
+prediction-markets-tsfm/studies/pooled-categories/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
