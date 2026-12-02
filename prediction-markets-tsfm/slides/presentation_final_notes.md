@@ -39,7 +39,8 @@ model. The bottom row tests drift slopes; zero is the null. Symmetric-log axes
 keep large intervals visible, with identical scales across category panels.
 
 All three horizons and all four original price-forecast models are retained.
-Counts beneath each horizon are paired test events, not independent contracts.
+Sample sizes are omitted from the comparison slides; they remain in the saved
+results. Inference uses paired test events, not independent contracts.
 The one-step Politics and Climate estimates use only four and five events;
 Economics has only seven events at 20 steps. These are particularly uncertain.
 

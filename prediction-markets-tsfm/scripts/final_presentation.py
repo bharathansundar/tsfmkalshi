@@ -137,9 +137,8 @@ def figures(outcomes, prices):
                 markersize=4.5,
                 elinewidth=1,
             )
-        n = int(data[(data.origin == 75) & (data.model == "Chronos-2")].events.iloc[0])
         ax.set(
-            title=f"{label}\n{n} test events",
+            title=label,
             xlim=(-10, 16),
             ylim=(2.5, -0.5),
             yticks=[0, 1, 2],
@@ -170,19 +169,12 @@ def figures(outcomes, prices):
     for col, ((label, _), data) in enumerate(zip(STUDIES, prices, strict=True)):
         for row in range(2):
             price_panel(axes[row, col], data, drift=bool(row), shared=True)
-        counts = (
-            data[data.model == "Brownian"]
-            .set_index("horizon")
-            .loc[[1, 5, 20], "events"]
-        )
         axes[0, col].set_title(label)
-        axes[1, col].set_xticklabels([f"{h}\n(n={int(n)})" for h, n in counts.items()])
+        axes[1, col].set_xticklabels(["1", "5", "20"])
     axes[0, 0].set_ylabel("CRPS skill\nvs martingale")
     axes[1, 0].set_ylabel("Drift slope\n(symmetric log)")
     legend(fig, PRICE_MODELS)
-    fig.supxlabel(
-        "Steps ahead from 75% elapsed (n = test events at each horizon)", y=0.005
-    )
+    fig.supxlabel("Steps ahead from 75% elapsed", y=0.005)
     fig.tight_layout(rect=(0, 0.045, 1, 0.92), h_pad=0.7, w_pad=1.2)
     save(fig, "r4-categories")
 
@@ -271,7 +263,7 @@ def main():
         "R4  Future-price forecasts across categories",
         "Higher CRPS skill is better; zero drift slope is the null. Pointwise 95% intervals; secondary tests.",
         "r4-categories",
-        "Signals vary by category and horizon; intervals are not multiplicity-adjusted. Some horizons have very few events. CRPS gains alone do not establish better directional prediction.",
+        "Signals vary by category and horizon; intervals are not multiplicity-adjusted. CRPS gains alone do not establish better directional prediction.",
     )
     # Keep main's design page; only scope needs to acknowledge the replications.
     clear(doc[13], (102, 197, 440, 239))
