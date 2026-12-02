@@ -1,0 +1,16 @@
+{
+  "pinned_commit": "7dbb6ee257873382f9ab14df8ac9abe29ddd471a",
+  "category": "Climate and Weather",
+  "transport_start_rps": 3.5,
+  "transport_max_rps": 3.5,
+  "method_changes": "Only category changed; unchanged original collector and sample.prepare. Transport is paced at most 3.5 requests/sec, below measured public-bucket refill at assumed 50-token request cost; backs off on HTTP 429 and honors Retry-After if present.",
+  "data_sha256": {
+    "data\\collection_transport.json": "a91d392b362561f490b82e67a455ee55192dcc1223441b8872d9f56cc9458c27",
+    "data\\contracts.csv.gz": "0e73da94d4d4f037dd1173e077ed5ff9a1af1a9135df17f7dd2d1e7742b5272d",
+    "data\\eligibility.json": "7da03821454b049ff7a8925bf7f15004ee9d50ef9c1852d9746b591618d641bc",
+    "data\\hourly.csv.gz": "bcbe6aa2e9970d33a9eec476ebcfaf63104c8f7ebbc19f08380ed3a29464f2b0",
+    "data\\paths.csv.gz": "c86b1e4b6a62db3d4a28da2c0a51c39a433824299ae70669fe5ec1a736d125c6",
+    "data\\source.json": "32b56533f84c133841edf7174e40145622376d5d1c73021f186e632855607573"
+  },
+  "hashes_updated_utc": "2026-12-01T07:16:14.166972+00:00"
+}

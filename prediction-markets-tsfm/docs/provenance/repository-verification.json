@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-12-01T15:08:38.212042+00:00",
+  "source_commit": "7dbb6ee257873382f9ab14df8ac9abe29ddd471a",
+  "scope": "Portable original-model branch assembly; no foundation model fitting or scientific-method changes",
+  "shared_source_locked_files": 16,
+  "source_hash_format": "CRLF normalized to repository LF for frozen source text only",
+  "original_science_technology_tests_passed": 7,
+  "check_only_roots": [
+    ".",
+    "studies/economics",
+    "studies/politics",
+    "studies/climate-and-weather"
+  ],
+  "all_three_complete_category_provenance_gates_passed": true,
+  "cross_category_summary_csvs_byte_identical": [
+    "category-comparisons.csv",
+    "category-proper-scores.csv",
+    "category-sample-counts.csv"
+  ],
+  "scratch_category": "Politics",
+  "scratch_evaluation_files_byte_identical": [
+    "comparisons.csv",
+    "murphy.csv",
+    "mz-calibration.csv",
+    "price-test.csv",
+    "primary-forest.csv",
+    "proper-scores.csv",
+    "recalibration.csv",
+    "reliability.csv",
+    "sample-counts.csv",
+    "selection.json"
+  ],
+  "scratch_figures_generated": {
+    "pdf": 9,
+    "png": 9
+  },
+  "model_fits_executed": false,
+  "portability_changes": [
+    "Allow the existing Science and Technology root in the shared replication wrapper",
+    "Default shared source to scripts parent directory",
+    "Normalize CRLF only for locked source verification",
+    "Align weight downloader default with wrapper .cache/weights",
+    "Preserve added study artifacts as binary Git content to keep audit hashes",
+    "Use one source-relative limiter state for Science and Technology and all added category roots",
+    "Replace obsolete workspace-specific presentation example with repository-relative CLI paths",
+    "Make the category presentation adapter default to the shared repository source, rather than expecting duplicated modules in each study",
+    "Preserve original artifacts at exact HEAD bytes and mark saved artifacts/provenance as non-text for fresh-clone SHA256 stability"
+  ],
+  "notes": [
+    "Original requirements pins are unchanged; docs/provenance/runtime records the observed Windows CPU run",
+    "Absolute paths in imported historical manifests are provenance only; portable final-snapshot proofs and CLI roots resolve locally",
+    "Fresh collection requires network access and the live API may have changed; supplied data are the reproducible frozen cohort",
+    "Foundation weights are intentionally not committed; download_weights.py uses pinned revisions and SHA256 checks",
+    "The synthetic GBC checkpoint remains shared at results/gbc.pt"
+  ],
+  "collection_mode_tested": false,
+  "shared_scripts_sha256": {
+    "category_presentation.py": "224f5a9c0eaef8e03df46a5caa37d54d9f481808ca901270e1d15971a2c077d1",
+    "category_summary.py": "a38f75ab662391fea28e155ea9d8290658b7f5a821b705c395c64d1216d037f1",
+    "download_weights.py": "5fa86c166de77243c7f58549b9c59ee6596f8304da84afd41f7073587b55e4dc",
+    "rebuild_reports.py": "0277ce8c0ee7ceff5a48447197a0f97f833786c57971d4421f5ac4ef5e2dd1a3",
+    "replicate.py": "1c776af16291670ef752f25430c9551839cf6a5d5d4622a2932313e834484525",
+    "transport.py": "cc4f178e9032675d2c29154065e1159fb5a59eac5a6e93d5a659b53712da9cb9",
+    "verify_replication.py": "45f9730fb946ed7feebf7a5f7ddaf8e3169052dd62c20cdad90e24bb6d3d10f1"
+  },
+  "shared_scripts_syntax_passed": true,
+  "category_presentation_default_source_check_passed": true,
+  "original_artifacts_exact_git_head_blobs": 59
+}

@@ -1,0 +1,113 @@
+{
+  "category": "climate-and-weather",
+  "final_paths_sha256": "c0a93681d80edd978fc9cadc95c1108535c6aed021c5f64df8e75fe00a663510",
+  "final_snapshot": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\climate-and-weather\\20261201T071640587410Z-final\\ready.json",
+  "finished_utc": "2026-12-01T14:26:33.204158+00:00",
+  "stages": [
+    {
+      "arguments": [
+        "finalize",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\climate-and-weather",
+        "--snapshot-ready",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\climate-and-weather\\20261201T071640587410Z-final\\ready.json",
+        "--model",
+        "Chronos-2",
+        "--workers",
+        "4"
+      ],
+      "finished_utc": "2026-12-01T14:25:03.075065+00:00",
+      "script": "incremental_forecast.py"
+    },
+    {
+      "arguments": [
+        "finalize",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\climate-and-weather",
+        "--snapshot-ready",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\climate-and-weather\\20261201T071640587410Z-final\\ready.json",
+        "--model",
+        "TabPFN-TS",
+        "--workers",
+        "4"
+      ],
+      "finished_utc": "2026-12-01T14:25:11.234179+00:00",
+      "script": "incremental_forecast.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\climate-and-weather",
+        "--stage",
+        "forecast",
+        "--model",
+        "Brownian"
+      ],
+      "finished_utc": "2026-12-01T14:25:32.374704+00:00",
+      "script": "replication-cli\\replicate.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\climate-and-weather",
+        "--stage",
+        "forecast",
+        "--model",
+        "GBC"
+      ],
+      "finished_utc": "2026-12-01T14:25:51.869009+00:00",
+      "script": "replication-cli\\replicate.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\climate-and-weather",
+        "--stage",
+        "evaluate"
+      ],
+      "finished_utc": "2026-12-01T14:25:58.806739+00:00",
+      "script": "replication-cli\\replicate.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\climate-and-weather",
+        "--stage",
+        "figures"
+      ],
+      "finished_utc": "2026-12-01T14:26:17.357938+00:00",
+      "script": "replication-cli\\replicate.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\climate-and-weather"
+      ],
+      "finished_utc": "2026-12-01T14:26:24.412904+00:00",
+      "script": "category-reporting\\category_presentation.py"
+    },
+    {
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\climate-and-weather",
+        "--deck"
+      ],
+      "finished_utc": "2026-12-01T14:26:33.202168+00:00",
+      "script": "verify_replication.py"
+    }
+  ],
+  "started_utc": "2026-12-01T05:11:17.007840+00:00",
+  "status": "complete"
+}

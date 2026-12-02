@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-12-01T04:43:30Z",
+  "stage": "before any Climate and Weather or Commodities statistical evaluation, before challenger fitting",
+  "reason": "The completed Climate and Weather catalog requires 25,723 per-contract candle requests, approximately 143 minutes at the established 3 requests/second. Check the next already-listed fallback for a substantially smaller acquisition burden.",
+  "amends": "fallback-plan.json category execution priority only",
+  "procedure": [
+    "Pause the owned Climate collector and observer, retaining the complete catalog, cached responses and provisional forecast artifacts.",
+    "Collect the complete Commodities catalog using the unchanged original category, settlement, volume-ranking and maturity rules; do not collect its candles or inspect model comparisons before computing the request count.",
+    "If Commodities requires at most 10,000 candle requests, prioritize its complete exact replication. It must still pass every existing calculation-support requirement, without a performance-based inclusion rule.",
+    "If Commodities exceeds 10,000 candle requests or its completed cohort cannot support the original analysis, resume Climate and Weather from its cache. Financials remains the subsequent fallback only if both are scientifically ineligible.",
+    "Stop additional-category acquisition after three complete eligible replications. A resource-deferred category is reported as deferred, never as statistically ineligible or a model result."
+  ],
+  "scientific_method_changes": "none",
+  "request_pacing_changes": "none",
+  "uses_category_model_scores": false,
+  "challenger_protocol_changes": "none",
+  "qualification": "This is a transparently dated operational amendment after learning Climate acquisition size, not an originally prespecified resource limit."
+}

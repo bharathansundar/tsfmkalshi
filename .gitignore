@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.transport/
+weights/
+*.part
+*.lock
+**/logs/*.log
+**/logs/20*.json

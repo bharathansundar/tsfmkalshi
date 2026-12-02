@@ -1,0 +1,118 @@
+{
+  "category": "economics",
+  "started_utc": "2026-12-01T03:26:42.603158+00:00",
+  "final_snapshot": "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\economics\\20261201T032417450123Z-final\\ready.json",
+  "final_paths_sha256": "7aa1145a65332f2c6ba555d5db2cf7340f74dc7f06e5c35b4c318eeb7983a64f",
+  "status": "complete",
+  "stages": [
+    {
+      "script": "incremental_forecast.py",
+      "arguments": [
+        "finalize",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics",
+        "--snapshot-ready",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\economics\\20261201T032417450123Z-final\\ready.json",
+        "--model",
+        "Chronos-2",
+        "--workers",
+        "4"
+      ],
+      "finished_utc": "2026-12-01T03:26:47.526751+00:00"
+    },
+    {
+      "script": "incremental_forecast.py",
+      "arguments": [
+        "finalize",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics",
+        "--snapshot-ready",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-snapshots\\economics\\20261201T032417450123Z-final\\ready.json",
+        "--model",
+        "TabPFN-TS",
+        "--workers",
+        "4"
+      ],
+      "finished_utc": "2026-12-01T03:26:51.469864+00:00"
+    },
+    {
+      "script": "replication-cli\\replicate.py",
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics",
+        "--stage",
+        "forecast",
+        "--model",
+        "Brownian"
+      ],
+      "finished_utc": "2026-12-01T03:27:02.311699+00:00"
+    },
+    {
+      "script": "replication-cli\\replicate.py",
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics",
+        "--stage",
+        "forecast",
+        "--model",
+        "GBC"
+      ],
+      "finished_utc": "2026-12-01T03:27:10.624124+00:00"
+    },
+    {
+      "script": "replication-cli\\replicate.py",
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics",
+        "--stage",
+        "evaluate"
+      ],
+      "finished_utc": "2026-12-01T03:27:14.689409+00:00"
+    },
+    {
+      "script": "replication-cli\\replicate.py",
+      "arguments": [
+        "--source",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\repository\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\prediction-markets-tsfm",
+        "--root",
+        "C:\\Users\\vince\\Documents\\Codex\\2026-11-30\\https-github-com-bharathansundar-tsfmkalshi-https\\work\\category-runs\\economics",
+        "--stage",
+        "figures"
+      ],
+      "finished_utc": "2026-12-01T03:27:35.240443+00:00"
+    },
+    {
+      "script": "category-reporting/category_presentation.py",
+      "reporting_repair": true,
+      "finished_utc": "2026-12-01T03:33:54.484417+00:00"
+    },
+    {
+      "script": "verify_replication.py",
+      "arguments": [
+        "--deck"
+      ],
+      "reporting_repair": true,
+      "finished_utc": "2026-12-01T03:33:54.484417+00:00"
+    }
+  ],
+  "finished_utc": "2026-12-01T03:33:54.484417+00:00",
+  "reporting_repair": {
+    "repaired_at_utc": "2026-12-01T03:33:54.484417+00:00",
+    "previous_status": "failed",
+    "previous_error": "CalledProcessError(1, ['C:\\\\Users\\\\vince\\\\Documents\\\\Codex\\\\2026-11-30\\\\https-github-com-bharathansundar-tsfmkalshi-https\\\\work\\\\model-runtime\\\\.venv\\\\Scripts\\\\python.exe', '-u', 'C:\\\\Users\\\\vince\\\\Documents\\\\Codex\\\\2026-11-30\\\\https-github-com-bharathansundar-tsfmkalshi-https\\\\work\\\\category-reporting\\\\category_presentation.py', '--source', 'C:\\\\Users\\\\vince\\\\Documents\\\\Codex\\\\2026-11-30\\\\https-github-com-bharathansundar-tsfmkalshi-https\\\\work\\\\repository\\\\tsfmkalshi-7dbb6ee257873382f9ab14df8ac9abe29ddd471a\\\\prediction-markets-tsfm', '--root', 'C:\\\\Users\\\\vince\\\\Documents\\\\Codex\\\\2026-11-30\\\\https-github-com-bharathansundar-tsfmkalshi-https\\\\work\\\\category-runs\\\\economics'])",
+    "previous_finished_utc": "2026-12-01T03:27:38.820391+00:00",
+    "scope": "Reporting only; no forecast, evaluation, or scientific figure recomputation.",
+    "description": "Parent enlarged the category heading box bottom from 25 to 26 points; fresh CategorySans/CategoryBold resources then repaired missing glyphs in post-subset labels.",
+    "adapter_sha256": "fdae22f341f095b92096cc9c0f22878a6d84da0a106a13b4e9cc6adc4234978a",
+    "presentation_sha256": "4359400a785b2627357b5a0572ed1527adc75ce829e62c71df8fde764cdfc112",
+    "verification_sha256": "1634dd54bb93b319d341f6b6b7b863ecd5422baa4151068da7a7127b6ec9da56",
+    "visual_inspection_sha256": "d58c5e7e7076c6df956bb96980e090a6facd477b4db7de5964cfe8d155bdd0e9",
+    "verification": "Six upstream tests passed; deck has 24 physical pages with category labels and original order verified; all pages visually inspected."
+  }
+}

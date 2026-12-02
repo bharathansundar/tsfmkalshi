@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-12-01T04:15:46.3367773Z",
+  "timing": "Before Politics collection completed and before any Politics or fallback model scores",
+  "uses_forecast_scores": false,
+  "changes": [
+    {
+      "condition": "Missing empirical train split",
+      "classification": "Warning only, not exclusion",
+      "source_evidence": "forecast.py removes train rows before inference; gbc.py trains from simulate(), not real paths; evaluate.py uses validation and test; figures.py emits NaN descriptive medians for an empty train split without requiring observations."
+    },
+    {
+      "condition": "Single outcome class in validation",
+      "classification": "Allowed",
+      "source_evidence": "inference.clustered_regression applies fixed ridge 0.1 for calibration=True, including separation. Validation must be nonempty but need not include both outcomes."
+    },
+    {
+      "condition": "Fewer than six distinct retained events across all splits",
+      "classification": "Original typical-paths figure undefined",
+      "source_evidence": "figures.py sample_figures calls rng.choice(sorted(paths.event.unique()), 6, replace=False). This is a fixed original figure requirement, not an added statistical power threshold."
+    }
+  ],
+  "elections_decision_unchanged": "One test event makes G/(G-1) covariance undefined; test contains only YES; only two total retained events cannot supply the original six-event figure.",
+  "unchanged": "Collector, source category choice, cohort, date window, top-volume ranking, maturity parser, quote filters, splits, models, inference, figures, and frozen fallback order."
+}

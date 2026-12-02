@@ -1,0 +1,825 @@
+{
+  "scope": "Original foundation-model study only; no supervised challenger files included",
+  "source_commit": "7dbb6ee257873382f9ab14df8ac9abe29ddd471a",
+  "added_categories": [
+    "Economics",
+    "Politics",
+    "Climate and Weather"
+  ],
+  "source": "Verified kalshi-category-study export (same completed study snapshots)",
+  "original_science_and_technology": "Unchanged at the prediction-markets-tsfm root",
+  "snapshot_proofs": "Complete per-category final-snapshot manifests retained for portable verification",
+  "historical_paths": "Absolute paths in execution manifests describe the original run; scripts use local CLI paths",
+  "copied_category_files": [
+    {
+      "path": "studies/economics/study.toml",
+      "sha256": "ae3d9193c6a8a359c7296253c6d603a627b76906c03487a2b3a606e28caa9655",
+      "bytes": 404
+    },
+    {
+      "path": "studies/economics/data/collection_transport.json",
+      "sha256": "dd22d86a8eb28565474cf6b11ddd3f05cd23f0fba86dc43431b9970170c6285e",
+      "bytes": 235
+    },
+    {
+      "path": "studies/economics/data/contracts.csv.gz",
+      "sha256": "0e343d31f85bf32dfa7aafffc1773df30a121245f25be478b4a614c514b9e64f",
+      "bytes": 4045807
+    },
+    {
+      "path": "studies/economics/data/eligibility.json",
+      "sha256": "e41446526328dacdd1691771d4c5d234cd315ea79b74c91b8e31604e87d681c9",
+      "bytes": 11853
+    },
+    {
+      "path": "studies/economics/data/hourly.csv.gz",
+      "sha256": "b3241441e7f98d23f4bb847f164bd367c92876959938c9893d01ec29e0601238",
+      "bytes": 3072721
+    },
+    {
+      "path": "studies/economics/data/paths.csv.gz",
+      "sha256": "f86af1ff6165047bbb1a03928d0eaae3a22ffbf1c8b86d08762a82e1608feb5b",
+      "bytes": 251067
+    },
+    {
+      "path": "studies/economics/data/source.json",
+      "sha256": "b2e48b74fd4510db86399b204dc13285ff518bd3e7412d7e215bf8d893b1c601",
+      "bytes": 18393
+    },
+    {
+      "path": "studies/economics/data/wrapper_provenance.json",
+      "sha256": "324c42fe7b772943e6acd32c4866bb375fd568b4c95d3bec2766cb4c5a6f7880",
+      "bytes": 1188
+    },
+    {
+      "path": "studies/economics/figs/category-accuracy.pdf",
+      "sha256": "8c303c904edafa71757b4da65fb6a539f2e27108f170cf55da694251f623e903",
+      "bytes": 21275
+    },
+    {
+      "path": "studies/economics/figs/category-accuracy.png",
+      "sha256": "5b249e8f8ea39606ef57f47838894e799321aafa2f17b4190ae682f3a25a7eea",
+      "bytes": 44847
+    },
+    {
+      "path": "studies/economics/figs/increment-scale.pdf",
+      "sha256": "9caa8ad7f48ce73527550cafdb98a181a54a6eec9e5ac714fd8bb360d7b968af",
+      "bytes": 32883
+    },
+    {
+      "path": "studies/economics/figs/increment-scale.png",
+      "sha256": "d5739f042b8eef42362381b50f12fc65d0758ab647bd82aa309f34cef44134c6",
+      "bytes": 192555
+    },
+    {
+      "path": "studies/economics/figs/murphy-decomposition.pdf",
+      "sha256": "c2119d1848942867949143b313aba63ae17c4a88326de5431d9bb5dcdddb9baa",
+      "bytes": 34443
+    },
+    {
+      "path": "studies/economics/figs/murphy-decomposition.png",
+      "sha256": "5cafb09345e58df8d9c4794c920e69be31dc5baafc5a9756706ee2bb7b6056e1",
+      "bytes": 151059
+    },
+    {
+      "path": "studies/economics/figs/price-test.pdf",
+      "sha256": "01d2221ae2b7127cdcf829d512a05838fc382bd162cdb9ed085e9a09adad4943",
+      "bytes": 26150
+    },
+    {
+      "path": "studies/economics/figs/price-test.png",
+      "sha256": "050790f72c314bfe0b343c7056186c9ca0a489b28c06844e8473c918359bc2f7",
+      "bytes": 218178
+    },
+    {
+      "path": "studies/economics/figs/primary-forest.pdf",
+      "sha256": "c566babefe4cbd311c6ebd388fb08b6abb3a5bc605a07abd891da8eb95aac4c1",
+      "bytes": 33543
+    },
+    {
+      "path": "studies/economics/figs/primary-forest.png",
+      "sha256": "394c2a0eef525fd550246e20837b286fae2905c5f78226592227d4f5b2b04f01",
+      "bytes": 124252
+    },
+    {
+      "path": "studies/economics/figs/prior-vs-scale-forest.pdf",
+      "sha256": "009786956b5cf3bbe0c18b6e6f55dc7e1fa393967a1942d219db6c6374f63fb2",
+      "bytes": 34508
+    },
+    {
+      "path": "studies/economics/figs/prior-vs-scale-forest.png",
+      "sha256": "cfdd5003964abcd556816968e3702185d9d109c9989387238590c5c67daeef64",
+      "bytes": 135121
+    },
+    {
+      "path": "studies/economics/figs/recalibration.pdf",
+      "sha256": "74c3894f13e8fd91aea55cacedab635bb8f2fed97e28ccf41f3c1e99d4743f6a",
+      "bytes": 21240
+    },
+    {
+      "path": "studies/economics/figs/recalibration.png",
+      "sha256": "62c1aa5e3b3060d4a31cdb7162c6a675513c6db57a0e188ead37484cc6ed3431",
+      "bytes": 64559
+    },
+    {
+      "path": "studies/economics/figs/reliability-market.pdf",
+      "sha256": "de07cb416bb5243454227359d572cf56655c03c53bd6230d52140c6d14ad488a",
+      "bytes": 23119
+    },
+    {
+      "path": "studies/economics/figs/reliability-market.png",
+      "sha256": "37f57d6672517444bd9b38055c7785e2e7f515f86b9a7be7beb3d482d230db57",
+      "bytes": 256951
+    },
+    {
+      "path": "studies/economics/figs/typical-paths.pdf",
+      "sha256": "c15ac17a990c686122348e8b39494a8e7b81c2b12d2aaf3f7add4506053684f6",
+      "bytes": 29534
+    },
+    {
+      "path": "studies/economics/figs/typical-paths.png",
+      "sha256": "6333506ac3963326baf258bae836d2b387564a0153e88e45d287c0a1202fcd05",
+      "bytes": 175649
+    },
+    {
+      "path": "studies/economics/logs/full-replication.json",
+      "sha256": "ad5558f5836a749ad9ca00597bb21ea54b3165f02f9fd997c62a6706d224a612",
+      "bytes": 6311
+    },
+    {
+      "path": "studies/economics/logs/verification.json",
+      "sha256": "c5d5d7d43053f9a5fa38f2ce609b4241b3a4399e4573854189c5383ecccf2258",
+      "bytes": 3416
+    },
+    {
+      "path": "studies/economics/results/comparisons.csv",
+      "sha256": "42415f7f1af6d6f87963c5be81caf9efe6d7b8b9b8a93bc4656a63891fbfbc35",
+      "bytes": 478
+    },
+    {
+      "path": "studies/economics/results/incremental-Chronos-2-complete.json",
+      "sha256": "0ea0cf291b5b11ac4cd79e24d32142dd67d57ec4d2c1eed051efb1ee1cc2907e",
+      "bytes": 5853
+    },
+    {
+      "path": "studies/economics/results/incremental-TabPFN-TS-complete.json",
+      "sha256": "05026192e98edf4d147e7df84a763c2e1830c49961695a68ebf40b2c72ee8ffa",
+      "bytes": 6711
+    },
+    {
+      "path": "studies/economics/results/murphy.csv",
+      "sha256": "b2097065fda857a9b163240e1af7a885332d90d362ecb5cad0228ce8583340de",
+      "bytes": 919
+    },
+    {
+      "path": "studies/economics/results/mz-calibration.csv",
+      "sha256": "e19a9ea3d81a627f6bd7935604bb705205928256a174453138e14b3d9e99dd4f",
+      "bytes": 585
+    },
+    {
+      "path": "studies/economics/results/outcomes-Brownian.csv.gz",
+      "sha256": "ba7741c269bd1ce0c93a059ae2795b06487c3c9269ca0d28efe4556502365a3d",
+      "bytes": 5482
+    },
+    {
+      "path": "studies/economics/results/outcomes-Chronos-2.csv.gz",
+      "sha256": "aea7874dab13f56a6a4c3eefe6fc23130e2c858cf981ecb2b56626b06fd093f3",
+      "bytes": 5699
+    },
+    {
+      "path": "studies/economics/results/outcomes-GBC.csv.gz",
+      "sha256": "50535b4ccca8d98c172158bf0955d8d6e04acfabc54224658ee474746909e9c7",
+      "bytes": 5167
+    },
+    {
+      "path": "studies/economics/results/outcomes-TabPFN-TS.csv.gz",
+      "sha256": "053869a770f1eb97c8ad291f42e3ad5b31f7622cebda92717ff0503b4a388633",
+      "bytes": 5694
+    },
+    {
+      "path": "studies/economics/results/price-test.csv",
+      "sha256": "de2a517788d97087e52bc93ec7acfe7ded7c9e99474bf3c884b50ac274d3c60f",
+      "bytes": 2217
+    },
+    {
+      "path": "studies/economics/results/prices-Brownian.csv.gz",
+      "sha256": "3338ee013e39d8c3970b2f124ff3859157feb7ed8735cbd952571d28a77f4330",
+      "bytes": 55352
+    },
+    {
+      "path": "studies/economics/results/prices-Chronos-2.csv.gz",
+      "sha256": "f6e4d08437845bf734670b571a95a81a61104b96e469f70fc120dd1249462ca6",
+      "bytes": 52222
+    },
+    {
+      "path": "studies/economics/results/prices-GBC.csv.gz",
+      "sha256": "494ce040ec9e07d116273bdc15f811134bbb759f5ad89ba21e626a0211e85666",
+      "bytes": 52156
+    },
+    {
+      "path": "studies/economics/results/prices-TabPFN-TS.csv.gz",
+      "sha256": "1a84f6ee0bcab2ffec52ef4b9215ee79ac627c4293e4337097c06cd4ba5c7e8c",
+      "bytes": 52439
+    },
+    {
+      "path": "studies/economics/results/primary-forest.csv",
+      "sha256": "11331eaa510406c70fe7f7e8cff5d50c25e68bd886db12473b8b5764b2ef3b35",
+      "bytes": 1735
+    },
+    {
+      "path": "studies/economics/results/proper-scores.csv",
+      "sha256": "f47ef2edb3a27a3ae80a6bd61f120e3ab37571608ade850283fe42af981e74eb",
+      "bytes": 2184
+    },
+    {
+      "path": "studies/economics/results/recalibration.csv",
+      "sha256": "aa51550af1444b9bf35bf8bbf1e2dccd967905ba50b9931561461452df5d13df",
+      "bytes": 416
+    },
+    {
+      "path": "studies/economics/results/reliability.csv",
+      "sha256": "fbed6acf6ea9ee61d772570c8d1e3cb69f25a07cb101bd7b173b613e94fe4c7d",
+      "bytes": 5336
+    },
+    {
+      "path": "studies/economics/results/sample-counts.csv",
+      "sha256": "8d28a67152edc8f1a314417cba7b0b338c50771a7595e0df9295b40dc5154669",
+      "bytes": 158
+    },
+    {
+      "path": "studies/economics/results/selection.json",
+      "sha256": "5eb58cf99f589dbb933d509b5b93b66a99aa6cb21b32a6ad4edf56066f901752",
+      "bytes": 176
+    },
+    {
+      "path": "studies/economics/slides/main-template.pdf",
+      "sha256": "bf656e4744027482d88737132baf9d0f4cb79dcae32d0672a75e2e2b9fa85b3d",
+      "bytes": 402668
+    },
+    {
+      "path": "studies/economics/slides/presentation.pdf",
+      "sha256": "4359400a785b2627357b5a0572ed1527adc75ce829e62c71df8fde764cdfc112",
+      "bytes": 648072
+    },
+    {
+      "path": "studies/economics/slides/reporting-adapter-manifest.json",
+      "sha256": "d97c46a46fc73c44fa7fdeed32383f37db0e59469fb1c7a926fb70c31265bebd",
+      "bytes": 2075
+    },
+    {
+      "path": "studies/economics/provenance/final-snapshot/ready.json",
+      "sha256": "535d23976d81080fe3228618a5585783c7179bd0cd63ada717d215b2d26df7e0",
+      "bytes": 3269282
+    },
+    {
+      "path": "studies/economics/provenance/final-snapshot/study.toml",
+      "sha256": "ae3d9193c6a8a359c7296253c6d603a627b76906c03487a2b3a606e28caa9655",
+      "bytes": 404
+    },
+    {
+      "path": "studies/economics/provenance/final-snapshot/data/paths.csv.gz",
+      "sha256": "7aa1145a65332f2c6ba555d5db2cf7340f74dc7f06e5c35b4c318eeb7983a64f",
+      "bytes": 251067
+    },
+    {
+      "path": "studies/politics/study.toml",
+      "sha256": "1fadadf4f751f54e463ab39e69d4e099b4792b8a0f8603fa477f29dbef06b063",
+      "bytes": 403
+    },
+    {
+      "path": "studies/politics/data/collection_transport.json",
+      "sha256": "6c6cacf157b862cd09e5057cf4f866a8e42363090bde3c7c8d6e44ca49434140",
+      "bytes": 234
+    },
+    {
+      "path": "studies/politics/data/contracts.csv.gz",
+      "sha256": "cff54f1606d67fb82953e9ea95531588471ddbb79e1303ac2fc287148e7ddfb3",
+      "bytes": 829835
+    },
+    {
+      "path": "studies/politics/data/eligibility.json",
+      "sha256": "3be05d71fcd095eb9f77510cf4062abdbb893af4d191783d9ed04ce999c83004",
+      "bytes": 9824
+    },
+    {
+      "path": "studies/politics/data/hourly.csv.gz",
+      "sha256": "c802228aee59f5554a202db0194531651ee26033b14b7dacb7318d02b2d74206",
+      "bytes": 194239
+    },
+    {
+      "path": "studies/politics/data/paths.csv.gz",
+      "sha256": "9a17ed96f15b4b2ae1b869f2b9c3d248592bc94d066947e471a703cfcaf09111",
+      "bytes": 98433
+    },
+    {
+      "path": "studies/politics/data/source.json",
+      "sha256": "8b006c5803e3d42208fc28a25a96b20e9a3238fbb8d3ba560f4e76db51343d10",
+      "bytes": 58579
+    },
+    {
+      "path": "studies/politics/data/wrapper_provenance.json",
+      "sha256": "c31665d55765bafdadeb9a4571b4adfb2e87060fa0b28c7d6f82c961a474b479",
+      "bytes": 1066
+    },
+    {
+      "path": "studies/politics/figs/category-accuracy.pdf",
+      "sha256": "d4e1d759f626ce354ed18d71c6f9cb9dcb0329b03cb8ff1eb464911f394eea71",
+      "bytes": 20989
+    },
+    {
+      "path": "studies/politics/figs/category-accuracy.png",
+      "sha256": "b07ffdeea469aed39d4d6b53cc45ed3855bca15eec3e8206bf242b7945a64add",
+      "bytes": 43472
+    },
+    {
+      "path": "studies/politics/figs/increment-scale.pdf",
+      "sha256": "0a436f6d327dcb513dcf93230a67679e03a03896acc5a29196095a60c6520ad2",
+      "bytes": 32931
+    },
+    {
+      "path": "studies/politics/figs/increment-scale.png",
+      "sha256": "39beea78d9164e68704295d1c2a573e7c0faa976375d8eac0bd664467c1db6f8",
+      "bytes": 192846
+    },
+    {
+      "path": "studies/politics/figs/murphy-decomposition.pdf",
+      "sha256": "cd9fd42959907356181b6931a057a37060eb443a3ca174f822004f2d20518b80",
+      "bytes": 34403
+    },
+    {
+      "path": "studies/politics/figs/murphy-decomposition.png",
+      "sha256": "4e7c9266ce9ed381c6142304f683efb99b120952a11dfd4be3e7bcd8be9565e4",
+      "bytes": 153403
+    },
+    {
+      "path": "studies/politics/figs/price-test.pdf",
+      "sha256": "c0a16337e8fde83fc59f8d671db36b932bd630fac427abed92bf7a8747d3938c",
+      "bytes": 26079
+    },
+    {
+      "path": "studies/politics/figs/price-test.png",
+      "sha256": "c6d5fca4082b7984e15ad6d80446fc9cf99c31e818b13338cac57a5ab39cf7a2",
+      "bytes": 211556
+    },
+    {
+      "path": "studies/politics/figs/primary-forest.pdf",
+      "sha256": "7e97ad586a0e7f1868c2b379c3c14655fca466c090313fa47b16ec0029176781",
+      "bytes": 33673
+    },
+    {
+      "path": "studies/politics/figs/primary-forest.png",
+      "sha256": "5ff28ed8d6f416b4a2dc59f4b2872f10e08ca3af940733b286ba99e1b3217883",
+      "bytes": 121651
+    },
+    {
+      "path": "studies/politics/figs/prior-vs-scale-forest.pdf",
+      "sha256": "121bcb3f983f78eb2c4e263831955e3bffcec6815d4bdc34990b527ca2cb9de8",
+      "bytes": 34503
+    },
+    {
+      "path": "studies/politics/figs/prior-vs-scale-forest.png",
+      "sha256": "462c101c138e997593a34948f3b7dcc01cc1f5c802e12ea9f6dd6cee8343d5ca",
+      "bytes": 133138
+    },
+    {
+      "path": "studies/politics/figs/recalibration.pdf",
+      "sha256": "2d6fbf3c9122ee6d5b110ff80d866db5aac887d56df4f837ebd6f745bc016c5a",
+      "bytes": 21239
+    },
+    {
+      "path": "studies/politics/figs/recalibration.png",
+      "sha256": "a4cd3f9b42da3800a3372e98afcc03f9069a8fa9077a1c5e13b24faeada6f552",
+      "bytes": 66223
+    },
+    {
+      "path": "studies/politics/figs/reliability-market.pdf",
+      "sha256": "459891128d92c9f61fdfce42c29cc1959418b1eec11cd9f5020221b4828f14ef",
+      "bytes": 23166
+    },
+    {
+      "path": "studies/politics/figs/reliability-market.png",
+      "sha256": "fc387016b1299de4357532f70311f6b849d5b8d293640776b63f9877cc92b88a",
+      "bytes": 239681
+    },
+    {
+      "path": "studies/politics/figs/typical-paths.pdf",
+      "sha256": "0b97994a7a16b88a95a1fab93ea3514a1f48fcb3e342c884640694ec36027a70",
+      "bytes": 28109
+    },
+    {
+      "path": "studies/politics/figs/typical-paths.png",
+      "sha256": "3a53997319700074576235ab7ff9ab59da5582ecbf0d1bfb2df64ffbde1968ea",
+      "bytes": 123897
+    },
+    {
+      "path": "studies/politics/logs/full-replication.json",
+      "sha256": "105fbd0e77f67b42a70888349fe755de78a9a1151add5e3c36cf42695e6fcfc4",
+      "bytes": 5239
+    },
+    {
+      "path": "studies/politics/logs/verification.json",
+      "sha256": "136ae11e41ce5c3881c80bee954ac28cdaa6da26b80410017fe77fe69edeb5f6",
+      "bytes": 3415
+    },
+    {
+      "path": "studies/politics/results/comparisons.csv",
+      "sha256": "11b43a5e06677fec2b4e70e354ecd01bf5d84a7d648b3654cbc925956b6f9388",
+      "bytes": 478
+    },
+    {
+      "path": "studies/politics/results/incremental-Chronos-2-complete.json",
+      "sha256": "8554948cab5fb3d9d66d7dba2af736df6cfba3b15183619d52d39ec3e79bdd8e",
+      "bytes": 4446
+    },
+    {
+      "path": "studies/politics/results/incremental-TabPFN-TS-complete.json",
+      "sha256": "9687438c3eae8158f66386f05e141a7c04b86485bc6fec8513374f2eb51c7aeb",
+      "bytes": 4372
+    },
+    {
+      "path": "studies/politics/results/murphy.csv",
+      "sha256": "fc675af871faa6c938d550719af5fc5d221e8f3d9bf00747174a5755a708eb24",
+      "bytes": 912
+    },
+    {
+      "path": "studies/politics/results/mz-calibration.csv",
+      "sha256": "754aaf8aa1be69410ea4805f289f2716a6945f66c847231139d7fe1e211796d0",
+      "bytes": 588
+    },
+    {
+      "path": "studies/politics/results/outcomes-Brownian.csv.gz",
+      "sha256": "0f1aa21cb95ea9890425ad91e974938cbed74e9734843365c3f34dc00b062fd3",
+      "bytes": 3673
+    },
+    {
+      "path": "studies/politics/results/outcomes-Chronos-2.csv.gz",
+      "sha256": "0a940c209bcfda9ceb905eb75fc39ecb49de0ac50e9b2fc457ef7a3ed7462e1b",
+      "bytes": 3974
+    },
+    {
+      "path": "studies/politics/results/outcomes-GBC.csv.gz",
+      "sha256": "0fddc34c58e44f16a139ba350f42db1629353a05c0c208822065490d271069ce",
+      "bytes": 3481
+    },
+    {
+      "path": "studies/politics/results/outcomes-TabPFN-TS.csv.gz",
+      "sha256": "022d6bd115de372d214b1165e8116dbeec301c47bb7f8ad22f4a7448301ba59e",
+      "bytes": 4004
+    },
+    {
+      "path": "studies/politics/results/price-test.csv",
+      "sha256": "66e2b4af2562b48e63dd474894322a92fa406914d58e28384731e704f945701a",
+      "bytes": 2248
+    },
+    {
+      "path": "studies/politics/results/prices-Brownian.csv.gz",
+      "sha256": "d5847500b0a22908d64a74947768db34906341dd774cecbd0a9d34359aba5b6f",
+      "bytes": 34938
+    },
+    {
+      "path": "studies/politics/results/prices-Chronos-2.csv.gz",
+      "sha256": "de7887c58e4795753886a95ad521894a27cac05cfb0306b8676c45307ce74558",
+      "bytes": 34743
+    },
+    {
+      "path": "studies/politics/results/prices-GBC.csv.gz",
+      "sha256": "a7212c0b729bda678d2e9dd1d28ac3bf3336f1f571bdcfd58a596cd3b0f5db0f",
+      "bytes": 34745
+    },
+    {
+      "path": "studies/politics/results/prices-TabPFN-TS.csv.gz",
+      "sha256": "860153293fe72bf9606dae4c25adcf558ace0504f850bedb6296b5dc7d40e60d",
+      "bytes": 34735
+    },
+    {
+      "path": "studies/politics/results/primary-forest.csv",
+      "sha256": "7c161a0673ea55b92eadbebb22fe54176ee21453c486a7087258915ff5f17e70",
+      "bytes": 1748
+    },
+    {
+      "path": "studies/politics/results/proper-scores.csv",
+      "sha256": "df0d6e2747a44d0b134f69dcf5045ef6c84d2c854f58750f6b962c1b51fff006",
+      "bytes": 2196
+    },
+    {
+      "path": "studies/politics/results/recalibration.csv",
+      "sha256": "61bb7c31f270098dcd3bb54d3b0ec39e84a6106e475ad28cf04b3cb063e1142e",
+      "bytes": 416
+    },
+    {
+      "path": "studies/politics/results/reliability.csv",
+      "sha256": "b719581babaf8bbe52333f61b0540b730d07f2d9dff793c05b642119c493d878",
+      "bytes": 5281
+    },
+    {
+      "path": "studies/politics/results/sample-counts.csv",
+      "sha256": "44ff155a770bfd2cede2b5452309da9939a01352a051258cc67a9c7d561d55f8",
+      "bytes": 156
+    },
+    {
+      "path": "studies/politics/results/selection.json",
+      "sha256": "a4c4b84b8d49e1e13be831e5f6d77a8ce008d3b060d6ef2199cf955e369d93d1",
+      "bytes": 177
+    },
+    {
+      "path": "studies/politics/slides/main-template.pdf",
+      "sha256": "bf656e4744027482d88737132baf9d0f4cb79dcae32d0672a75e2e2b9fa85b3d",
+      "bytes": 402668
+    },
+    {
+      "path": "studies/politics/slides/presentation.pdf",
+      "sha256": "4448574dbe5a4587e228dc782c12489cb983d78ad74c18fb81a1a033d2b366b0",
+      "bytes": 646568
+    },
+    {
+      "path": "studies/politics/slides/reporting-adapter-manifest.json",
+      "sha256": "ac31a5b847eed01e8e5cefd6527d681df763665f5e741a837294c830329f1681",
+      "bytes": 2079
+    },
+    {
+      "path": "studies/politics/provenance/final-snapshot/ready.json",
+      "sha256": "e3c067b83f638c543bd4c04bd667617f7af45f4ebbbe6d2dce49966919fd3aca",
+      "bytes": 66797
+    },
+    {
+      "path": "studies/politics/provenance/final-snapshot/study.toml",
+      "sha256": "1fadadf4f751f54e463ab39e69d4e099b4792b8a0f8603fa477f29dbef06b063",
+      "bytes": 403
+    },
+    {
+      "path": "studies/politics/provenance/final-snapshot/data/paths.csv.gz",
+      "sha256": "43f071d3736f3345a6707d9b90428c759ce64b386bb67d386be2c9fd288eb3ff",
+      "bytes": 98433
+    },
+    {
+      "path": "studies/climate-and-weather/study.toml",
+      "sha256": "01c2274d85675412bc2c5ad6a7496985d7629ef7da8b09c7775d4d499aeac6f6",
+      "bytes": 414
+    },
+    {
+      "path": "studies/climate-and-weather/data/collection_transport.json",
+      "sha256": "a91d392b362561f490b82e67a455ee55192dcc1223441b8872d9f56cc9458c27",
+      "bytes": 245
+    },
+    {
+      "path": "studies/climate-and-weather/data/contracts.csv.gz",
+      "sha256": "0e73da94d4d4f037dd1173e077ed5ff9a1af1a9135df17f7dd2d1e7742b5272d",
+      "bytes": 14038409
+    },
+    {
+      "path": "studies/climate-and-weather/data/eligibility.json",
+      "sha256": "7da03821454b049ff7a8925bf7f15004ee9d50ef9c1852d9746b591618d641bc",
+      "bytes": 12397
+    },
+    {
+      "path": "studies/climate-and-weather/data/hourly.csv.gz",
+      "sha256": "bcbe6aa2e9970d33a9eec476ebcfaf63104c8f7ebbc19f08380ed3a29464f2b0",
+      "bytes": 7765795
+    },
+    {
+      "path": "studies/climate-and-weather/data/paths.csv.gz",
+      "sha256": "c86b1e4b6a62db3d4a28da2c0a51c39a433824299ae70669fe5ec1a736d125c6",
+      "bytes": 2861791
+    },
+    {
+      "path": "studies/climate-and-weather/data/source.json",
+      "sha256": "32b56533f84c133841edf7174e40145622376d5d1c73021f186e632855607573",
+      "bytes": 11098
+    },
+    {
+      "path": "studies/climate-and-weather/data/wrapper_provenance.json",
+      "sha256": "f81e93ff358ed0e13ba25eec82ac0a87d1fd980a7b2216d05b38ef44846d92ce",
+      "bytes": 1110
+    },
+    {
+      "path": "studies/climate-and-weather/figs/category-accuracy.pdf",
+      "sha256": "c5576d39cfafa67664b296a108438c9fda2bffab5433e114ed9aad2d640e95ed",
+      "bytes": 22312
+    },
+    {
+      "path": "studies/climate-and-weather/figs/category-accuracy.png",
+      "sha256": "2cb3ffc3a33dedec45e5bb0bfc1d273daf3011d9352e048c0b6f07d69d0cfcc1",
+      "bytes": 49586
+    },
+    {
+      "path": "studies/climate-and-weather/figs/increment-scale.pdf",
+      "sha256": "d67b80c017dabc4e0afe589272d7c0680d424bd53632ec0cf12927047f688fef",
+      "bytes": 32275
+    },
+    {
+      "path": "studies/climate-and-weather/figs/increment-scale.png",
+      "sha256": "53c47c0ce695e067bbe516532b1190c89b303320f14de9297e68fa4148e68f5e",
+      "bytes": 172559
+    },
+    {
+      "path": "studies/climate-and-weather/figs/murphy-decomposition.pdf",
+      "sha256": "c64904ac9adf0a4bc14ec35a655f5d6ae81133a513e5286a90bf4b0e16fca3e6",
+      "bytes": 34296
+    },
+    {
+      "path": "studies/climate-and-weather/figs/murphy-decomposition.png",
+      "sha256": "bdf33f9a91ea5c38dfe09847028edd1bf2afdf0cc0f06b7f371ff51c871a2548",
+      "bytes": 143740
+    },
+    {
+      "path": "studies/climate-and-weather/figs/price-test.pdf",
+      "sha256": "1aff520efe019f499d8303012d3e875a0fec51729e1b93a9436ec8cbf894d49d",
+      "bytes": 26120
+    },
+    {
+      "path": "studies/climate-and-weather/figs/price-test.png",
+      "sha256": "0f96fb9ee95537ffcfef599fef3774509fd7829c3c8c44387fd17b816b1df27b",
+      "bytes": 187689
+    },
+    {
+      "path": "studies/climate-and-weather/figs/primary-forest.pdf",
+      "sha256": "ecc672da008184bddcf84f35f720486767fc4ee901c2dd3a1d9f93c929b0ed8e",
+      "bytes": 33524
+    },
+    {
+      "path": "studies/climate-and-weather/figs/primary-forest.png",
+      "sha256": "1c23d0dc6fa6d8187c7dffcf1cc527716cd99ce7486c25eb013d5b32c671d510",
+      "bytes": 122738
+    },
+    {
+      "path": "studies/climate-and-weather/figs/prior-vs-scale-forest.pdf",
+      "sha256": "3c57ce4d7b776fdf196727c9cc67daf28b66f42c2d6c25c3693f333dd7ac1e43",
+      "bytes": 34372
+    },
+    {
+      "path": "studies/climate-and-weather/figs/prior-vs-scale-forest.png",
+      "sha256": "32f054b26c50788a103387014bce1e974bb20accd1e6a7fd867c6b80df8556e4",
+      "bytes": 132585
+    },
+    {
+      "path": "studies/climate-and-weather/figs/recalibration.pdf",
+      "sha256": "03eb8410ff334578185ab299aa836cf0c0d2cd6ff8d5a6961a8a7f1a16d1e93c",
+      "bytes": 21299
+    },
+    {
+      "path": "studies/climate-and-weather/figs/recalibration.png",
+      "sha256": "07c34b9a9a558cf112443c431c1ddd05238bc70649eec803b4a3ec9ab1813f4f",
+      "bytes": 65892
+    },
+    {
+      "path": "studies/climate-and-weather/figs/reliability-market.pdf",
+      "sha256": "feee889dfe251dc02615d19ac32e538da8f0d6e9dff48089bceb0451c1dfd52e",
+      "bytes": 23524
+    },
+    {
+      "path": "studies/climate-and-weather/figs/reliability-market.png",
+      "sha256": "5397990f667dde67d7aaeb7413f381292294d52ddbca31ac7ae53a2296af05d8",
+      "bytes": 217387
+    },
+    {
+      "path": "studies/climate-and-weather/figs/typical-paths.pdf",
+      "sha256": "125eec5d4d36ed59c3405245fdc562995bf1b0d3f8ca66ec413ea146e39d64e5",
+      "bytes": 29072
+    },
+    {
+      "path": "studies/climate-and-weather/figs/typical-paths.png",
+      "sha256": "77bdda2b0ecd0b23f8a7e66436b73e4bcd4e67ff4e0ac99a6e7f758cd84f7195",
+      "bytes": 137007
+    },
+    {
+      "path": "studies/climate-and-weather/logs/full-replication.json",
+      "sha256": "dd0cfde691dabc08887f9ad90f1e5674ed723a828d1202716991a27ee0713159",
+      "bytes": 5371
+    },
+    {
+      "path": "studies/climate-and-weather/logs/verification.json",
+      "sha256": "e88a9c53b9020af0beb1d5eca9404104c288a69ff3d0d2ded1a66dd08fec3bc3",
+      "bytes": 3426
+    },
+    {
+      "path": "studies/climate-and-weather/results/comparisons.csv",
+      "sha256": "8998a23d2071b3870edb345e615970e0a7c6313457821ce8abad76c02d757ce4",
+      "bytes": 491
+    },
+    {
+      "path": "studies/climate-and-weather/results/incremental-Chronos-2-complete.json",
+      "sha256": "07d67c88a556b7615566eab6173dc44d188541b007e6f2bb537a4bda89e040e2",
+      "bytes": 23006
+    },
+    {
+      "path": "studies/climate-and-weather/results/incremental-TabPFN-TS-complete.json",
+      "sha256": "83a0e1ffc2f92f696d7692862c1b4e2ac611706ec3504efa48228abc4d71181c",
+      "bytes": 23175
+    },
+    {
+      "path": "studies/climate-and-weather/results/murphy.csv",
+      "sha256": "7e856d81f8f7c370b1f0afc9adecc3b7df52f95f44080930244155dfdc060f1c",
+      "bytes": 938
+    },
+    {
+      "path": "studies/climate-and-weather/results/mz-calibration.csv",
+      "sha256": "8512bdb14203a7ddcc6117d63025926e1e6f6b988232910eb4deb773bc314d5b",
+      "bytes": 595
+    },
+    {
+      "path": "studies/climate-and-weather/results/outcomes-Brownian.csv.gz",
+      "sha256": "e96f20f2990f503b2a75ad9cc08f01644ec7fa0e8d8fcfccefaf6b7c9d7c2228",
+      "bytes": 68443
+    },
+    {
+      "path": "studies/climate-and-weather/results/outcomes-Chronos-2.csv.gz",
+      "sha256": "686bdc949ec01caf29955989aa94828c323ee41e60ef7bdc7ac19bd30c2400e3",
+      "bytes": 70992
+    },
+    {
+      "path": "studies/climate-and-weather/results/outcomes-GBC.csv.gz",
+      "sha256": "63e13f419bb02553d142f2fbdc6f244b9f5a3eecdccc70fd5b65c29ec39832f5",
+      "bytes": 67120
+    },
+    {
+      "path": "studies/climate-and-weather/results/outcomes-TabPFN-TS.csv.gz",
+      "sha256": "340e765ea0aec0e7849b362dfd050c2114315e8d31e78befb7252740c8906007",
+      "bytes": 71113
+    },
+    {
+      "path": "studies/climate-and-weather/results/price-test.csv",
+      "sha256": "36a491ee2dbf4f8419f4fad13f6bbe59a1dbf147e6a6c85163af476f278d732d",
+      "bytes": 2239
+    },
+    {
+      "path": "studies/climate-and-weather/results/prices-Brownian.csv.gz",
+      "sha256": "7c2cce6592f66680c80e28228fa3fa4978c3634a19543afe292d9dd6729f0a15",
+      "bytes": 483067
+    },
+    {
+      "path": "studies/climate-and-weather/results/prices-Chronos-2.csv.gz",
+      "sha256": "03d0c0ee5cec2eafa06f5ce9bf29f7bbbf3992cf97dfaf7445d3246484a56b90",
+      "bytes": 457966
+    },
+    {
+      "path": "studies/climate-and-weather/results/prices-GBC.csv.gz",
+      "sha256": "8b2b6fa561ad09d3db101d2b609ffc5b2cb7b567440bfc3465decd39b0d0b381",
+      "bytes": 456150
+    },
+    {
+      "path": "studies/climate-and-weather/results/prices-TabPFN-TS.csv.gz",
+      "sha256": "1c288e5b24bf57bbf582b1c79f3349a790e1ba0b61118a5e50c6f104a4516d85",
+      "bytes": 459981
+    },
+    {
+      "path": "studies/climate-and-weather/results/primary-forest.csv",
+      "sha256": "0cdff0d0a89866de5e56edee1aec8adccecd15c9b164587eb41cd79725b188b9",
+      "bytes": 1781
+    },
+    {
+      "path": "studies/climate-and-weather/results/proper-scores.csv",
+      "sha256": "3c1013c721d724e1d4c2f5ca20ae1642332f3d3579724a01efb14da0df5de78a",
+      "bytes": 2182
+    },
+    {
+      "path": "studies/climate-and-weather/results/recalibration.csv",
+      "sha256": "10453a0743ce8fee32492763262be0637a4ae06f33ee9e2d217dbd5343274bfc",
+      "bytes": 427
+    },
+    {
+      "path": "studies/climate-and-weather/results/reliability.csv",
+      "sha256": "fbd389f02c59eeeed0139d473ba38ee11aba8af21164c11deb1e5c5db6b95964",
+      "bytes": 7507
+    },
+    {
+      "path": "studies/climate-and-weather/results/sample-counts.csv",
+      "sha256": "46c064b98eccbde176590987568e3a60faf419c0d55315ec0db8f23dd2076f4b",
+      "bytes": 180
+    },
+    {
+      "path": "studies/climate-and-weather/results/selection.json",
+      "sha256": "03b127336675a464ff865e2f5550d637c1b48327c23fed36e074e488c9f2dc03",
+      "bytes": 183
+    },
+    {
+      "path": "studies/climate-and-weather/slides/main-template.pdf",
+      "sha256": "bf656e4744027482d88737132baf9d0f4cb79dcae32d0672a75e2e2b9fa85b3d",
+      "bytes": 402668
+    },
+    {
+      "path": "studies/climate-and-weather/slides/presentation.pdf",
+      "sha256": "74f3d25b60c67e62a962484f0eeb9e35c48c0354bb86aa947ef39dce31cb496e",
+      "bytes": 649195
+    },
+    {
+      "path": "studies/climate-and-weather/slides/reporting-adapter-manifest.json",
+      "sha256": "78f479b479ba478dce40bcb0935f66aee4533cae44dbec11495e6b08b210dba7",
+      "bytes": 2084
+    },
+    {
+      "path": "studies/climate-and-weather/provenance/final-snapshot/ready.json",
+      "sha256": "e5e40140600101f9f59c60d06594ef0b35af43ecc9eb3c04adf0b32353b0360e",
+      "bytes": 16099794
+    },
+    {
+      "path": "studies/climate-and-weather/provenance/final-snapshot/study.toml",
+      "sha256": "01c2274d85675412bc2c5ad6a7496985d7629ef7da8b09c7775d4d499aeac6f6",
+      "bytes": 414
+    },
+    {
+      "path": "studies/climate-and-weather/provenance/final-snapshot/data/paths.csv.gz",
+      "sha256": "c0a93681d80edd978fc9cadc95c1108535c6aed021c5f64df8e75fe00a663510",
+      "bytes": 2861791
+    }
+  ]
+}
